@@ -1,57 +1,79 @@
 [
   {
-    "id": "131729-2026",
-    "lat": 32.8692,
-    "lng": -96.7707,
-    "offense": "dwi",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 20,
-    "date": "2026-09-06",
-    "neighborhood": null
-  },
-  {
-    "id": "130870-2026",
+    "id": "136094-2026",
     "lat": 32.8668,
     "lng": -96.7729,
-    "offense": "theft of prop <$100 -shoplifting - (not by employee)",
+    "offense": "theft of prop (auto acc) <$100 - (not emp)",
     "group": "property",
-    "premise": "shopping mall",
+    "premise": "parking (business)",
+    "hour": 12,
+    "date": "2026-01-14",
+    "neighborhood": null
+  },
+  {
+    "id": "136845-2026",
+    "lat": 32.8659,
+    "lng": -96.7999,
+    "offense": "harassment - non-threatening",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 20,
+    "date": "2026-09-16",
+    "neighborhood": "Preston Hollow"
+  },
+  {
+    "id": "138299-2026",
+    "lat": 32.8671,
+    "lng": -96.7892,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
     "hour": 9,
-    "date": "2026-09-05",
-    "neighborhood": null
+    "date": "2026-09-19",
+    "neighborhood": "Preston Hollow"
   },
   {
-    "id": "132638-2026",
-    "lat": 32.8605,
-    "lng": -96.783,
-    "offense": "assault (agg) -(sbi) - traffic - reckless driving",
+    "id": "136909-2026",
+    "lat": 32.8659,
+    "lng": -96.7999,
+    "offense": "harassment -preliminary investigation",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 23,
+    "date": "2026-09-16",
+    "neighborhood": "Preston Hollow"
+  },
+  {
+    "id": "138235-2026",
+    "lat": 32.8668,
+    "lng": -96.7729,
+    "offense": "robbery of business",
     "group": "violent",
-    "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-09-08",
+    "premise": "retail store",
+    "hour": 19,
+    "date": "2026-09-18",
     "neighborhood": null
   },
   {
-    "id": "132638-2026",
-    "lat": 32.8605,
-    "lng": -96.783,
-    "offense": "assault (agg) -(sbi) - traffic - reckless driving",
-    "group": "violent",
-    "premise": "highway, street, alley etc",
+    "id": "137320-2026",
+    "lat": 32.8645,
+    "lng": -96.775,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking lot (all others)",
     "hour": 12,
-    "date": "2026-09-08",
-    "neighborhood": null
+    "date": "2026-09-17",
+    "neighborhood": "Caruth Hills"
   },
   {
-    "id": "132212-2026",
-    "lat": 32.8698,
-    "lng": -96.7707,
-    "offense": "theft of prop > or equal $2,500 <$30k (shoplift-not emp) pc31.03 (e4a)",
+    "id": "137206-2026",
+    "lat": 32.8571,
+    "lng": -96.7751,
+    "offense": "burglary of habitation -no forced entry",
     "group": "property",
-    "premise": "shopping mall",
-    "hour": 15,
-    "date": "2026-09-07",
-    "neighborhood": null
+    "premise": "single family residence - occupied",
+    "hour": 21,
+    "date": "2026-09-15",
+    "neighborhood": "Caruth Hills"
   }
 ]

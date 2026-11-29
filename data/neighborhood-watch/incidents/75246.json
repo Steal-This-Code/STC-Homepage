@@ -1,13 +1,68 @@
 [
   {
-    "id": "132196-2026",
-    "lat": 32.7971,
-    "lng": -96.7709,
-    "offense": "unlawful restraint",
+    "id": "136243-2026",
+    "lat": 32.794,
+    "lng": -96.7765,
+    "offense": "public intoxication",
     "group": "other",
+    "premise": "gas or service station",
+    "hour": 16,
+    "date": "2026-09-15",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "136925-2026",
+    "lat": 32.794,
+    "lng": -96.7765,
+    "offense": "disorderly conduct",
+    "group": "other",
+    "premise": "gas or service station",
+    "hour": 1,
+    "date": "2026-09-17",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "136925-2026",
+    "lat": 32.794,
+    "lng": -96.7765,
+    "offense": "disorderly conduct",
+    "group": "other",
+    "premise": "gas or service station",
+    "hour": 1,
+    "date": "2026-09-17",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "136925-2026",
+    "lat": 32.794,
+    "lng": -96.7765,
+    "offense": "possession of drug paraphernalia",
+    "group": "other",
+    "premise": "gas or service station",
+    "hour": 1,
+    "date": "2026-09-17",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "136918-2026",
+    "lat": 32.7913,
+    "lng": -96.776,
+    "offense": "robbery of individual (agg)",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-09-17",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "137832-2026",
+    "lat": 32.7932,
+    "lng": -96.7674,
+    "offense": "burglary of building - forced entry",
+    "group": "property",
     "premise": "apartment complex/building",
     "hour": 16,
-    "date": "2026-09-07",
+    "date": "2026-09-18",
     "neighborhood": "Peak's Addition"
   }
 ]

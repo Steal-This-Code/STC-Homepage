@@ -1,57 +1,57 @@
 [
   {
-    "id": "812250-2026",
-    "lat": 32.9108,
-    "lng": -96.8536,
-    "offense": "reckless damage",
+    "id": "137023-2026",
+    "lat": 32.9164,
+    "lng": -96.8196,
+    "offense": "criminal trespass",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 13,
-    "date": "2026-06-12",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "131190-2026",
-    "lat": 32.9236,
-    "lng": -96.8381,
-    "offense": "harassment -preliminary investigation",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 20,
-    "date": "2026-09-05",
+    "premise": "school - elementary/secondary",
+    "hour": 7,
+    "date": "2026-09-17",
     "neighborhood": null
   },
   {
-    "id": "131361-2026",
-    "lat": 32.9176,
-    "lng": -96.8557,
+    "id": "136046-2026",
+    "lat": 32.9164,
+    "lng": -96.8196,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "school - elementary/secondary",
+    "hour": 7,
+    "date": "2026-09-15",
+    "neighborhood": null
+  },
+  {
+    "id": "137348-2026",
+    "lat": 32.9265,
+    "lng": -96.8293,
+    "offense": "collision inv injury",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 18,
+    "date": "2026-09-17",
+    "neighborhood": null
+  },
+  {
+    "id": "137701-2026",
+    "lat": 32.9196,
+    "lng": -96.8185,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "church/synagogue/temple/mosque",
+    "hour": 11,
+    "date": "2026-09-18",
+    "neighborhood": null
+  },
+  {
+    "id": "137348-2026",
+    "lat": 32.9265,
+    "lng": -96.8293,
     "offense": "collision inv damage to vehicle > or equal $200",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 3,
-    "date": "2026-09-06",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "132648-2026",
-    "lat": 32.9179,
-    "lng": -96.855,
-    "offense": "collision inv damage to vehicle > or equal $200",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 14,
-    "date": "2026-09-08",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "132336-2026",
-    "lat": 32.9212,
-    "lng": -96.8387,
-    "offense": "open building (no offense)",
-    "group": "other",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 22,
-    "date": "2026-09-07",
-    "neighborhood": "Glen Meadow Estates"
+    "hour": 18,
+    "date": "2026-09-17",
+    "neighborhood": null
   }
 ]
