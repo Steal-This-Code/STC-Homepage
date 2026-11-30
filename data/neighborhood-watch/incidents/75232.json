@@ -1,123 +1,13 @@
 [
   {
-    "id": "136565-2026",
-    "lat": 32.6331,
-    "lng": -96.8338,
-    "offense": "possession of stolen property",
+    "id": "131278-2026",
+    "lat": 32.6748,
+    "lng": -96.8239,
+    "offense": "diversion public intox",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 10,
-    "date": "2026-09-16",
-    "neighborhood": null
-  },
-  {
-    "id": "136183-2026",
-    "lat": 32.6445,
-    "lng": -96.8578,
-    "offense": "recovered out of town stolen vehicle (no offense)",
-    "group": "other",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 14,
-    "date": "2026-09-15",
-    "neighborhood": null
-  },
-  {
-    "id": "136777-2026",
-    "lat": 32.6703,
-    "lng": -96.8257,
-    "offense": "fraud use/poss identifying info # items < 5",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 18,
-    "date": "2026-08-05",
-    "neighborhood": "Beckley Heights"
-  },
-  {
-    "id": "136565-2026",
-    "lat": 32.6331,
-    "lng": -96.8338,
-    "offense": "recovered out of town stolen vehicle (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 10,
-    "date": "2026-09-16",
-    "neighborhood": null
-  },
-  {
-    "id": "136289-2026",
-    "lat": 32.6832,
-    "lng": -96.8392,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "other",
-    "hour": 8,
-    "date": "2026-09-14",
-    "neighborhood": "Glen Oaks"
-  },
-  {
-    "id": "136509-2026",
-    "lat": 32.6682,
-    "lng": -96.8302,
-    "offense": "attack by dog causes bodily injury",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 16,
-    "date": "2026-09-15",
-    "neighborhood": "Beckley Heights"
-  },
-  {
-    "id": "137808-2026",
-    "lat": 32.6736,
-    "lng": -96.8273,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 9,
-    "date": "2026-09-13",
-    "neighborhood": "Beckley Heights"
-  },
-  {
-    "id": "137087-2026",
-    "lat": 32.6863,
-    "lng": -96.8252,
-    "offense": "assault (agg) - preliminary investigation *non family violence",
-    "group": "violent",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 3,
-    "date": "2026-09-12",
-    "neighborhood": null
-  },
-  {
-    "id": "137808-2026",
-    "lat": 32.6736,
-    "lng": -96.8273,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 9,
-    "date": "2026-09-13",
-    "neighborhood": "Beckley Heights"
-  },
-  {
-    "id": "137411-2026",
-    "lat": 32.6481,
-    "lng": -96.837,
-    "offense": "burglary of building - no forced entry",
-    "group": "property",
-    "premise": "apartment complex/building",
     "hour": 22,
-    "date": "2026-09-17",
-    "neighborhood": "Polk Terrace"
-  },
-  {
-    "id": "137589-2026",
-    "lat": 32.6613,
-    "lng": -96.8245,
-    "offense": "theft - preliminary investigation",
-    "group": "property",
-    "premise": "hotel/motel/etc",
-    "hour": 8,
-    "date": "2026-09-18",
-    "neighborhood": null
+    "date": "2026-09-05",
+    "neighborhood": "Beckley Heights"
   }
 ]
