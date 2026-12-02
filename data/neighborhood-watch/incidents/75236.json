@@ -1,24 +1,68 @@
 [
   {
-    "id": "138238-2026",
-    "lat": 32.6906,
-    "lng": -96.9137,
-    "offense": "missing person (no offense)",
+    "id": "002482-2026",
+    "lat": 32.6967,
+    "lng": -96.9012,
+    "offense": "found property (no offense)",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 19,
-    "date": "2026-09-18",
+    "premise": "outdoor area public/private",
+    "hour": 1,
+    "date": "2026-01-06",
+    "neighborhood": "Country Creek"
+  },
+  {
+    "id": "001123-2026",
+    "lat": 32.6667,
+    "lng": -96.9454,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 20,
+    "date": "2026-01-02",
     "neighborhood": null
   },
   {
-    "id": "137203-2026",
-    "lat": 32.6863,
-    "lng": -96.9087,
-    "offense": "theft from building> or equal $100<$750 (not shoplift)",
+    "id": "002894-2026",
+    "lat": 32.668,
+    "lng": -96.8891,
+    "offense": "burglary of habitation - forced entry",
     "group": "property",
     "premise": "apartment residence",
-    "hour": 12,
-    "date": "2026-09-12",
+    "hour": 21,
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "003432-2026",
+    "lat": 32.6868,
+    "lng": -96.9087,
+    "offense": "possession of stolen property",
+    "group": "other",
+    "premise": "apartment parking lot",
+    "hour": 0,
+    "date": "2026-01-07",
+    "neighborhood": null
+  },
+  {
+    "id": "003432-2026",
+    "lat": 32.6868,
+    "lng": -96.9087,
+    "offense": "possession of stolen property",
+    "group": "other",
+    "premise": "apartment parking lot",
+    "hour": 0,
+    "date": "2026-01-07",
+    "neighborhood": null
+  },
+  {
+    "id": "004126-2026",
+    "lat": 32.6675,
+    "lng": -96.9397,
+    "offense": "crim mischief > or equal $2,500 < $30k",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 7,
+    "date": "2026-01-09",
     "neighborhood": null
   }
 ]

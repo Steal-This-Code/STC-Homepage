@@ -1,13 +1,145 @@
 [
   {
-    "id": "131278-2026",
-    "lat": 32.6748,
-    "lng": -96.8239,
-    "offense": "diversion public intox",
+    "id": "000668-2026",
+    "lat": 32.6596,
+    "lng": -96.8275,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "single family residence - vacant",
+    "hour": 12,
+    "date": "2026-01-02",
+    "neighborhood": null
+  },
+  {
+    "id": "002522-2026",
+    "lat": 32.6868,
+    "lng": -96.857,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 17,
+    "date": "2026-01-05",
+    "neighborhood": null
+  },
+  {
+    "id": "000414-2026",
+    "lat": 32.6573,
+    "lng": -96.8348,
+    "offense": "bmv - preliminary investigation",
+    "group": "other",
+    "premise": "outdoor area public/private",
+    "hour": 16,
+    "date": "2026-01-01",
+    "neighborhood": "Polk Terrace"
+  },
+  {
+    "id": "002442-2026",
+    "lat": 32.6715,
+    "lng": -96.8447,
+    "offense": "recovered out of town stolen vehicle (no offense)",
     "group": "other",
     "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-01-06",
+    "neighborhood": "Wynnewood Hills"
+  },
+  {
+    "id": "003101-2026",
+    "lat": 32.6896,
+    "lng": -96.8451,
+    "offense": "recovered out of town stolen vehicle (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 14,
+    "date": "2026-01-06",
+    "neighborhood": "Oak Park North"
+  },
+  {
+    "id": "000760-2026",
+    "lat": 32.6611,
+    "lng": -96.8249,
+    "offense": "burglary - preliminary investigation",
+    "group": "property",
+    "premise": "storage facility",
+    "hour": 14,
+    "date": "2026-01-02",
+    "neighborhood": null
+  },
+  {
+    "id": "002522-2026",
+    "lat": 32.6868,
+    "lng": -96.857,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 17,
+    "date": "2026-01-05",
+    "neighborhood": null
+  },
+  {
+    "id": "003026-2026",
+    "lat": 32.659,
+    "lng": -96.8375,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "outdoor area public/private",
     "hour": 22,
-    "date": "2026-09-05",
-    "neighborhood": "Beckley Heights"
+    "date": "2026-01-06",
+    "neighborhood": "Polk Terrace"
+  },
+  {
+    "id": "002784-2026",
+    "lat": 32.6411,
+    "lng": -96.8271,
+    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 13,
+    "date": "2025-12-23",
+    "neighborhood": null
+  },
+  {
+    "id": "002911-2026",
+    "lat": 32.6849,
+    "lng": -96.8554,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 23,
+    "date": "2026-01-05",
+    "neighborhood": null
+  },
+  {
+    "id": "003455-2026",
+    "lat": 32.687,
+    "lng": -96.8252,
+    "offense": "traffic violation - non hazardous",
+    "group": "other",
+    "premise": "outdoor area public/private",
+    "hour": 2,
+    "date": "2026-01-08",
+    "neighborhood": null
+  },
+  {
+    "id": "002008-2026",
+    "lat": 32.6865,
+    "lng": -96.844,
+    "offense": "theft of prop (auto acc) <$100 - (not emp)",
+    "group": "property",
+    "premise": "outdoor area public/private",
+    "hour": 12,
+    "date": "2025-12-30",
+    "neighborhood": "Oak Park North"
+  },
+  {
+    "id": "001593-2026",
+    "lat": 32.6629,
+    "lng": -96.8427,
+    "offense": "theft of prop <$100 - other than shoplift",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 8,
+    "date": "2026-01-02",
+    "neighborhood": null
   }
 ]

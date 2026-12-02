@@ -1,13 +1,156 @@
 [
   {
-    "id": "137067-2026",
-    "lat": 32.9541,
-    "lng": -96.8091,
-    "offense": "recovered out of town stolen vehicle (no offense)",
+    "id": "002828-2026",
+    "lat": 32.9516,
+    "lng": -96.8001,
+    "offense": "missing person - critical (no offense)",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 19,
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "000863-2026",
+    "lat": 32.9444,
+    "lng": -96.8086,
+    "offense": "discharge firearm in certain municipalities",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 17,
+    "date": "2026-01-02",
+    "neighborhood": null
+  },
+  {
+    "id": "001216-2026",
+    "lat": 32.9545,
+    "lng": -96.8062,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 11,
+    "date": "2026-01-02",
+    "neighborhood": null
+  },
+  {
+    "id": "001216-2026",
+    "lat": 32.9545,
+    "lng": -96.8062,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 11,
+    "date": "2026-01-02",
+    "neighborhood": null
+  },
+  {
+    "id": "000704-2026",
+    "lat": 32.9492,
+    "lng": -96.823,
+    "offense": "suspicious person mir (miscellaneous incident report no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 13,
+    "date": "2026-01-02",
+    "neighborhood": null
+  },
+  {
+    "id": "002947-2026",
+    "lat": 32.939,
+    "lng": -96.8115,
+    "offense": "crim mischief >or equal $750 < $2,500",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 8,
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "002425-2026",
+    "lat": 32.955,
+    "lng": -96.8127,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 15,
+    "date": "2026-01-04",
+    "neighborhood": null
+  },
+  {
+    "id": "000689-2026",
+    "lat": 32.951,
+    "lng": -96.8009,
+    "offense": "robbery (agg) of individual, preliminary investigation",
+    "group": "violent",
+    "premise": "parking (business)",
+    "hour": 13,
+    "date": "2026-01-02",
+    "neighborhood": null
+  },
+  {
+    "id": "002425-2026",
+    "lat": 32.955,
+    "lng": -96.8127,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 15,
+    "date": "2026-01-04",
+    "neighborhood": null
+  },
+  {
+    "id": "002671-2026",
+    "lat": 32.939,
+    "lng": -96.8115,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 13,
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "003788-2026",
+    "lat": 32.9402,
+    "lng": -96.8111,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 18,
+    "date": "2026-01-08",
+    "neighborhood": null
+  },
+  {
+    "id": "003586-2026",
+    "lat": 32.9379,
+    "lng": -96.812,
+    "offense": "terroristic threat impair public ser/public fear sbi/influ gov",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 11,
+    "date": "2026-01-08",
+    "neighborhood": null
+  },
+  {
+    "id": "003817-2026",
+    "lat": 32.9409,
+    "lng": -96.8188,
+    "offense": "bmv",
     "group": "other",
     "premise": "apartment parking lot",
+    "hour": 18,
+    "date": "2026-01-05",
+    "neighborhood": null
+  },
+  {
+    "id": "003586-2026",
+    "lat": 32.9379,
+    "lng": -96.812,
+    "offense": "terroristic threat impair public ser/public fear sbi/influ gov",
+    "group": "other",
+    "premise": "apartment complex/building",
     "hour": 11,
-    "date": "2026-09-17",
+    "date": "2026-01-08",
     "neighborhood": null
   }
 ]
