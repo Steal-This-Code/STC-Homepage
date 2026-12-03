@@ -1,16 +1,5 @@
 [
   {
-    "id": "003291-2026",
-    "lat": 32.9108,
-    "lng": -96.8536,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "grocery/supermarket",
-    "hour": 17,
-    "date": "2026-01-07",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
     "id": "002524-2026",
     "lat": 32.924,
     "lng": -96.8366,
@@ -20,71 +9,5 @@
     "hour": 11,
     "date": "2026-01-05",
     "neighborhood": null
-  },
-  {
-    "id": "001336-2026",
-    "lat": 32.9173,
-    "lng": -96.8351,
-    "offense": "criminal trespass habit/shltr/suprfund/infstrt",
-    "group": "other",
-    "premise": "single family residence - vacant",
-    "hour": 20,
-    "date": "2026-01-03",
-    "neighborhood": null
-  },
-  {
-    "id": "001336-2026",
-    "lat": 32.9173,
-    "lng": -96.8351,
-    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
-    "group": "property",
-    "premise": "single family residence - vacant",
-    "hour": 20,
-    "date": "2026-01-03",
-    "neighborhood": null
-  },
-  {
-    "id": "001850-2026",
-    "lat": 32.9212,
-    "lng": -96.8387,
-    "offense": "crim mischief >or equal $750 < $2,500",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 20,
-    "date": "2026-01-04",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "001850-2026",
-    "lat": 32.9212,
-    "lng": -96.8387,
-    "offense": "assault -verbal threat",
-    "group": "violent",
-    "premise": "parking (business)",
-    "hour": 20,
-    "date": "2026-01-04",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "002524-2026",
-    "lat": 32.924,
-    "lng": -96.8366,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "parking (business)",
-    "hour": 11,
-    "date": "2026-01-05",
-    "neighborhood": null
-  },
-  {
-    "id": "001375-2026",
-    "lat": 32.9212,
-    "lng": -96.8387,
-    "offense": "criminal trespass",
-    "group": "other",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 21,
-    "date": "2026-01-03",
-    "neighborhood": "Glen Meadow Estates"
   }
 ]
