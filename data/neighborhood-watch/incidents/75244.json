@@ -1,13 +1,79 @@
 [
   {
-    "id": "002524-2026",
-    "lat": 32.924,
-    "lng": -96.8366,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "parking (business)",
-    "hour": 11,
-    "date": "2026-01-05",
+    "id": "147772-2026",
+    "lat": 32.9254,
+    "lng": -96.8251,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 12,
+    "date": "2026-10-07",
     "neighborhood": null
+  },
+  {
+    "id": "177299-2026",
+    "lat": 32.9206,
+    "lng": -96.8302,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 8,
+    "date": "2026-12-03",
+    "neighborhood": null
+  },
+  {
+    "id": "172627-2026",
+    "lat": 32.9117,
+    "lng": -96.8538,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 15,
+    "date": "2026-11-22",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "172627-2026",
+    "lat": 32.9117,
+    "lng": -96.8538,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 15,
+    "date": "2026-11-22",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "173496-2026",
+    "lat": 32.9118,
+    "lng": -96.8174,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 12,
+    "date": "2026-11-25",
+    "neighborhood": null
+  },
+  {
+    "id": "174328-2026",
+    "lat": 32.9118,
+    "lng": -96.8174,
+    "offense": "theft of prop (auto acc) <$100 - (not emp)",
+    "group": "property",
+    "premise": "other",
+    "hour": 21,
+    "date": "2026-11-26",
+    "neighborhood": null
+  },
+  {
+    "id": "075214-2026",
+    "lat": 32.9224,
+    "lng": -96.8405,
+    "offense": "dwi",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-05-26",
+    "neighborhood": "Glen Meadow Estates"
   }
 ]

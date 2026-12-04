@@ -1,35 +1,57 @@
 [
   {
-    "id": "002806-2026",
-    "lat": 32.9111,
-    "lng": -96.865,
-    "offense": "burglary - preliminary investigation",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 22,
-    "date": "2025-12-31",
-    "neighborhood": null
-  },
-  {
-    "id": "002196-2026",
-    "lat": 32.9172,
-    "lng": -96.8589,
-    "offense": "traf vio -duty on strike fix/hwy landscape > or equal $200 tc 550.025(b)2",
+    "id": "824813-2026",
+    "lat": 32.9101,
+    "lng": -96.8608,
+    "offense": "reckless damage",
     "group": "other",
-    "premise": "business office",
-    "hour": 14,
-    "date": "2026-01-05",
+    "premise": "other",
+    "hour": 8,
+    "date": "2026-11-28",
     "neighborhood": null
   },
   {
-    "id": "002064-2026",
+    "id": "142629-2026",
+    "lat": 32.9104,
+    "lng": -96.8589,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 15,
+    "date": "2026-09-25",
+    "neighborhood": null
+  },
+  {
+    "id": "185284-2025",
     "lat": 32.91,
     "lng": -96.8744,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 22,
-    "date": "2026-01-03",
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "entertainment/sports venue",
+    "hour": 14,
+    "date": "2025-12-28",
+    "neighborhood": null
+  },
+  {
+    "id": "087927-2026",
+    "lat": 32.9117,
+    "lng": -96.8583,
+    "offense": "burglary of habitation - forced entry",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 2,
+    "date": "2026-06-16",
+    "neighborhood": null
+  },
+  {
+    "id": "142629-2026",
+    "lat": 32.9104,
+    "lng": -96.8589,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 15,
+    "date": "2026-09-25",
     "neighborhood": null
   }
 ]
