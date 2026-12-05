@@ -1,14 +1,25 @@
 [
   {
-    "id": "064825-2026",
-    "lat": 32.7996,
-    "lng": -96.7708,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 16,
-    "date": "2026-05-06",
+    "id": "824812-2026",
+    "lat": 32.7958,
+    "lng": -96.7653,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 23,
+    "date": "2026-11-28",
     "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "168329-2026",
+    "lat": 32.7929,
+    "lng": -96.778,
+    "offense": "unexplained death (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 6,
+    "date": "2026-11-15",
+    "neighborhood": "Baylor / Meadows"
   },
   {
     "id": "076366-2026",
@@ -19,6 +30,39 @@
     "premise": "single family residence - occupied",
     "hour": 3,
     "date": "2026-05-28",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "134381-2026",
+    "lat": 32.7938,
+    "lng": -96.7678,
+    "offense": "discharge firearm in certain municipalities",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-09-11",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "015936-2026",
+    "lat": 32.7922,
+    "lng": -96.7687,
+    "offense": "robbery of individual - preliminary investigation",
+    "group": "violent",
+    "premise": "parking (business)",
+    "hour": 12,
+    "date": "2026-02-03",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "082739-2026",
+    "lat": 32.7961,
+    "lng": -96.7674,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 15,
+    "date": "2026-06-08",
     "neighborhood": "Peak's Addition"
   },
   {
@@ -33,169 +77,26 @@
     "neighborhood": "Baylor / Meadows"
   },
   {
-    "id": "054872-2026",
-    "lat": 32.7936,
-    "lng": -96.7695,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 1,
-    "date": "2026-04-12",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "113478-2026",
-    "lat": 32.7929,
-    "lng": -96.7688,
-    "offense": "open building (no offense)",
-    "group": "other",
-    "premise": "single family residence - vacant",
-    "hour": 8,
-    "date": "2026-08-03",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "082499-2026",
-    "lat": 32.7879,
-    "lng": -96.7799,
-    "offense": "dwi",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 5,
-    "date": "2026-06-08",
-    "neighborhood": "Baylor / Meadows"
-  },
-  {
-    "id": "097818-2026",
-    "lat": 32.7894,
-    "lng": -96.7808,
-    "offense": "tamper fabricate physical evid with intent to impair",
-    "group": "other",
-    "premise": "medical facility",
-    "hour": 17,
-    "date": "2026-07-05",
-    "neighborhood": "Baylor / Meadows"
-  },
-  {
-    "id": "170011-2026",
-    "lat": 32.7964,
-    "lng": -96.7677,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "field/woods",
-    "hour": 13,
-    "date": "2026-11-18",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "136243-2026",
+    "id": "106225-2026",
     "lat": 32.794,
-    "lng": -96.7765,
-    "offense": "public intoxication",
+    "lng": -96.7768,
+    "offense": "credit card or debit card abuse - preliminary investigation",
     "group": "other",
     "premise": "gas or service station",
-    "hour": 16,
-    "date": "2026-09-15",
+    "hour": 6,
+    "date": "2026-07-20",
     "neighborhood": "Peak's Addition"
   },
   {
-    "id": "082718-2026",
-    "lat": 32.7961,
-    "lng": -96.7674,
-    "offense": "tamper fabricate physical evid with intent to impair",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-06-08",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "098714-2026",
-    "lat": 32.7937,
-    "lng": -96.7757,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "other",
-    "hour": 0,
-    "date": "2026-07-01",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "177397-2026",
-    "lat": 32.7966,
-    "lng": -96.7727,
-    "offense": "bmv",
+    "id": "083987-2026",
+    "lat": 32.8059,
+    "lng": -96.7766,
+    "offense": "injured person - firearm injury (no offense)",
     "group": "other",
     "premise": "apartment parking lot",
     "hour": 21,
-    "date": "2026-12-02",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "091550-2026",
-    "lat": 32.7895,
-    "lng": -96.7717,
-    "offense": "poss cont sub pen grp 4 <28g",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-06-24",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "122192-2026",
-    "lat": 32.7921,
-    "lng": -96.7748,
-    "offense": "fail to id -refuses to provide info",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 3,
-    "date": "2026-08-20",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "082739-2026",
-    "lat": 32.7961,
-    "lng": -96.7674,
-    "offense": "evading arrest detention w/prev conviction pc38.04(b1)",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 15,
-    "date": "2026-06-08",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "091550-2026",
-    "lat": 32.7895,
-    "lng": -96.7717,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-06-24",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "133450-2026",
-    "lat": 32.794,
-    "lng": -96.7765,
-    "offense": "abandoned property (no offense)",
-    "group": "other",
-    "premise": "convenience store",
-    "hour": 8,
-    "date": "2026-09-10",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "096987-2026",
-    "lat": 32.7894,
-    "lng": -96.7808,
-    "offense": "poss marijuana <2oz",
-    "group": "other",
-    "premise": "medical facility",
-    "hour": 0,
-    "date": "2026-07-04",
-    "neighborhood": "Baylor / Meadows"
+    "date": "2026-06-10",
+    "neighborhood": "Fitzhugh / Capitol"
   },
   {
     "id": "148739-2026",
@@ -206,17 +107,6 @@
     "premise": "highway, street, alley etc",
     "hour": 4,
     "date": "2026-10-09",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "140647-2026",
-    "lat": 32.794,
-    "lng": -96.7765,
-    "offense": "possession of drug paraphernalia",
-    "group": "other",
-    "premise": "gas or service station",
-    "hour": 2,
-    "date": "2026-09-24",
     "neighborhood": "Peak's Addition"
   }
 ]

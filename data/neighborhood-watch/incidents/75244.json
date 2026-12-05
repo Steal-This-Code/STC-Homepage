@@ -1,50 +1,72 @@
 [
   {
-    "id": "147772-2026",
-    "lat": 32.9254,
-    "lng": -96.8251,
-    "offense": "collision inv damage to vehicle > or equal $200",
+    "id": "811325-2026",
+    "lat": 32.9164,
+    "lng": -96.8175,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "retail store",
+    "hour": 8,
+    "date": "2026-04-23",
+    "neighborhood": null
+  },
+  {
+    "id": "806272-2026",
+    "lat": 32.9224,
+    "lng": -96.8405,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 21,
+    "date": "2026-03-23",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "145287-2026",
+    "lat": 32.9224,
+    "lng": -96.8405,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "grocery/supermarket",
+    "hour": 17,
+    "date": "2026-10-02",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "026347-2026",
+    "lat": 32.9179,
+    "lng": -96.855,
+    "offense": "abandoned property (no offense)",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-10-07",
-    "neighborhood": null
-  },
-  {
-    "id": "177299-2026",
-    "lat": 32.9206,
-    "lng": -96.8302,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "single family residence - occupied",
     "hour": 8,
-    "date": "2026-12-03",
+    "date": "2026-02-24",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "074025-2026",
+    "lat": 32.9228,
+    "lng": -96.8387,
+    "offense": "resist arrest search or transport",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 20,
+    "date": "2026-05-23",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "177730-2025",
+    "lat": 32.924,
+    "lng": -96.8366,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 12,
+    "date": "2025-12-12",
     "neighborhood": null
   },
   {
-    "id": "172627-2026",
-    "lat": 32.9117,
-    "lng": -96.8538,
-    "offense": "motor vehicle theft - attempt",
-    "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 15,
-    "date": "2026-11-22",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "172627-2026",
-    "lat": 32.9117,
-    "lng": -96.8538,
-    "offense": "motor vehicle theft - attempt",
-    "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 15,
-    "date": "2026-11-22",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "173496-2026",
+    "id": "824402-2026",
     "lat": 32.9118,
     "lng": -96.8174,
     "offense": "bmv",
@@ -55,25 +77,14 @@
     "neighborhood": null
   },
   {
-    "id": "174328-2026",
-    "lat": 32.9118,
-    "lng": -96.8174,
-    "offense": "theft of prop (auto acc) <$100 - (not emp)",
-    "group": "property",
-    "premise": "other",
-    "hour": 21,
-    "date": "2026-11-26",
+    "id": "177870-2026",
+    "lat": 32.924,
+    "lng": -96.8366,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "business office",
+    "hour": 16,
+    "date": "2026-12-04",
     "neighborhood": null
-  },
-  {
-    "id": "075214-2026",
-    "lat": 32.9224,
-    "lng": -96.8405,
-    "offense": "dwi",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-05-26",
-    "neighborhood": "Glen Meadow Estates"
   }
 ]
