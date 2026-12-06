@@ -1,90 +1,24 @@
 [
   {
-    "id": "811325-2026",
-    "lat": 32.9164,
-    "lng": -96.8175,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "retail store",
-    "hour": 8,
-    "date": "2026-04-23",
-    "neighborhood": null
-  },
-  {
-    "id": "806272-2026",
-    "lat": 32.9224,
-    "lng": -96.8405,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 21,
-    "date": "2026-03-23",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "145287-2026",
-    "lat": 32.9224,
-    "lng": -96.8405,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "grocery/supermarket",
-    "hour": 17,
-    "date": "2026-10-02",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "026347-2026",
-    "lat": 32.9179,
-    "lng": -96.855,
-    "offense": "abandoned property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 8,
-    "date": "2026-02-24",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "074025-2026",
-    "lat": 32.9228,
-    "lng": -96.8387,
-    "offense": "resist arrest search or transport",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 20,
-    "date": "2026-05-23",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "177730-2025",
-    "lat": 32.924,
-    "lng": -96.8366,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "parking (business)",
-    "hour": 12,
-    "date": "2025-12-12",
-    "neighborhood": null
-  },
-  {
-    "id": "824402-2026",
-    "lat": 32.9118,
-    "lng": -96.8174,
+    "id": "800257-2026",
+    "lat": 32.9108,
+    "lng": -96.8536,
     "offense": "bmv",
     "group": "other",
     "premise": "parking (business)",
-    "hour": 12,
-    "date": "2026-11-25",
-    "neighborhood": null
+    "hour": 21,
+    "date": "2025-12-27",
+    "neighborhood": "Glen Meadow Estates"
   },
   {
-    "id": "177870-2026",
-    "lat": 32.924,
-    "lng": -96.8366,
-    "offense": "assault -bodily injury only",
-    "group": "violent",
-    "premise": "business office",
-    "hour": 16,
-    "date": "2026-12-04",
+    "id": "057403-2026",
+    "lat": 32.9255,
+    "lng": -96.8342,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 17,
+    "date": "2026-04-14",
     "neighborhood": null
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
-    "id": "004520-2026",
-    "lat": 32.9988,
-    "lng": -96.7662,
-    "offense": "traffic fatality- not dwi- unintentional (no offense)",
+    "id": "057495-2026",
+    "lat": 32.9403,
+    "lng": -96.7477,
+    "offense": "poss cont sub pen grp 1/1-b 1g < 4g",
     "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 2,
-    "date": "2026-01-10",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-04-23",
     "neighborhood": null
   }
 ]
