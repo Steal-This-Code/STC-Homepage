@@ -1,79 +1,13 @@
 [
   {
-    "id": "814576-2026",
-    "lat": 32.8245,
-    "lng": -96.786,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "apartment residence",
-    "hour": 12,
-    "date": "2026-02-10",
-    "neighborhood": "Knox Park"
-  },
-  {
-    "id": "800984-2026",
-    "lat": 32.8632,
-    "lng": -96.6981,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 15,
-    "date": "2026-01-12",
-    "neighborhood": null
-  },
-  {
-    "id": "816902-2026",
-    "lat": 32.8244,
-    "lng": -96.7895,
-    "offense": "traf vio -duty on strike unattended veh > or equal $200",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 0,
-    "date": "2026-08-19",
-    "neighborhood": "Knox Park"
-  },
-  {
-    "id": "018126-2026",
-    "lat": 32.7491,
-    "lng": -96.7609,
-    "offense": "robbery of individual (agg)",
-    "group": "violent",
-    "premise": "gas or service station",
-    "hour": 0,
-    "date": "2026-02-08",
-    "neighborhood": null
-  },
-  {
-    "id": "163531-2026",
-    "lat": 32.8195,
-    "lng": -96.7878,
-    "offense": "open building (no offense)",
-    "group": "other",
-    "premise": "retail store",
-    "hour": 5,
-    "date": "2026-11-06",
-    "neighborhood": "Knox Park"
-  },
-  {
-    "id": "823375-2026",
-    "lat": 32.8366,
-    "lng": -96.8325,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "community/ recreation center",
-    "hour": 22,
-    "date": "2026-11-07",
-    "neighborhood": null
-  },
-  {
-    "id": "110017-2026",
+    "id": "169913-2026",
     "lat": 32.8211,
-    "lng": -96.7884,
-    "offense": "dwi",
-    "group": "other",
+    "lng": -96.7879,
+    "offense": "motor vehicle theft",
+    "group": "property",
     "premise": "highway, street, alley etc",
-    "hour": 4,
-    "date": "2026-07-28",
+    "hour": 19,
+    "date": "2026-11-17",
     "neighborhood": "Knox Park"
   }
 ]

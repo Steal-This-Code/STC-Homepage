@@ -1,90 +1,13 @@
 [
   {
-    "id": "056243-2026",
-    "lat": 32.8926,
-    "lng": -96.7902,
-    "offense": "identity theft",
-    "group": "property",
-    "premise": "cyberspace",
-    "hour": 0,
-    "date": "2026-03-27",
-    "neighborhood": "Preston Hollow North"
-  },
-  {
-    "id": "056916-2026",
-    "lat": 32.8903,
-    "lng": -96.7728,
-    "offense": "crim mischief >or equal $750 < $2,500",
+    "id": "019256-2026",
+    "lat": 32.9094,
+    "lng": -96.8061,
+    "offense": "criminal trespass affidavit",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-04-21",
-    "neighborhood": "High Hollows"
-  },
-  {
-    "id": "056957-2026",
-    "lat": 32.9215,
-    "lng": -96.7978,
-    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
-    "group": "property",
-    "premise": "outdoor area public/private",
-    "hour": 8,
-    "date": "2026-04-13",
-    "neighborhood": "Preston Citadel"
-  },
-  {
-    "id": "057598-2026",
-    "lat": 32.9132,
-    "lng": -96.7722,
-    "offense": "crim mischief >or equal $750 < $2,500",
-    "group": "other",
-    "premise": "medical facility",
-    "hour": 8,
-    "date": "2026-04-23",
-    "neighborhood": null
-  },
-  {
-    "id": "057994-2026",
-    "lat": 32.8843,
-    "lng": -96.7972,
-    "offense": "theft from building> or equal $2500<$30k (not shoplift)",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 16,
-    "date": "2026-04-18",
-    "neighborhood": "Preston Hollow North"
-  },
-  {
-    "id": "057548-2026",
-    "lat": 32.8831,
-    "lng": -96.7707,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "hotel/motel/etc",
-    "hour": 19,
-    "date": "2026-04-22",
-    "neighborhood": null
-  },
-  {
-    "id": "057597-2026",
-    "lat": 32.9132,
-    "lng": -96.7722,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "medical facility",
-    "hour": 8,
-    "date": "2026-04-23",
-    "neighborhood": null
-  },
-  {
-    "id": "057557-2026",
-    "lat": 32.8854,
-    "lng": -96.7738,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 19,
-    "date": "2026-04-22",
+    "premise": "government facility",
+    "hour": 12,
+    "date": "2026-02-02",
     "neighborhood": null
   }
 ]

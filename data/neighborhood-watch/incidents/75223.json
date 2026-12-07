@@ -1,101 +1,13 @@
 [
   {
-    "id": "056223-2026",
-    "lat": 32.7812,
-    "lng": -96.7495,
-    "offense": "burglary of habitation - forced entry",
-    "group": "property",
-    "premise": "single family residence - vacant",
-    "hour": 0,
-    "date": "2026-04-19",
-    "neighborhood": null
-  },
-  {
-    "id": "055881-2026",
-    "lat": 32.7831,
-    "lng": -96.737,
-    "offense": "crim mischief > or equal $2,500 < $30k",
+    "id": "824912-2026",
+    "lat": 32.7948,
+    "lng": -96.7465,
+    "offense": "reckless damage",
     "group": "other",
-    "premise": "field/woods",
-    "hour": 19,
-    "date": "2026-04-19",
-    "neighborhood": null
-  },
-  {
-    "id": "056167-2026",
-    "lat": 32.7874,
-    "lng": -96.7583,
-    "offense": "burglary of building - no forced entry",
-    "group": "property",
-    "premise": "other",
-    "hour": 10,
-    "date": "2026-04-20",
-    "neighborhood": "Jubilee Park"
-  },
-  {
-    "id": "057448-2026",
-    "lat": 32.7856,
-    "lng": -96.7561,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "convenience store",
-    "hour": 15,
-    "date": "2026-04-22",
-    "neighborhood": null
-  },
-  {
-    "id": "058262-2026",
-    "lat": 32.7928,
-    "lng": -96.7305,
-    "offense": "collision inv damage to vehicle > or equal $200",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 11,
-    "date": "2026-04-24",
-    "neighborhood": null
-  },
-  {
-    "id": "057304-2026",
-    "lat": 32.7856,
-    "lng": -96.7561,
-    "offense": "poss marijuana >4oz< or equal 5lbs",
-    "group": "other",
-    "premise": "convenience store",
-    "hour": 15,
-    "date": "2026-04-22",
-    "neighborhood": null
-  },
-  {
-    "id": "057767-2026",
-    "lat": 32.7872,
-    "lng": -96.7521,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 1,
-    "date": "2026-04-23",
-    "neighborhood": null
-  },
-  {
-    "id": "057015-2026",
-    "lat": 32.7835,
-    "lng": -96.7485,
-    "offense": "crim mischief -preliminary investigation",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 23,
-    "date": "2026-04-17",
-    "neighborhood": null
-  },
-  {
-    "id": "057115-2026",
-    "lat": 32.7894,
-    "lng": -96.7412,
-    "offense": "missing person - critical (no offense)",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 7,
-    "date": "2026-04-22",
-    "neighborhood": "Owenwood"
+    "premise": "gas or service station",
+    "hour": 9,
+    "date": "2026-12-01",
+    "neighborhood": "Mount Auburn"
   }
 ]

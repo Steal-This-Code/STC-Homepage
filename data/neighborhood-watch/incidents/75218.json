@@ -1,90 +1,13 @@
 [
   {
-    "id": "057075-2026",
-    "lat": 32.8282,
-    "lng": -96.7093,
-    "offense": "criminal trespass warning",
+    "id": "055624-2026",
+    "lat": 32.8649,
+    "lng": -96.6703,
+    "offense": "poss marijuana <2oz",
     "group": "other",
-    "premise": "convenience store",
-    "hour": 7,
-    "date": "2026-04-22",
-    "neighborhood": null
-  },
-  {
-    "id": "055644-2026",
-    "lat": 32.8469,
-    "lng": -96.6932,
-    "offense": "natural death (no offense)",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 9,
+    "premise": "park",
+    "hour": 8,
     "date": "2026-04-19",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "056340-2026",
-    "lat": 32.81,
-    "lng": -96.7242,
-    "offense": "theft - wire fraud $30k <$150k",
-    "group": "property",
-    "premise": "cyberspace",
-    "hour": 0,
-    "date": "2026-02-22",
-    "neighborhood": "Highland on the Creek"
-  },
-  {
-    "id": "056816-2026",
-    "lat": 32.8456,
-    "lng": -96.6885,
-    "offense": "burglary of building - forced entry",
-    "group": "property",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 0,
-    "date": "2026-01-01",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "056802-2026",
-    "lat": 32.8533,
-    "lng": -96.6954,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 21,
-    "date": "2026-04-20",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "055920-2026",
-    "lat": 32.8452,
-    "lng": -96.7112,
-    "offense": "public intoxication",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 20,
-    "date": "2026-04-19",
-    "neighborhood": "Old Lake Highlands"
-  },
-  {
-    "id": "057962-2026",
-    "lat": 32.8337,
-    "lng": -96.7,
-    "offense": "theft of prop > or equal $750 <$2,500 (shoplift-not emp) pc31.03(e3)",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 20,
-    "date": "2026-04-23",
-    "neighborhood": null
-  },
-  {
-    "id": "057962-2026",
-    "lat": 32.8337,
-    "lng": -96.7,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "retail store",
-    "hour": 20,
-    "date": "2026-04-23",
     "neighborhood": null
   }
 ]
