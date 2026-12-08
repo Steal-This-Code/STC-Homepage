@@ -1,13 +1,112 @@
 [
   {
-    "id": "019256-2026",
-    "lat": 32.9094,
-    "lng": -96.8061,
-    "offense": "criminal trespass affidavit",
+    "id": "814209-2026",
+    "lat": 32.9096,
+    "lng": -96.7747,
+    "offense": "reckless damage",
     "group": "other",
-    "premise": "government facility",
+    "premise": "highway, street, alley etc",
     "hour": 12,
-    "date": "2026-02-02",
+    "date": "2026-07-08",
+    "neighborhood": null
+  },
+  {
+    "id": "806659-2026",
+    "lat": 32.8804,
+    "lng": -96.7724,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 17,
+    "date": "2026-03-29",
+    "neighborhood": null
+  },
+  {
+    "id": "812293-2026",
+    "lat": 32.8815,
+    "lng": -96.771,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 11,
+    "date": "2026-06-16",
+    "neighborhood": null
+  },
+  {
+    "id": "801826-2026",
+    "lat": 32.9116,
+    "lng": -96.8031,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 13,
+    "date": "2026-01-21",
+    "neighborhood": null
+  },
+  {
+    "id": "806152-2026",
+    "lat": 32.8804,
+    "lng": -96.7724,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 17,
+    "date": "2026-03-23",
+    "neighborhood": null
+  },
+  {
+    "id": "810956-2026",
+    "lat": 32.893,
+    "lng": -96.7722,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 12,
+    "date": "2026-05-28",
+    "neighborhood": null
+  },
+  {
+    "id": "003013-2026",
+    "lat": 32.9244,
+    "lng": -96.8026,
+    "offense": "fraud use/poss identifying info # items < 5",
+    "group": "property",
+    "premise": "bank/savings and loan",
+    "hour": 12,
+    "date": "2025-12-15",
+    "neighborhood": "Preston Citadel"
+  },
+  {
+    "id": "803257-2026",
+    "lat": 32.9086,
+    "lng": -96.7864,
+    "offense": "theft of prop > or equal $750 <$2,500 (not shoplift) pc31.03(e3)",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 20,
+    "date": "2026-02-13",
+    "neighborhood": "Hillcrest Forest"
+  },
+  {
+    "id": "030065-2026",
+    "lat": 32.921,
+    "lng": -96.8097,
+    "offense": "traf vio -duty on strike fix/hwy landscape > or equal $200 tc 550.025(b)2",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 5,
+    "date": "2026-03-03",
+    "neighborhood": null
+  },
+  {
+    "id": "059345-2026",
+    "lat": 32.8935,
+    "lng": -96.807,
+    "offense": "missing person (no offense)",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 12,
+    "date": "2026-04-26",
     "neighborhood": null
   }
 ]

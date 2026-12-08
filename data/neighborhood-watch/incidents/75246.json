@@ -1,35 +1,24 @@
 [
   {
-    "id": "057368-2026",
-    "lat": 32.7941,
-    "lng": -96.7682,
-    "offense": "possession of drug paraphernalia",
+    "id": "816227-2026",
+    "lat": 32.797,
+    "lng": -96.7683,
+    "offense": "bmv",
     "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 15,
-    "date": "2026-04-22",
+    "premise": "apartment parking lot",
+    "hour": 2,
+    "date": "2026-08-09",
     "neighborhood": "Peak's Addition"
   },
   {
-    "id": "057368-2026",
+    "id": "180289-2025",
     "lat": 32.7941,
     "lng": -96.7682,
-    "offense": "poss cont sub pen grp 1/1-b > or equals 1g<4g",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 15,
-    "date": "2026-04-22",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "057368-2026",
-    "lat": 32.7941,
-    "lng": -96.7682,
-    "offense": "poss marijuana >4oz< or equal 5lbs",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 15,
-    "date": "2026-04-22",
+    "offense": "burglary of habitation -no forced entry",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 1,
+    "date": "2025-12-18",
     "neighborhood": "Peak's Addition"
   }
 ]

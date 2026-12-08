@@ -1,13 +1,156 @@
 [
   {
-    "id": "156979-2026",
-    "lat": 32.8809,
-    "lng": -96.8912,
-    "offense": "poss marijuana <2oz",
+    "id": "812838-2026",
+    "lat": 32.8826,
+    "lng": -96.8971,
+    "offense": "bmv",
     "group": "other",
     "premise": "parking (business)",
+    "hour": 22,
+    "date": "2026-06-17",
+    "neighborhood": null
+  },
+  {
+    "id": "801369-2026",
+    "lat": 32.895,
+    "lng": -96.8951,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "grocery/supermarket",
+    "hour": 20,
+    "date": "2026-01-18",
+    "neighborhood": null
+  },
+  {
+    "id": "098779-2026",
+    "lat": 32.8814,
+    "lng": -96.8958,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "restaurant/food service/tabc location",
+    "hour": 12,
+    "date": "2026-07-07",
+    "neighborhood": null
+  },
+  {
+    "id": "176550-2025",
+    "lat": 32.8982,
+    "lng": -96.8811,
+    "offense": "possession of drug paraphernalia",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 14,
+    "date": "2025-12-10",
+    "neighborhood": null
+  },
+  {
+    "id": "012530-2026",
+    "lat": 32.8878,
+    "lng": -96.8785,
+    "offense": "assault - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "single family residence - occupied",
     "hour": 17,
-    "date": "2026-10-24",
-    "neighborhood": "Bachman"
+    "date": "2026-01-26",
+    "neighborhood": null
+  },
+  {
+    "id": "102995-2026",
+    "lat": 32.889,
+    "lng": -96.8905,
+    "offense": "solicitations to occupants of vehicles on public roadways",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 23,
+    "date": "2026-07-14",
+    "neighborhood": null
+  },
+  {
+    "id": "804091-2026",
+    "lat": 32.8991,
+    "lng": -96.8532,
+    "offense": "fraud use/poss identifying info-preliminary investigation",
+    "group": "property",
+    "premise": "financial institution",
+    "hour": 6,
+    "date": "2026-01-17",
+    "neighborhood": "Northaven Park"
+  },
+  {
+    "id": "162684-2026",
+    "lat": 32.8955,
+    "lng": -96.8995,
+    "offense": "criminal trespass",
+    "group": "other",
+    "premise": "convenience store",
+    "hour": 13,
+    "date": "2026-11-04",
+    "neighborhood": null
+  },
+  {
+    "id": "050044-2026",
+    "lat": 32.9059,
+    "lng": -96.8752,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 18,
+    "date": "2026-04-08",
+    "neighborhood": null
+  },
+  {
+    "id": "149098-2026",
+    "lat": 32.9089,
+    "lng": -96.858,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 19,
+    "date": "2026-10-09",
+    "neighborhood": "Park Forest"
+  },
+  {
+    "id": "804968-2026",
+    "lat": 32.8807,
+    "lng": -96.821,
+    "offense": "crim mischief >or equal $750 < $2,500",
+    "group": "other",
+    "premise": "construction site",
+    "hour": 11,
+    "date": "2026-03-03",
+    "neighborhood": "Mayflower Estates"
+  },
+  {
+    "id": "174935-2026",
+    "lat": 32.8941,
+    "lng": -96.8703,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-11-28",
+    "neighborhood": null
+  },
+  {
+    "id": "024315-2026",
+    "lat": 32.9053,
+    "lng": -96.8818,
+    "offense": "theft of prop <$100 - other than shoplift",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 0,
+    "date": "2026-02-17",
+    "neighborhood": null
+  },
+  {
+    "id": "007810-2026",
+    "lat": 32.8834,
+    "lng": -96.8814,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 9,
+    "date": "2026-01-15",
+    "neighborhood": null
   }
 ]

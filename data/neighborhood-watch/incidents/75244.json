@@ -1,24 +1,46 @@
 [
   {
-    "id": "800257-2026",
-    "lat": 32.9108,
-    "lng": -96.8536,
-    "offense": "bmv",
+    "id": "802920-2026",
+    "lat": 32.9383,
+    "lng": -96.8415,
+    "offense": "lost property (no offense)",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 21,
-    "date": "2025-12-27",
+    "premise": "apartment complex/building",
+    "hour": 19,
+    "date": "2026-01-23",
+    "neighborhood": null
+  },
+  {
+    "id": "819695-2026",
+    "lat": 32.9255,
+    "lng": -96.827,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 20,
+    "date": "2026-09-25",
+    "neighborhood": null
+  },
+  {
+    "id": "805052-2026",
+    "lat": 32.9224,
+    "lng": -96.8405,
+    "offense": "interfere w/ child custody",
+    "group": "other",
+    "premise": "grocery/supermarket",
+    "hour": 18,
+    "date": "2026-03-06",
     "neighborhood": "Glen Meadow Estates"
   },
   {
-    "id": "057403-2026",
-    "lat": 32.9255,
-    "lng": -96.8342,
-    "offense": "collision inv damage to vehicle > or equal $200",
+    "id": "012966-2026",
+    "lat": 32.9118,
+    "lng": -96.8232,
+    "offense": "bmv",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 17,
-    "date": "2026-04-14",
-    "neighborhood": null
+    "hour": 13,
+    "date": "2026-01-28",
+    "neighborhood": "Forestcrest Estates"
   }
 ]

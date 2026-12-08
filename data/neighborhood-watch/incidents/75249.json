@@ -1,24 +1,46 @@
 [
   {
-    "id": "056392-2026",
-    "lat": 32.6565,
-    "lng": -96.9611,
-    "offense": "abandoned property (no offense)",
+    "id": "804780-2026",
+    "lat": 32.6455,
+    "lng": -96.9449,
+    "offense": "lost property (no offense)",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 17,
-    "date": "2026-04-20",
-    "neighborhood": null
+    "premise": "single family residence - occupied",
+    "hour": 9,
+    "date": "2026-03-02",
+    "neighborhood": "Woods-Sugarberry"
   },
   {
-    "id": "057707-2026",
-    "lat": 32.6291,
-    "lng": -96.9473,
-    "offense": "traf vio -duty on strike unattended veh > or equal $200",
+    "id": "817891-2026",
+    "lat": 32.6544,
+    "lng": -96.9679,
+    "offense": "bmv",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-04-23",
+    "hour": 3,
+    "date": "2026-09-05",
+    "neighborhood": "Mountain Ridge"
+  },
+  {
+    "id": "806287-2026",
+    "lat": 32.6321,
+    "lng": -96.9447,
+    "offense": "theft of prop > or equal $750 <$2,500 (shoplift-not emp) pc31.03(e3)",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 15,
+    "date": "2026-03-20",
     "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "098283-2026",
+    "lat": 32.6586,
+    "lng": -96.9479,
+    "offense": "missing person (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 12,
+    "date": "2026-07-06",
+    "neighborhood": "Summit Parc"
   }
 ]

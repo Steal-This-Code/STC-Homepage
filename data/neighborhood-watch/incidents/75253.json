@@ -1,68 +1,46 @@
 [
   {
-    "id": "056439-2026",
-    "lat": 32.6722,
-    "lng": -96.593,
-    "offense": "vio protective order",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 9,
-    "date": "2026-04-18",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "056435-2026",
-    "lat": 32.6586,
-    "lng": -96.6254,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 17,
-    "date": "2026-04-20",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "056543-2026",
-    "lat": 32.6832,
-    "lng": -96.606,
-    "offense": "open building (no offense)",
-    "group": "other",
-    "premise": "single family residence - vacant",
-    "hour": 18,
-    "date": "2026-04-20",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "057806-2026",
-    "lat": 32.6808,
-    "lng": -96.5976,
-    "offense": "theft - wire fraud $750 <$2500",
-    "group": "property",
-    "premise": "cyberspace",
-    "hour": 8,
-    "date": "2026-04-04",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "057163-2026",
-    "lat": 32.6926,
-    "lng": -96.601,
-    "offense": "injured person - firearm injury (no offense)",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 9,
-    "date": "2026-04-22",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "057792-2026",
-    "lat": 32.6632,
-    "lng": -96.6239,
+    "id": "160087-2026",
+    "lat": 32.6964,
+    "lng": -96.6143,
     "offense": "discharge firearm in certain municipalities",
     "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 13,
+    "date": "2026-10-30",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "804122-2026",
+    "lat": 32.6848,
+    "lng": -96.6135,
+    "offense": "crim mischief >or equal $750 < $2,500",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 18,
+    "date": "2026-01-30",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "002011-2026",
+    "lat": 32.6836,
+    "lng": -96.6055,
+    "offense": "motor vehicle theft",
+    "group": "property",
     "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-04-23",
+    "hour": 22,
+    "date": "2026-01-04",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "075164-2026",
+    "lat": 32.6812,
+    "lng": -96.5984,
+    "offense": "theft of prop (auto acc) <$100 - (not emp)",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-05-24",
     "neighborhood": "Kleberg"
   }
 ]

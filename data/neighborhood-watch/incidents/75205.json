@@ -1,13 +1,112 @@
 [
   {
-    "id": "169913-2026",
-    "lat": 32.8211,
-    "lng": -96.7879,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
+    "id": "825895-2025",
+    "lat": 32.817,
+    "lng": -96.7914,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 7,
+    "date": "2025-12-15",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "820265-2026",
+    "lat": 32.8279,
+    "lng": -96.7863,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "other",
     "hour": 19,
-    "date": "2026-11-17",
+    "date": "2026-09-23",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "803544-2026",
+    "lat": 32.8253,
+    "lng": -96.7862,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 22,
+    "date": "2026-02-11",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "807175-2026",
+    "lat": 32.8214,
+    "lng": -96.7899,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "apartment parking lot",
+    "hour": 14,
+    "date": "2026-04-05",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "821314-2026",
+    "lat": 32.8416,
+    "lng": -96.7867,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "other",
+    "hour": 13,
+    "date": "2026-10-17",
+    "neighborhood": null
+  },
+  {
+    "id": "179457-2025",
+    "lat": 32.8305,
+    "lng": -96.7825,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "apartment parking lot",
+    "hour": 11,
+    "date": "2025-12-16",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "802123-2026",
+    "lat": 32.8214,
+    "lng": -96.7877,
+    "offense": "accident inv damage to vehicle <$200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 17,
+    "date": "2026-01-30",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "817833-2026",
+    "lat": 32.8476,
+    "lng": -96.8134,
+    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 10,
+    "date": "2026-09-03",
+    "neighborhood": null
+  },
+  {
+    "id": "805987-2026",
+    "lat": 32.8245,
+    "lng": -96.786,
+    "offense": "crim mischief > or equal $2,500 < $30k",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 20,
+    "date": "2026-03-18",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "814474-2026",
+    "lat": 32.8214,
+    "lng": -96.7877,
+    "offense": "theft of prop > or equal $750 <$2,500 (not shoplift) pc31.03(e3)",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 19,
+    "date": "2026-07-09",
     "neighborhood": "Knox Park"
   }
 ]

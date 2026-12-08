@@ -1,79 +1,57 @@
 [
   {
-    "id": "826252-2025",
+    "id": "813098-2026",
+    "lat": 32.9061,
+    "lng": -96.921,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "hotel/motel/etc",
+    "hour": 20,
+    "date": "2026-06-23",
+    "neighborhood": null
+  },
+  {
+    "id": "803728-2026",
+    "lat": 32.9101,
+    "lng": -96.8938,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 14,
+    "date": "2026-02-19",
+    "neighborhood": null
+  },
+  {
+    "id": "185284-2025",
+    "lat": 32.91,
+    "lng": -96.8744,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "entertainment/sports venue",
+    "hour": 14,
+    "date": "2025-12-28",
+    "neighborhood": null
+  },
+  {
+    "id": "021003-2026",
+    "lat": 32.9159,
+    "lng": -96.8608,
+    "offense": "unlawful carrying weapon",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-02-13",
+    "neighborhood": null
+  },
+  {
+    "id": "176379-2026",
     "lat": 32.9097,
     "lng": -96.8564,
-    "offense": "lost property (no offense)",
+    "offense": "criminal trespass warning",
     "group": "other",
     "premise": "gas or service station",
-    "hour": 16,
-    "date": "2025-12-18",
-    "neighborhood": null
-  },
-  {
-    "id": "056294-2026",
-    "lat": 32.9094,
-    "lng": -96.8816,
-    "offense": "fictitious license plate",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-04-20",
-    "neighborhood": null
-  },
-  {
-    "id": "056092-2026",
-    "lat": 32.9164,
-    "lng": -96.8619,
-    "offense": "collision inv damage to vehicle > or equal $200",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 4,
-    "date": "2026-04-20",
-    "neighborhood": null
-  },
-  {
-    "id": "057506-2026",
-    "lat": 32.91,
-    "lng": -96.8744,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "parking (business)",
-    "hour": 23,
-    "date": "2026-04-22",
-    "neighborhood": null
-  },
-  {
-    "id": "057506-2026",
-    "lat": 32.91,
-    "lng": -96.8744,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "parking (business)",
-    "hour": 23,
-    "date": "2026-04-22",
-    "neighborhood": null
-  },
-  {
-    "id": "057228-2026",
-    "lat": 32.9139,
-    "lng": -96.8663,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-04-21",
-    "neighborhood": null
-  },
-  {
-    "id": "057228-2026",
-    "lat": 32.9139,
-    "lng": -96.8663,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-04-21",
+    "hour": 20,
+    "date": "2026-12-01",
     "neighborhood": null
   }
 ]
