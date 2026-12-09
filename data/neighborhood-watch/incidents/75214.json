@@ -1,145 +1,24 @@
 [
   {
-    "id": "824534-2026",
-    "lat": 32.8019,
-    "lng": -96.7651,
-    "offense": "bmv",
+    "id": "032045-2026",
+    "lat": 32.8018,
+    "lng": -96.7637,
+    "offense": "suspicious person mir (miscellaneous incident report no offense)",
     "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 0,
-    "date": "2026-11-26",
-    "neighborhood": "Munger Place"
-  },
-  {
-    "id": "803876-2026",
-    "lat": 32.8006,
-    "lng": -96.7593,
-    "offense": "bmv (of auto accessory) (p.c. 30.04(a))",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 0,
-    "date": "2026-02-23",
-    "neighborhood": null
-  },
-  {
-    "id": "813264-2026",
-    "lat": 32.8293,
-    "lng": -96.7553,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 3,
-    "date": "2026-07-04",
-    "neighborhood": "Wilshire Heights"
-  },
-  {
-    "id": "811159-2026",
-    "lat": 32.8293,
-    "lng": -96.7543,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 6,
-    "date": "2026-06-01",
-    "neighborhood": "Wilshire Heights"
-  },
-  {
-    "id": "801928-2026",
-    "lat": 32.8097,
-    "lng": -96.7298,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 5,
-    "date": "2026-01-23",
-    "neighborhood": null
-  },
-  {
-    "id": "178557-2025",
-    "lat": 32.8006,
-    "lng": -96.7593,
-    "offense": "motor vehicle theft",
-    "group": "property",
     "premise": "highway, street, alley etc",
     "hour": 21,
-    "date": "2025-12-13",
-    "neighborhood": null
-  },
-  {
-    "id": "816489-2026",
-    "lat": 32.8132,
-    "lng": -96.7342,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 12,
-    "date": "2026-08-14",
-    "neighborhood": "Lakewood Hills or Gastonwood / Coronado Hills"
-  },
-  {
-    "id": "064176-2026",
-    "lat": 32.8008,
-    "lng": -96.7566,
-    "offense": "traf vio -duty on strike unattended veh > or equal $200",
-    "group": "other",
-    "premise": "convenience store",
-    "hour": 14,
-    "date": "2026-05-05",
-    "neighborhood": null
-  },
-  {
-    "id": "813878-2026",
-    "lat": 32.8514,
-    "lng": -96.7333,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 17,
-    "date": "2026-07-10",
-    "neighborhood": null
-  },
-  {
-    "id": "087630-2026",
-    "lat": 32.7983,
-    "lng": -96.7603,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "apartment residence",
-    "hour": 18,
-    "date": "2026-06-16",
+    "date": "2026-03-06",
     "neighborhood": "Munger Place"
   },
   {
-    "id": "802090-2026",
-    "lat": 32.8131,
-    "lng": -96.7303,
-    "offense": "reckless damage",
+    "id": "034638-2026",
+    "lat": 32.856,
+    "lng": -96.7495,
+    "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 16,
-    "date": "2026-01-26",
-    "neighborhood": "Lakewood"
-  },
-  {
-    "id": "820645-2026",
-    "lat": 32.8084,
-    "lng": -96.7622,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 4,
-    "date": "2026-10-10",
-    "neighborhood": "Swiss Avenue"
-  },
-  {
-    "id": "816469-2026",
-    "lat": 32.8355,
-    "lng": -96.7536,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "condominium/townhome residence",
-    "hour": 15,
-    "date": "2026-08-16",
-    "neighborhood": "Wilshire Heights"
+    "premise": "grocery/supermarket",
+    "hour": 19,
+    "date": "2026-03-11",
+    "neighborhood": null
   }
 ]

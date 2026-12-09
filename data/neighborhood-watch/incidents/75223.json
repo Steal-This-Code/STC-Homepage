@@ -1,68 +1,46 @@
 [
   {
-    "id": "826522-2025",
-    "lat": 32.8066,
-    "lng": -96.7376,
-    "offense": "bmv",
+    "id": "031965-2026",
+    "lat": 32.8033,
+    "lng": -96.7357,
+    "offense": "poss marijuana <2oz",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2025-12-23",
-    "neighborhood": "Hollywood Heights / Santa Monica"
+    "hour": 18,
+    "date": "2026-03-06",
+    "neighborhood": null
   },
   {
-    "id": "810666-2026",
-    "lat": 32.7832,
-    "lng": -96.7341,
-    "offense": "reckless damage",
+    "id": "032403-2026",
+    "lat": 32.7899,
+    "lng": -96.7491,
+    "offense": "assault (agg) -serious bodily injury",
+    "group": "violent",
+    "premise": "parking lot (park)",
+    "hour": 21,
+    "date": "2026-03-05",
+    "neighborhood": null
+  },
+  {
+    "id": "036594-2026",
+    "lat": 32.781,
+    "lng": -96.737,
+    "offense": "poss marijuana <2oz",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 20,
-    "date": "2026-05-23",
+    "hour": 5,
+    "date": "2026-03-15",
     "neighborhood": "Dolphin Heights"
   },
   {
-    "id": "141859-2026",
-    "lat": 32.7995,
-    "lng": -96.7541,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 2,
-    "date": "2026-09-26",
-    "neighborhood": null
-  },
-  {
-    "id": "012956-2026",
-    "lat": 32.7864,
-    "lng": -96.7517,
-    "offense": "motor vehicle theft - attempt",
-    "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 19,
-    "date": "2026-01-23",
-    "neighborhood": null
-  },
-  {
-    "id": "177596-2025",
+    "id": "041782-2026",
     "lat": 32.7954,
     "lng": -96.7364,
     "offense": "motor vehicle theft",
     "group": "property",
-    "premise": "park",
-    "hour": 10,
-    "date": "2025-12-12",
-    "neighborhood": null
-  },
-  {
-    "id": "033896-2026",
-    "lat": 32.7862,
-    "lng": -96.7613,
-    "offense": "poss cont sub pen grp 1/1-b > or equals 1g<4g",
-    "group": "other",
-    "premise": "daycare facility",
+    "premise": "entertainment/sports venue",
     "hour": 7,
-    "date": "2026-03-10",
-    "neighborhood": "Jubilee Park"
+    "date": "2026-03-24",
+    "neighborhood": null
   }
 ]

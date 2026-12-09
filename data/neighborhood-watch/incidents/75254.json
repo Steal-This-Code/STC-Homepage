@@ -1,68 +1,13 @@
 [
   {
-    "id": "825168-2026",
-    "lat": 32.9415,
-    "lng": -96.8138,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 10,
-    "date": "2026-12-05",
-    "neighborhood": null
-  },
-  {
-    "id": "059623-2026",
-    "lat": 32.9438,
-    "lng": -96.8088,
-    "offense": "assault -bodily injury only",
-    "group": "violent",
-    "premise": "apartment residence",
-    "hour": 4,
-    "date": "2026-04-25",
-    "neighborhood": null
-  },
-  {
-    "id": "120208-2026",
-    "lat": 32.9496,
-    "lng": -96.82,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 12,
-    "date": "2026-07-16",
-    "neighborhood": null
-  },
-  {
-    "id": "140064-2026",
-    "lat": 32.94,
-    "lng": -96.8088,
-    "offense": "injured person- public property (other than firearm) (no offense)",
-    "group": "other",
-    "premise": "lake/waterway/beach",
-    "hour": 23,
-    "date": "2026-09-22",
-    "neighborhood": null
-  },
-  {
-    "id": "130375-2026",
-    "lat": 32.9402,
-    "lng": -96.8111,
-    "offense": "bmv",
+    "id": "046088-2026",
+    "lat": 32.9407,
+    "lng": -96.8143,
+    "offense": "found property (no offense)",
     "group": "other",
     "premise": "apartment complex/building",
-    "hour": 22,
-    "date": "2026-08-30",
-    "neighborhood": null
-  },
-  {
-    "id": "807516-2026",
-    "lat": 32.94,
-    "lng": -96.7695,
-    "offense": "theft from building> or equal $100<$750 (not shoplift)",
-    "group": "property",
-    "premise": "bank/savings and loan",
-    "hour": 16,
-    "date": "2026-03-29",
+    "hour": 0,
+    "date": "2026-04-01",
     "neighborhood": null
   }
 ]

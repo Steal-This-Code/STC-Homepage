@@ -1,79 +1,35 @@
 [
   {
-    "id": "825139-2026",
-    "lat": 32.9592,
-    "lng": -96.8169,
-    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 16,
-    "date": "2026-12-07",
-    "neighborhood": null
-  },
-  {
-    "id": "097441-2026",
-    "lat": 32.9772,
-    "lng": -96.8065,
-    "offense": "unexplained death (no offense)",
+    "id": "032068-2026",
+    "lat": 32.9777,
+    "lng": -96.7699,
+    "offense": "diversion public intox",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 22,
-    "date": "2026-07-04",
-    "neighborhood": "Preston Trail"
-  },
-  {
-    "id": "823184-2026",
-    "lat": 32.9592,
-    "lng": -96.8169,
-    "offense": "theft by deception (fraud) <$100",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 18,
-    "date": "2026-11-08",
+    "premise": "restaurant/food service/tabc location",
+    "hour": 21,
+    "date": "2026-03-06",
     "neighborhood": null
   },
   {
-    "id": "052030-2026",
-    "lat": 32.963,
-    "lng": -96.7886,
-    "offense": "bmv",
+    "id": "032131-2026",
+    "lat": 32.9777,
+    "lng": -96.7699,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "restaurant/food service/tabc location",
+    "hour": 21,
+    "date": "2026-03-06",
+    "neighborhood": null
+  },
+  {
+    "id": "032519-2026",
+    "lat": 32.9592,
+    "lng": -96.8169,
+    "offense": "uumv - unauth use motor vehicle (poss/operate)",
     "group": "other",
     "premise": "parking (business)",
-    "hour": 19,
-    "date": "2026-04-11",
-    "neighborhood": null
-  },
-  {
-    "id": "813063-2026",
-    "lat": 32.9628,
-    "lng": -96.787,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "retail store",
-    "hour": 15,
-    "date": "2026-06-27",
-    "neighborhood": null
-  },
-  {
-    "id": "081802-2026",
-    "lat": 32.9763,
-    "lng": -96.8238,
-    "offense": "theft of prop (auto acc) <$100 - (not emp)",
-    "group": "property",
-    "premise": "auto dealership new/used",
     "hour": 17,
-    "date": "2026-05-13",
-    "neighborhood": null
-  },
-  {
-    "id": "803498-2026",
-    "lat": 32.9827,
-    "lng": -96.7695,
-    "offense": "theft of prop <$100 -shoplifting - (not by employee)",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 7,
-    "date": "2025-12-20",
+    "date": "2026-03-07",
     "neighborhood": null
   }
 ]

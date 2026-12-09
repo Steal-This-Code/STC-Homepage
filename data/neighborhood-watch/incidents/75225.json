@@ -1,46 +1,24 @@
 [
   {
-    "id": "033009-2026",
-    "lat": 32.8717,
-    "lng": -96.772,
-    "offense": "abandoned property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-03-08",
-    "neighborhood": null
-  },
-  {
-    "id": "826355-2025",
+    "id": "031206-2026",
     "lat": 32.8668,
     "lng": -96.7729,
-    "offense": "bmv",
+    "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 21,
-    "date": "2025-12-17",
-    "neighborhood": null
-  },
-  {
-    "id": "012429-2026",
-    "lat": 32.8626,
-    "lng": -96.8114,
-    "offense": "natural death (no offense)",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 5,
-    "date": "2026-01-27",
-    "neighborhood": null
-  },
-  {
-    "id": "824629-2026",
-    "lat": 32.8668,
-    "lng": -96.7729,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "parking (business)",
+    "premise": "shopping mall",
     "hour": 11,
-    "date": "2026-11-27",
+    "date": "2026-03-05",
+    "neighborhood": null
+  },
+  {
+    "id": "039697-2026",
+    "lat": 32.8651,
+    "lng": -96.8105,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "bank/savings and loan",
+    "hour": 0,
+    "date": "2026-03-21",
     "neighborhood": null
   }
 ]

@@ -1,112 +1,13 @@
 [
   {
-    "id": "807034-2026",
-    "lat": 32.8429,
-    "lng": -96.718,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "park",
-    "hour": 19,
-    "date": "2026-04-02",
-    "neighborhood": null
-  },
-  {
-    "id": "047327-2026",
-    "lat": 32.8507,
-    "lng": -96.6929,
-    "offense": "natural death (no offense)",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 9,
-    "date": "2026-04-03",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "808384-2026",
-    "lat": 32.8353,
-    "lng": -96.7022,
-    "offense": "theft of service > or equal $100 <$750 pc31.04(e2)",
-    "group": "property",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 17,
-    "date": "2025-12-13",
-    "neighborhood": null
-  },
-  {
-    "id": "011404-2026",
-    "lat": 32.8352,
-    "lng": -96.7053,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "medical facility",
-    "hour": 19,
-    "date": "2026-01-23",
-    "neighborhood": null
-  },
-  {
-    "id": "823732-2026",
-    "lat": 32.8635,
-    "lng": -96.6737,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "auto dealership new/used",
-    "hour": 0,
-    "date": "2026-11-02",
-    "neighborhood": null
-  },
-  {
-    "id": "150436-2026",
-    "lat": 32.8485,
-    "lng": -96.6856,
-    "offense": "burglary of building - forced entry",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 21,
-    "date": "2026-10-11",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "804819-2026",
-    "lat": 32.8485,
-    "lng": -96.6856,
-    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 11,
-    "date": "2026-03-06",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "104644-2026",
-    "lat": 32.8419,
-    "lng": -96.692,
-    "offense": "collision inv damage to vehicle > or equal $200",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 23,
-    "date": "2026-07-17",
-    "neighborhood": null
-  },
-  {
-    "id": "048357-2026",
-    "lat": 32.8583,
-    "lng": -96.6789,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 9,
-    "date": "2026-04-05",
-    "neighborhood": null
-  },
-  {
-    "id": "814079-2026",
-    "lat": 32.8304,
-    "lng": -96.7176,
+    "id": "032829-2026",
+    "lat": 32.8582,
+    "lng": -96.7102,
     "offense": "bmv",
     "group": "other",
-    "premise": "parking lot (park)",
-    "hour": 20,
-    "date": "2026-07-10",
-    "neighborhood": null
+    "premise": "highway, street, alley etc",
+    "hour": 9,
+    "date": "2026-03-07",
+    "neighborhood": "Old Lake Highlands"
   }
 ]
