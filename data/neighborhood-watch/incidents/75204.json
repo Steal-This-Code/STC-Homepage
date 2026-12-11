@@ -1,101 +1,13 @@
 [
   {
-    "id": "032243-2026",
-    "lat": 32.8052,
-    "lng": -96.7893,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 3,
-    "date": "2026-03-07",
-    "neighborhood": "Cityplace"
-  },
-  {
-    "id": "032709-2026",
-    "lat": 32.7855,
-    "lng": -96.7891,
-    "offense": "injured person- public property (other than firearm) (no offense)",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 0,
-    "date": "2026-03-08",
-    "neighborhood": "Baylor / Meadows"
-  },
-  {
-    "id": "032446-2026",
-    "lat": 32.8029,
-    "lng": -96.7746,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "apartment residence",
-    "hour": 0,
-    "date": "2026-03-01",
-    "neighborhood": "Fitzhugh / Capitol"
-  },
-  {
-    "id": "032065-2026",
-    "lat": 32.801,
-    "lng": -96.7727,
-    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 21,
-    "date": "2026-03-06",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "032273-2026",
-    "lat": 32.8058,
-    "lng": -96.8006,
-    "offense": "motor vehicle theft - attempt",
-    "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 21,
-    "date": "2026-03-06",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "032273-2026",
-    "lat": 32.8058,
-    "lng": -96.8006,
-    "offense": "motor vehicle theft - attempt",
-    "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 21,
-    "date": "2026-03-06",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "034273-2026",
-    "lat": 32.7881,
-    "lng": -96.79,
+    "id": "026707-2026",
+    "lat": 32.807,
+    "lng": -96.7969,
     "offense": "motor vehicle theft",
     "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 7,
-    "date": "2026-03-08",
-    "neighborhood": "Baylor / Meadows"
-  },
-  {
-    "id": "039791-2026",
-    "lat": 32.7993,
-    "lng": -96.7886,
-    "offense": "motor vehicle theft - attempt",
-    "group": "property",
-    "premise": "apartment parking lot",
-    "hour": 22,
-    "date": "2026-03-20",
-    "neighborhood": "Roseland"
-  },
-  {
-    "id": "040782-2026",
-    "lat": 32.7994,
-    "lng": -96.803,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 12,
-    "date": "2026-03-22",
-    "neighborhood": "Oak Lawn"
+    "premise": "parking (business)",
+    "hour": 21,
+    "date": "2026-02-16",
+    "neighborhood": "Cityplace"
   }
 ]

@@ -1,68 +1,35 @@
 [
   {
-    "id": "032706-2026",
-    "lat": 32.7837,
-    "lng": -96.8097,
-    "offense": "open building (no offense)",
-    "group": "other",
-    "premise": "abandoned/condemned structure",
-    "hour": 21,
-    "date": "2026-03-07",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "033833-2026",
-    "lat": 32.782,
-    "lng": -96.8079,
-    "offense": "diversion public intox",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-03-10",
-    "neighborhood": "West End Historic District"
-  },
-  {
-    "id": "040905-2026",
-    "lat": 32.7804,
-    "lng": -96.8004,
+    "id": "143399-2026",
+    "lat": 32.7795,
+    "lng": -96.8008,
     "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 3,
-    "date": "2026-03-23",
+    "premise": "hotel/motel/etc",
+    "hour": 2,
+    "date": "2026-09-29",
     "neighborhood": "Main Street District"
   },
   {
-    "id": "042355-2026",
-    "lat": 32.7821,
-    "lng": -96.8074,
-    "offense": "poss marijuana <2oz",
+    "id": "147948-2026",
+    "lat": 32.7758,
+    "lng": -96.804,
+    "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "park",
-    "hour": 19,
-    "date": "2026-03-25",
-    "neighborhood": "West End Historic District"
+    "premise": "hotel/motel/etc",
+    "hour": 17,
+    "date": "2026-10-07",
+    "neighborhood": "Civic Center District"
   },
   {
-    "id": "046892-2026",
-    "lat": 32.7821,
-    "lng": -96.8041,
+    "id": "162474-2026",
+    "lat": 32.7795,
+    "lng": -96.8008,
     "offense": "criminal trespass warning",
     "group": "other",
     "premise": "convenience store",
-    "hour": 1,
-    "date": "2026-04-03",
-    "neighborhood": "West End Historic District"
-  },
-  {
-    "id": "047694-2026",
-    "lat": 32.7804,
-    "lng": -96.8043,
-    "offense": "theft - preliminary investigation",
-    "group": "property",
-    "premise": "parking (business)",
-    "hour": 22,
-    "date": "2026-04-03",
+    "hour": 2,
+    "date": "2026-11-04",
     "neighborhood": "Main Street District"
   }
 ]

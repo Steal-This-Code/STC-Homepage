@@ -1,24 +1,13 @@
 [
   {
-    "id": "032045-2026",
-    "lat": 32.8018,
-    "lng": -96.7637,
-    "offense": "suspicious person mir (miscellaneous incident report no offense)",
+    "id": "022779-2026",
+    "lat": 32.8017,
+    "lng": -96.754,
+    "offense": "bmv",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-03-06",
-    "neighborhood": "Munger Place"
-  },
-  {
-    "id": "034638-2026",
-    "lat": 32.856,
-    "lng": -96.7495,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "grocery/supermarket",
-    "hour": 19,
-    "date": "2026-03-11",
+    "hour": 7,
+    "date": "2026-02-17",
     "neighborhood": null
   }
 ]
