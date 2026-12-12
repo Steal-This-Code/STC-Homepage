@@ -1,13 +1,35 @@
 [
   {
-    "id": "032266-2026",
-    "lat": 32.7946,
-    "lng": -96.7662,
-    "offense": "theft of prop > or equal $750 <$2,500 (not shoplift) pc31.03(e3)",
-    "group": "property",
-    "premise": "outdoor area public/private",
-    "hour": 14,
-    "date": "2026-03-06",
+    "id": "003196-2026",
+    "lat": 32.7966,
+    "lng": -96.7727,
+    "offense": "criminal trespass affidavit",
+    "group": "other",
+    "premise": "retail store",
+    "hour": 0,
+    "date": "2026-01-07",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "003683-2026",
+    "lat": 32.793,
+    "lng": -96.7785,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 11,
+    "date": "2026-01-08",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "005165-2026",
+    "lat": 32.7944,
+    "lng": -96.7757,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "commercial property occupied/vacant",
+    "hour": 11,
+    "date": "2026-01-11",
     "neighborhood": "Peak's Addition"
   }
 ]

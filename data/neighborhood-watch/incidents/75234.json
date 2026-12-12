@@ -1,57 +1,101 @@
 [
   {
-    "id": "813098-2026",
-    "lat": 32.9061,
-    "lng": -96.921,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "hotel/motel/etc",
-    "hour": 20,
-    "date": "2026-06-23",
-    "neighborhood": null
-  },
-  {
-    "id": "803728-2026",
-    "lat": 32.9101,
-    "lng": -96.8938,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 14,
-    "date": "2026-02-19",
-    "neighborhood": null
-  },
-  {
-    "id": "185284-2025",
+    "id": "002064-2026",
     "lat": 32.91,
     "lng": -96.8744,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "entertainment/sports venue",
-    "hour": 14,
-    "date": "2025-12-28",
-    "neighborhood": null
-  },
-  {
-    "id": "021003-2026",
-    "lat": 32.9159,
-    "lng": -96.8608,
-    "offense": "unlawful carrying weapon",
-    "group": "violent",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-02-13",
-    "neighborhood": null
-  },
-  {
-    "id": "176379-2026",
-    "lat": 32.9097,
-    "lng": -96.8564,
-    "offense": "criminal trespass warning",
+    "offense": "bmv",
     "group": "other",
-    "premise": "gas or service station",
-    "hour": 20,
-    "date": "2026-12-01",
+    "premise": "outdoor area public/private",
+    "hour": 22,
+    "date": "2026-01-03",
+    "neighborhood": null
+  },
+  {
+    "id": "003354-2026",
+    "lat": 32.9104,
+    "lng": -96.8815,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-01-07",
+    "neighborhood": null
+  },
+  {
+    "id": "002196-2026",
+    "lat": 32.9172,
+    "lng": -96.8589,
+    "offense": "traf vio -duty on strike fix/hwy landscape > or equal $200 tc 550.025(b)2",
+    "group": "other",
+    "premise": "business office",
+    "hour": 14,
+    "date": "2026-01-05",
+    "neighborhood": null
+  },
+  {
+    "id": "004110-2026",
+    "lat": 32.9108,
+    "lng": -96.8959,
+    "offense": "possession of stolen property",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 12,
+    "date": "2026-01-09",
+    "neighborhood": null
+  },
+  {
+    "id": "002811-2026",
+    "lat": 32.9111,
+    "lng": -96.8608,
+    "offense": "natural death (no offense)",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 18,
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "004110-2026",
+    "lat": 32.9108,
+    "lng": -96.8959,
+    "offense": "recovered out of town stolen vehicle (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 12,
+    "date": "2026-01-09",
+    "neighborhood": null
+  },
+  {
+    "id": "004517-2026",
+    "lat": 32.9101,
+    "lng": -96.8608,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "other",
+    "hour": 23,
+    "date": "2026-01-09",
+    "neighborhood": null
+  },
+  {
+    "id": "005297-2026",
+    "lat": 32.9131,
+    "lng": -96.8946,
+    "offense": "burglary of building - forced entry",
+    "group": "property",
+    "premise": "storage facility",
+    "hour": 0,
+    "date": "2026-01-10",
+    "neighborhood": null
+  },
+  {
+    "id": "005690-2026",
+    "lat": 32.9119,
+    "lng": -96.8733,
+    "offense": "criminal trespass affidavit",
+    "group": "other",
+    "premise": "convenience store",
+    "hour": 1,
+    "date": "2026-01-12",
     "neighborhood": null
   }
 ]

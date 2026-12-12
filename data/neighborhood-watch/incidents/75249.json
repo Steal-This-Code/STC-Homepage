@@ -1,46 +1,35 @@
 [
   {
-    "id": "804780-2026",
-    "lat": 32.6455,
-    "lng": -96.9449,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 9,
-    "date": "2026-03-02",
-    "neighborhood": "Woods-Sugarberry"
-  },
-  {
-    "id": "817891-2026",
-    "lat": 32.6544,
-    "lng": -96.9679,
-    "offense": "bmv",
+    "id": "043431-2026",
+    "lat": 32.6517,
+    "lng": -96.9738,
+    "offense": "diversion public intox",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 3,
-    "date": "2026-09-05",
-    "neighborhood": "Mountain Ridge"
+    "hour": 18,
+    "date": "2026-03-27",
+    "neighborhood": "Fox Hollow"
   },
   {
-    "id": "806287-2026",
-    "lat": 32.6321,
-    "lng": -96.9447,
-    "offense": "theft of prop > or equal $750 <$2,500 (shoplift-not emp) pc31.03(e3)",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 15,
-    "date": "2026-03-20",
-    "neighborhood": "Woods-Sugarberry"
-  },
-  {
-    "id": "098283-2026",
-    "lat": 32.6586,
-    "lng": -96.9479,
-    "offense": "missing person (no offense)",
+    "id": "002137-2026",
+    "lat": 32.6383,
+    "lng": -96.9543,
+    "offense": "found property (no offense)",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 12,
-    "date": "2026-07-06",
-    "neighborhood": "Summit Parc"
+    "premise": "park",
+    "hour": 0,
+    "date": "2026-01-04",
+    "neighborhood": null
+  },
+  {
+    "id": "002977-2026",
+    "lat": 32.6444,
+    "lng": -96.952,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "outdoor area public/private",
+    "hour": 20,
+    "date": "2026-01-06",
+    "neighborhood": "Woods-Sugarberry"
   }
 ]

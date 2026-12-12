@@ -1,68 +1,101 @@
 [
   {
-    "id": "032012-2026",
-    "lat": 32.7094,
-    "lng": -96.8742,
-    "offense": "poss marijuana <2oz",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-03-06",
-    "neighborhood": "Encino Hills"
-  },
-  {
-    "id": "032012-2026",
-    "lat": 32.7094,
-    "lng": -96.8742,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-03-06",
-    "neighborhood": "Encino Hills"
-  },
-  {
-    "id": "032748-2026",
-    "lat": 32.7026,
-    "lng": -96.8743,
-    "offense": "robbery of individual",
-    "group": "violent",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-03-08",
-    "neighborhood": "Kimball"
-  },
-  {
-    "id": "032888-2026",
-    "lat": 32.7058,
-    "lng": -96.8845,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 0,
-    "date": "2026-03-08",
-    "neighborhood": "Kiest Valley Estates"
-  },
-  {
-    "id": "033905-2026",
-    "lat": 32.6932,
-    "lng": -96.8879,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "parking lot (park)",
-    "hour": 16,
-    "date": "2026-03-09",
-    "neighborhood": null
-  },
-  {
-    "id": "042512-2026",
-    "lat": 32.7169,
-    "lng": -96.8756,
+    "id": "002796-2026",
+    "lat": 32.6939,
+    "lng": -96.8796,
     "offense": "motor vehicle theft",
     "group": "property",
     "premise": "parking (business)",
     "hour": 13,
-    "date": "2026-03-24",
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "002796-2026",
+    "lat": 32.6939,
+    "lng": -96.8796,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 13,
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "003155-2026",
+    "lat": 32.6959,
+    "lng": -96.8901,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 18,
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "003499-2026",
+    "lat": 32.7221,
+    "lng": -96.8602,
+    "offense": "natural death (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 8,
+    "date": "2026-01-08",
+    "neighborhood": null
+  },
+  {
+    "id": "002065-2026",
+    "lat": 32.7209,
+    "lng": -96.8664,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "commercial property occupied/vacant",
+    "hour": 9,
+    "date": "2026-01-05",
+    "neighborhood": null
+  },
+  {
+    "id": "004031-2026",
+    "lat": 32.7146,
+    "lng": -96.862,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 19,
+    "date": "2026-01-08",
+    "neighborhood": null
+  },
+  {
+    "id": "004719-2026",
+    "lat": 32.7088,
+    "lng": -96.8705,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-01-06",
+    "neighborhood": "Encino Hills"
+  },
+  {
+    "id": "004031-2026",
+    "lat": 32.7146,
+    "lng": -96.862,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 19,
+    "date": "2026-01-08",
+    "neighborhood": null
+  },
+  {
+    "id": "004938-2026",
+    "lat": 32.7204,
+    "lng": -96.8608,
+    "offense": "false alarm or report",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-01-10",
     "neighborhood": null
   }
 ]

@@ -1,24 +1,79 @@
 [
   {
-    "id": "031206-2026",
+    "id": "002146-2026",
+    "lat": 32.871,
+    "lng": -96.7772,
+    "offense": "crim mischief $30k<$150k",
+    "group": "other",
+    "premise": "other",
+    "hour": 12,
+    "date": "2026-01-05",
+    "neighborhood": null
+  },
+  {
+    "id": "003362-2026",
     "lat": 32.8668,
     "lng": -96.7729,
     "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "shopping mall",
-    "hour": 11,
-    "date": "2026-03-05",
+    "premise": "retail store",
+    "hour": 18,
+    "date": "2026-01-07",
     "neighborhood": null
   },
   {
-    "id": "039697-2026",
-    "lat": 32.8651,
-    "lng": -96.8105,
-    "offense": "open building (no offense)",
+    "id": "003265-2026",
+    "lat": 32.8644,
+    "lng": -96.7724,
+    "offense": "dwi",
     "group": "other",
-    "premise": "bank/savings and loan",
-    "hour": 0,
-    "date": "2026-03-21",
+    "premise": "highway, street, alley etc",
+    "hour": 15,
+    "date": "2026-01-07",
+    "neighborhood": "Caruth Hills"
+  },
+  {
+    "id": "001942-2026",
+    "lat": 32.8668,
+    "lng": -96.7729,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking lot (all others)",
+    "hour": 18,
+    "date": "2026-01-04",
     "neighborhood": null
+  },
+  {
+    "id": "004577-2026",
+    "lat": 32.8614,
+    "lng": -96.7732,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 20,
+    "date": "2026-01-09",
+    "neighborhood": "Caruth Hills"
+  },
+  {
+    "id": "003649-2026",
+    "lat": 32.8626,
+    "lng": -96.8046,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 11,
+    "date": "2026-01-08",
+    "neighborhood": null
+  },
+  {
+    "id": "005636-2026",
+    "lat": 32.8777,
+    "lng": -96.772,
+    "offense": "assault (agg) -other",
+    "group": "violent",
+    "premise": "apartment parking lot",
+    "hour": 11,
+    "date": "2026-01-10",
+    "neighborhood": "Glen Lakes"
   }
 ]

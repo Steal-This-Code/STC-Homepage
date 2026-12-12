@@ -1,13 +1,13 @@
 [
   {
-    "id": "179293-2025",
-    "lat": 32.6473,
-    "lng": -96.8824,
-    "offense": "traf vio -duty on strike fix/hwy landscape > or equal $200 tc 550.025(b)2",
+    "id": "808606-2026",
+    "lat": 32.6074,
+    "lng": -96.8274,
+    "offense": "lost property (no offense)",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2025-12-15",
+    "premise": "apartment complex/building",
+    "hour": 8,
+    "date": "2026-04-22",
     "neighborhood": null
   }
 ]

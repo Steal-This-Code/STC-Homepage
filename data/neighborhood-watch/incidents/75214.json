@@ -1,13 +1,211 @@
 [
   {
-    "id": "022779-2026",
-    "lat": 32.8017,
+    "id": "813212-2026",
+    "lat": 32.8006,
+    "lng": -96.7685,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 7,
+    "date": "2026-06-30",
+    "neighborhood": null
+  },
+  {
+    "id": "002204-2026",
+    "lat": 32.7992,
+    "lng": -96.7599,
+    "offense": "theft of prop (auto acc) > or equal $100 <$750 (not emp)pc31.03(e2a)",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 21,
+    "date": "2026-01-04",
+    "neighborhood": null
+  },
+  {
+    "id": "002788-2026",
+    "lat": 32.8156,
+    "lng": -96.7522,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 8,
+    "date": "2026-01-06",
+    "neighborhood": "Lakewood"
+  },
+  {
+    "id": "002610-2026",
+    "lat": 32.8439,
+    "lng": -96.7414,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 18,
+    "date": "2026-01-05",
+    "neighborhood": "Hillside"
+  },
+  {
+    "id": "003707-2026",
+    "lat": 32.8359,
+    "lng": -96.7505,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 15,
+    "date": "2026-01-08",
+    "neighborhood": "Lakewood"
+  },
+  {
+    "id": "001867-2026",
+    "lat": 32.822,
+    "lng": -96.7569,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 23,
+    "date": "2026-01-03",
+    "neighborhood": "Lakewood Heights"
+  },
+  {
+    "id": "002610-2026",
+    "lat": 32.8439,
+    "lng": -96.7414,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 18,
+    "date": "2026-01-05",
+    "neighborhood": "Hillside"
+  },
+  {
+    "id": "001958-2026",
+    "lat": 32.8341,
+    "lng": -96.7296,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "park",
+    "hour": 2,
+    "date": "2026-01-05",
+    "neighborhood": "White Rock"
+  },
+  {
+    "id": "002788-2026",
+    "lat": 32.8156,
+    "lng": -96.7522,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 8,
+    "date": "2026-01-06",
+    "neighborhood": "Lakewood"
+  },
+  {
+    "id": "004146-2026",
+    "lat": 32.8018,
+    "lng": -96.7595,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 21,
+    "date": "2026-01-02",
+    "neighborhood": "Junius Heights"
+  },
+  {
+    "id": "005908-2026",
+    "lat": 32.8388,
+    "lng": -96.7427,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-01-11",
+    "neighborhood": "Lakewood Trails"
+  },
+  {
+    "id": "005525-2026",
+    "lat": 32.8152,
+    "lng": -96.738,
+    "offense": "burglary of habitation -no forced entry",
+    "group": "property",
+    "premise": "single family residence - vacant",
+    "hour": 2,
+    "date": "2026-01-12",
+    "neighborhood": "Lakewood Hills or Gastonwood / Coronado Hills"
+  },
+  {
+    "id": "005908-2026",
+    "lat": 32.8388,
+    "lng": -96.7427,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-01-11",
+    "neighborhood": "Lakewood Trails"
+  },
+  {
+    "id": "004285-2026",
+    "lat": 32.8128,
+    "lng": -96.7275,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "convenience store",
+    "hour": 18,
+    "date": "2026-01-09",
+    "neighborhood": "Lakewood"
+  },
+  {
+    "id": "005351-2026",
+    "lat": 32.8132,
+    "lng": -96.7342,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "entertainment/sports venue",
+    "hour": 13,
+    "date": "2026-01-11",
+    "neighborhood": "Lakewood Hills or Gastonwood / Coronado Hills"
+  },
+  {
+    "id": "005651-2026",
+    "lat": 32.8129,
     "lng": -96.754,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "bank/savings and loan",
+    "hour": 8,
+    "date": "2026-01-12",
+    "neighborhood": null
+  },
+  {
+    "id": "004743-2026",
+    "lat": 32.8383,
+    "lng": -96.7553,
     "offense": "bmv",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 7,
-    "date": "2026-02-17",
-    "neighborhood": null
+    "hour": 19,
+    "date": "2026-01-09",
+    "neighborhood": "Caruth Terrace"
+  },
+  {
+    "id": "004152-2026",
+    "lat": 32.8124,
+    "lng": -96.7567,
+    "offense": "crim mischief > or equal $2,500 < $30k",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 12,
+    "date": "2026-01-09",
+    "neighborhood": "Swiss Avenue"
+  },
+  {
+    "id": "004285-2026",
+    "lat": 32.8128,
+    "lng": -96.7275,
+    "offense": "resist arrest search or transport",
+    "group": "other",
+    "premise": "convenience store",
+    "hour": 18,
+    "date": "2026-01-09",
+    "neighborhood": "Lakewood"
   }
 ]
