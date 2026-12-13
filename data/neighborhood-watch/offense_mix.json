@@ -1,90 +1,106 @@
 [
   {
     "area_type": "neighborhood",
-    "area_id": "102",
-    "area_name": "Fruitdale",
-    "crime_group": "other",
-    "offense_label": "unlawful poss firearm by felon",
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "104",
-    "area_name": "Kiest-Polk",
-    "crime_group": "other",
-    "offense_label": "criminal trespass affidavit",
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "144",
-    "area_name": "Lakewood Hills or Gastonwood / Coronado Hills",
-    "crime_group": "other",
-    "offense_label": "criminal trespass",
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "26",
-    "area_name": "Deep Ellum",
+    "area_id": "123",
+    "area_name": "Pleasant Grove",
     "crime_group": "other",
     "offense_label": "criminal trespass warning",
+    "incidents": 2
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "16",
+    "area_name": "Design District",
+    "crime_group": "property",
+    "offense_label": "arson -all others",
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "31",
-    "area_name": "Skyline Heights",
-    "crime_group": "other",
-    "offense_label": "poss marijuana <2oz",
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "311",
-    "area_name": "Country Forest / Jackson Meadows",
+    "area_id": "17",
+    "area_name": "Oak Lawn",
     "crime_group": "other",
     "offense_label": "bmv",
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "36",
-    "area_name": "Dallas Land & Loan",
+    "area_id": "272",
+    "area_name": "Highland Meadows",
     "crime_group": "other",
-    "offense_label": null,
+    "offense_label": "found property (no offense)",
+    "incidents": 1
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "4",
+    "area_name": "Commercial Center",
+    "crime_group": "other",
+    "offense_label": "poss cs pg 2 > or equals 400g",
+    "incidents": 1
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "43",
+    "area_name": "Turtle Creek",
+    "crime_group": "other",
+    "offense_label": "bmv",
+    "incidents": 1
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "7",
+    "area_name": "Civic Center District",
+    "crime_group": "other",
+    "offense_label": "possession of drug paraphernalia",
     "incidents": 1
   },
   {
     "area_type": "zip",
-    "area_id": "75203",
-    "area_name": "ZCTA5 75203",
+    "area_id": "75201",
+    "area_name": "ZCTA5 75201",
     "crime_group": "other",
-    "offense_label": "poss marijuana <2oz",
+    "offense_label": "poss cs pg 2 > or equals 400g",
     "incidents": 1
   },
   {
     "area_type": "zip",
-    "area_id": "75208",
-    "area_name": "ZCTA5 75208",
+    "area_id": "75202",
+    "area_name": "ZCTA5 75202",
     "crime_group": "other",
-    "offense_label": null,
+    "offense_label": "possession of drug paraphernalia",
     "incidents": 1
   },
   {
     "area_type": "zip",
-    "area_id": "75214",
-    "area_name": "ZCTA5 75214",
-    "crime_group": "other",
-    "offense_label": "criminal trespass",
+    "area_id": "75207",
+    "area_name": "ZCTA5 75207",
+    "crime_group": "property",
+    "offense_label": "arson -all others",
     "incidents": 1
   },
   {
     "area_type": "zip",
-    "area_id": "75216",
-    "area_name": "ZCTA5 75216",
+    "area_id": "75217",
+    "area_name": "ZCTA5 75217",
     "crime_group": "other",
-    "offense_label": "unlawful poss firearm by felon",
+    "offense_label": "criminal trespass warning",
+    "incidents": 2
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75219",
+    "area_name": "ZCTA5 75219",
+    "crime_group": "other",
+    "offense_label": "bmv",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75220",
+    "area_name": "ZCTA5 75220",
+    "crime_group": "other",
+    "offense_label": "reckless damage",
     "incidents": 1
   },
   {
@@ -92,15 +108,7 @@
     "area_id": "75224",
     "area_name": "ZCTA5 75224",
     "crime_group": "other",
-    "offense_label": "criminal trespass affidavit",
-    "incidents": 1
-  },
-  {
-    "area_type": "zip",
-    "area_id": "75226",
-    "area_name": "ZCTA5 75226",
-    "crime_group": "other",
-    "offense_label": "criminal trespass warning",
+    "offense_label": "poss marijuana <2oz",
     "incidents": 1
   },
   {
@@ -108,7 +116,7 @@
     "area_id": "75228",
     "area_name": "ZCTA5 75228",
     "crime_group": "other",
-    "offense_label": "criminal trespass affidavit",
+    "offense_label": "criminal trespass warning",
     "incidents": 1
   },
   {
@@ -116,7 +124,15 @@
     "area_id": "75236",
     "area_name": "ZCTA5 75236",
     "crime_group": "other",
-    "offense_label": "diversion public intox",
+    "offense_label": "criminal trespass warning",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75238",
+    "area_name": "ZCTA5 75238",
+    "crime_group": "other",
+    "offense_label": "found property (no offense)",
     "incidents": 1
   },
   {
@@ -124,7 +140,15 @@
     "area_id": "75243",
     "area_name": "ZCTA5 75243",
     "crime_group": "other",
-    "offense_label": "bmv",
+    "offense_label": "collision inv damage to vehicle > or equal $200",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75248",
+    "area_name": "ZCTA5 75248",
+    "crime_group": "property",
+    "offense_label": "theft of prop <$100 -shoplifting - (not by employee)",
     "incidents": 1
   }
 ]

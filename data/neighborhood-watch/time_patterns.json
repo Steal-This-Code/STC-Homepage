@@ -1,101 +1,137 @@
 [
   {
     "area_type": "neighborhood",
-    "area_id": "102",
-    "area_name": "Fruitdale",
+    "area_id": "123",
+    "area_name": "Pleasant Grove",
     "crime_group": "other",
-    "day_of_week": "Monday",
-    "hour": 18,
+    "day_of_week": "Tuesday",
+    "hour": 9,
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "104",
-    "area_name": "Kiest-Polk",
+    "area_id": "123",
+    "area_name": "Pleasant Grove",
     "crime_group": "other",
-    "day_of_week": "Friday",
-    "hour": 17,
+    "day_of_week": "Thursday",
+    "hour": 11,
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "144",
-    "area_name": "Lakewood Hills or Gastonwood / Coronado Hills",
-    "crime_group": "other",
-    "day_of_week": "Monday",
-    "hour": 5,
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "26",
-    "area_name": "Deep Ellum",
-    "crime_group": "other",
-    "day_of_week": "Friday",
+    "area_id": "16",
+    "area_name": "Design District",
+    "crime_group": "property",
+    "day_of_week": "Saturday",
     "hour": 0,
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "31",
-    "area_name": "Skyline Heights",
+    "area_id": "17",
+    "area_name": "Oak Lawn",
     "crime_group": "other",
     "day_of_week": "Saturday",
-    "hour": 1,
+    "hour": 16,
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "311",
-    "area_name": "Country Forest / Jackson Meadows",
+    "area_id": "272",
+    "area_name": "Highland Meadows",
     "crime_group": "other",
-    "day_of_week": "Wednesday",
+    "day_of_week": "Monday",
     "hour": 22,
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "36",
-    "area_name": "Dallas Land & Loan",
+    "area_id": "4",
+    "area_name": "Commercial Center",
     "crime_group": "other",
     "day_of_week": "Sunday",
-    "hour": 2,
+    "hour": 18,
     "incidents": 1
   },
   {
-    "area_type": "zip",
-    "area_id": "75203",
-    "area_name": "ZCTA5 75203",
+    "area_type": "neighborhood",
+    "area_id": "43",
+    "area_name": "Turtle Creek",
     "crime_group": "other",
     "day_of_week": "Saturday",
-    "hour": 1,
+    "hour": 16,
+    "incidents": 1
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "7",
+    "area_name": "Civic Center District",
+    "crime_group": "other",
+    "day_of_week": "Thursday",
+    "hour": 7,
     "incidents": 1
   },
   {
     "area_type": "zip",
-    "area_id": "75208",
-    "area_name": "ZCTA5 75208",
+    "area_id": "75201",
+    "area_name": "ZCTA5 75201",
     "crime_group": "other",
     "day_of_week": "Sunday",
-    "hour": 2,
-    "incidents": 1
-  },
-  {
-    "area_type": "zip",
-    "area_id": "75214",
-    "area_name": "ZCTA5 75214",
-    "crime_group": "other",
-    "day_of_week": "Monday",
-    "hour": 5,
-    "incidents": 1
-  },
-  {
-    "area_type": "zip",
-    "area_id": "75216",
-    "area_name": "ZCTA5 75216",
-    "crime_group": "other",
-    "day_of_week": "Monday",
     "hour": 18,
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75202",
+    "area_name": "ZCTA5 75202",
+    "crime_group": "other",
+    "day_of_week": "Thursday",
+    "hour": 7,
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75207",
+    "area_name": "ZCTA5 75207",
+    "crime_group": "property",
+    "day_of_week": "Saturday",
+    "hour": 0,
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75217",
+    "area_name": "ZCTA5 75217",
+    "crime_group": "other",
+    "day_of_week": "Tuesday",
+    "hour": 9,
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75217",
+    "area_name": "ZCTA5 75217",
+    "crime_group": "other",
+    "day_of_week": "Thursday",
+    "hour": 11,
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75219",
+    "area_name": "ZCTA5 75219",
+    "crime_group": "other",
+    "day_of_week": "Saturday",
+    "hour": 16,
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75220",
+    "area_name": "ZCTA5 75220",
+    "crime_group": "other",
+    "day_of_week": "Saturday",
+    "hour": 2,
     "incidents": 1
   },
   {
@@ -103,17 +139,8 @@
     "area_id": "75224",
     "area_name": "ZCTA5 75224",
     "crime_group": "other",
-    "day_of_week": "Friday",
-    "hour": 17,
-    "incidents": 1
-  },
-  {
-    "area_type": "zip",
-    "area_id": "75226",
-    "area_name": "ZCTA5 75226",
-    "crime_group": "other",
-    "day_of_week": "Friday",
-    "hour": 0,
+    "day_of_week": "Sunday",
+    "hour": 22,
     "incidents": 1
   },
   {
@@ -121,8 +148,8 @@
     "area_id": "75228",
     "area_name": "ZCTA5 75228",
     "crime_group": "other",
-    "day_of_week": "Wednesday",
-    "hour": 10,
+    "day_of_week": "Thursday",
+    "hour": 0,
     "incidents": 1
   },
   {
@@ -130,8 +157,17 @@
     "area_id": "75236",
     "area_name": "ZCTA5 75236",
     "crime_group": "other",
-    "day_of_week": "Thursday",
-    "hour": 0,
+    "day_of_week": "Sunday",
+    "hour": 8,
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75238",
+    "area_name": "ZCTA5 75238",
+    "crime_group": "other",
+    "day_of_week": "Monday",
+    "hour": 22,
     "incidents": 1
   },
   {
@@ -139,8 +175,17 @@
     "area_id": "75243",
     "area_name": "ZCTA5 75243",
     "crime_group": "other",
-    "day_of_week": "Wednesday",
-    "hour": 22,
+    "day_of_week": "Thursday",
+    "hour": 21,
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75248",
+    "area_name": "ZCTA5 75248",
+    "crime_group": "property",
+    "day_of_week": "Friday",
+    "hour": 14,
     "incidents": 1
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
-    "id": "825445-2026",
-    "lat": 32.9156,
-    "lng": -96.7285,
-    "offense": "bmv",
+    "id": "039012-2026",
+    "lat": 32.8952,
+    "lng": -96.7566,
+    "offense": "collision inv damage to vehicle > or equal $200",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 22,
-    "date": "2026-12-09",
-    "neighborhood": "Country Forest / Jackson Meadows"
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-03-19",
+    "neighborhood": null
   }
 ]

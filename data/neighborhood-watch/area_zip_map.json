@@ -1,80 +1,86 @@
 [
   {
-    "area_id": "102",
-    "area_name": "Fruitdale",
-    "zip_codes": "75216",
+    "area_id": "123",
+    "area_name": "Pleasant Grove",
+    "zip_codes": "75217",
     "area_type": "neighborhood"
   },
   {
-    "area_id": "104",
-    "area_name": "Kiest-Polk",
-    "zip_codes": "75224",
+    "area_id": "16",
+    "area_name": "Design District",
+    "zip_codes": "75207",
     "area_type": "neighborhood"
   },
   {
-    "area_id": "144",
-    "area_name": "Lakewood Hills or Gastonwood / Coronado Hills",
-    "zip_codes": "75214",
+    "area_id": "17",
+    "area_name": "Oak Lawn",
+    "zip_codes": "75219",
     "area_type": "neighborhood"
   },
   {
-    "area_id": "26",
-    "area_name": "Deep Ellum",
-    "zip_codes": "75226",
+    "area_id": "272",
+    "area_name": "Highland Meadows",
+    "zip_codes": "75238",
     "area_type": "neighborhood"
   },
   {
-    "area_id": "31",
-    "area_name": "Skyline Heights",
-    "zip_codes": "75203",
+    "area_id": "4",
+    "area_name": "Commercial Center",
+    "zip_codes": "75201",
     "area_type": "neighborhood"
   },
   {
-    "area_id": "311",
-    "area_name": "Country Forest / Jackson Meadows",
-    "zip_codes": "75243",
+    "area_id": "43",
+    "area_name": "Turtle Creek",
+    "zip_codes": "75219",
     "area_type": "neighborhood"
   },
   {
-    "area_id": "36",
-    "area_name": "Dallas Land & Loan",
-    "zip_codes": "75208",
+    "area_id": "7",
+    "area_name": "Civic Center District",
+    "zip_codes": "75202",
     "area_type": "neighborhood"
   },
   {
-    "area_id": "75203",
-    "area_name": "ZCTA5 75203",
-    "zip_codes": "75203",
+    "area_id": "75201",
+    "area_name": "ZCTA5 75201",
+    "zip_codes": "75201",
     "area_type": "zip"
   },
   {
-    "area_id": "75208",
-    "area_name": "ZCTA5 75208",
-    "zip_codes": "75208",
+    "area_id": "75202",
+    "area_name": "ZCTA5 75202",
+    "zip_codes": "75202",
     "area_type": "zip"
   },
   {
-    "area_id": "75214",
-    "area_name": "ZCTA5 75214",
-    "zip_codes": "75214",
+    "area_id": "75207",
+    "area_name": "ZCTA5 75207",
+    "zip_codes": "75207",
     "area_type": "zip"
   },
   {
-    "area_id": "75216",
-    "area_name": "ZCTA5 75216",
-    "zip_codes": "75216",
+    "area_id": "75217",
+    "area_name": "ZCTA5 75217",
+    "zip_codes": "75217",
+    "area_type": "zip"
+  },
+  {
+    "area_id": "75219",
+    "area_name": "ZCTA5 75219",
+    "zip_codes": "75219",
+    "area_type": "zip"
+  },
+  {
+    "area_id": "75220",
+    "area_name": "ZCTA5 75220",
+    "zip_codes": "75220",
     "area_type": "zip"
   },
   {
     "area_id": "75224",
     "area_name": "ZCTA5 75224",
     "zip_codes": "75224",
-    "area_type": "zip"
-  },
-  {
-    "area_id": "75226",
-    "area_name": "ZCTA5 75226",
-    "zip_codes": "75226",
     "area_type": "zip"
   },
   {
@@ -86,13 +92,25 @@
   {
     "area_id": "75236",
     "area_name": "ZCTA5 75236",
-    "zip_codes": "75212",
+    "zip_codes": "75211",
+    "area_type": "zip"
+  },
+  {
+    "area_id": "75238",
+    "area_name": "ZCTA5 75238",
+    "zip_codes": "75238",
     "area_type": "zip"
   },
   {
     "area_id": "75243",
     "area_name": "ZCTA5 75243",
     "zip_codes": "75243",
+    "area_type": "zip"
+  },
+  {
+    "area_id": "75248",
+    "area_name": "ZCTA5 75248",
+    "zip_codes": "75248",
     "area_type": "zip"
   }
 ]

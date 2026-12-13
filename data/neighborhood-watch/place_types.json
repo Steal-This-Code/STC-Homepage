@@ -1,90 +1,122 @@
 [
   {
     "area_type": "neighborhood",
-    "area_id": "102",
-    "area_name": "Fruitdale",
+    "area_id": "123",
+    "area_name": "Pleasant Grove",
     "crime_group": "other",
-    "location_type": "highway, street, alley etc",
+    "location_type": "outdoor area public/private",
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "104",
-    "area_name": "Kiest-Polk",
-    "crime_group": "other",
-    "location_type": "retail store",
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "144",
-    "area_name": "Lakewood Hills or Gastonwood / Coronado Hills",
-    "crime_group": "other",
-    "location_type": "apartment complex/building",
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "26",
-    "area_name": "Deep Ellum",
-    "crime_group": "other",
-    "location_type": "bar/nightclub/dancehall etc.",
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "31",
-    "area_name": "Skyline Heights",
-    "crime_group": "other",
-    "location_type": "park",
-    "incidents": 1
-  },
-  {
-    "area_type": "neighborhood",
-    "area_id": "311",
-    "area_name": "Country Forest / Jackson Meadows",
+    "area_id": "123",
+    "area_name": "Pleasant Grove",
     "crime_group": "other",
     "location_type": "single family residence - occupied",
     "incidents": 1
   },
   {
     "area_type": "neighborhood",
-    "area_id": "36",
-    "area_name": "Dallas Land & Loan",
-    "crime_group": "other",
-    "location_type": "apartment parking lot",
+    "area_id": "16",
+    "area_name": "Design District",
+    "crime_group": "property",
+    "location_type": "retail store",
     "incidents": 1
   },
   {
-    "area_type": "zip",
-    "area_id": "75203",
-    "area_name": "ZCTA5 75203",
+    "area_type": "neighborhood",
+    "area_id": "17",
+    "area_name": "Oak Lawn",
+    "crime_group": "other",
+    "location_type": "parking lot (park)",
+    "incidents": 1
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "272",
+    "area_name": "Highland Meadows",
+    "crime_group": "other",
+    "location_type": "convenience store",
+    "incidents": 1
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "4",
+    "area_name": "Commercial Center",
+    "crime_group": "other",
+    "location_type": "park",
+    "incidents": 1
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "43",
+    "area_name": "Turtle Creek",
+    "crime_group": "other",
+    "location_type": "parking lot (park)",
+    "incidents": 1
+  },
+  {
+    "area_type": "neighborhood",
+    "area_id": "7",
+    "area_name": "Civic Center District",
     "crime_group": "other",
     "location_type": "park",
     "incidents": 1
   },
   {
     "area_type": "zip",
-    "area_id": "75208",
-    "area_name": "ZCTA5 75208",
+    "area_id": "75201",
+    "area_name": "ZCTA5 75201",
     "crime_group": "other",
-    "location_type": "apartment parking lot",
+    "location_type": "park",
     "incidents": 1
   },
   {
     "area_type": "zip",
-    "area_id": "75214",
-    "area_name": "ZCTA5 75214",
+    "area_id": "75202",
+    "area_name": "ZCTA5 75202",
     "crime_group": "other",
-    "location_type": "apartment complex/building",
+    "location_type": "park",
     "incidents": 1
   },
   {
     "area_type": "zip",
-    "area_id": "75216",
-    "area_name": "ZCTA5 75216",
+    "area_id": "75207",
+    "area_name": "ZCTA5 75207",
+    "crime_group": "property",
+    "location_type": "retail store",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75217",
+    "area_name": "ZCTA5 75217",
     "crime_group": "other",
-    "location_type": "highway, street, alley etc",
+    "location_type": "outdoor area public/private",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75217",
+    "area_name": "ZCTA5 75217",
+    "crime_group": "other",
+    "location_type": "single family residence - occupied",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75219",
+    "area_name": "ZCTA5 75219",
+    "crime_group": "other",
+    "location_type": "parking lot (park)",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75220",
+    "area_name": "ZCTA5 75220",
+    "crime_group": "other",
+    "location_type": "business office",
     "incidents": 1
   },
   {
@@ -92,15 +124,7 @@
     "area_id": "75224",
     "area_name": "ZCTA5 75224",
     "crime_group": "other",
-    "location_type": "retail store",
-    "incidents": 1
-  },
-  {
-    "area_type": "zip",
-    "area_id": "75226",
-    "area_name": "ZCTA5 75226",
-    "crime_group": "other",
-    "location_type": "bar/nightclub/dancehall etc.",
+    "location_type": "highway, street, alley etc",
     "incidents": 1
   },
   {
@@ -108,7 +132,7 @@
     "area_id": "75228",
     "area_name": "ZCTA5 75228",
     "crime_group": "other",
-    "location_type": "convenience store",
+    "location_type": "hotel/motel/etc",
     "incidents": 1
   },
   {
@@ -116,7 +140,15 @@
     "area_id": "75236",
     "area_name": "ZCTA5 75236",
     "crime_group": "other",
-    "location_type": "highway, street, alley etc",
+    "location_type": "auto dealership new/used",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75238",
+    "area_name": "ZCTA5 75238",
+    "crime_group": "other",
+    "location_type": "convenience store",
     "incidents": 1
   },
   {
@@ -124,7 +156,15 @@
     "area_id": "75243",
     "area_name": "ZCTA5 75243",
     "crime_group": "other",
-    "location_type": "single family residence - occupied",
+    "location_type": "highway, street, alley etc",
+    "incidents": 1
+  },
+  {
+    "area_type": "zip",
+    "area_id": "75248",
+    "area_name": "ZCTA5 75248",
+    "crime_group": "property",
+    "location_type": "retail store",
     "incidents": 1
   }
 ]
