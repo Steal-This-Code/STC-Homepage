@@ -1,13 +1,189 @@
 [
   {
-    "id": "022172-2026",
-    "lat": 32.7205,
-    "lng": -96.8259,
+    "id": "044460-2026",
+    "lat": 32.6991,
+    "lng": -96.8338,
+    "offense": "resist arrest search or transport",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 16,
+    "date": "2026-03-29",
+    "neighborhood": null
+  },
+  {
+    "id": "044420-2026",
+    "lat": 32.7031,
+    "lng": -96.8344,
+    "offense": "crim mischief > or equal $2,500 < $30k",
+    "group": "other",
+    "premise": "storage facility",
+    "hour": 3,
+    "date": "2026-03-24",
+    "neighborhood": null
+  },
+  {
+    "id": "047600-2026",
+    "lat": 32.6996,
+    "lng": -96.8345,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "single family residence - occupied",
+    "hour": 23,
+    "date": "2026-04-03",
+    "neighborhood": null
+  },
+  {
+    "id": "047261-2026",
+    "lat": 32.7209,
+    "lng": -96.8308,
+    "offense": "theft of prop > or equal $750 <$2,500 (shoplift-not emp) pc31.03(e3)",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 18,
+    "date": "2026-04-03",
+    "neighborhood": "Wynnewood North"
+  },
+  {
+    "id": "043933-2026",
+    "lat": 32.6968,
+    "lng": -96.8398,
+    "offense": "robbery of business",
+    "group": "violent",
+    "premise": "retail store",
+    "hour": 16,
+    "date": "2026-03-28",
+    "neighborhood": null
+  },
+  {
+    "id": "044460-2026",
+    "lat": 32.6991,
+    "lng": -96.8338,
+    "offense": "burglary of habitation -no forced entry",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 16,
+    "date": "2026-03-29",
+    "neighborhood": null
+  },
+  {
+    "id": "047574-2026",
+    "lat": 32.7202,
+    "lng": -96.8234,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "parking (business)",
+    "hour": 4,
+    "date": "2026-04-04",
+    "neighborhood": "Beckley Terrace"
+  },
+  {
+    "id": "048012-2026",
+    "lat": 32.7092,
+    "lng": -96.857,
     "offense": "poss marijuana <2oz",
     "group": "other",
     "premise": "highway, street, alley etc",
     "hour": 22,
-    "date": "2026-02-15",
+    "date": "2026-04-04",
+    "neighborhood": "Kiest Park"
+  },
+  {
+    "id": "043921-2026",
+    "lat": 32.7056,
+    "lng": -96.838,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-03-28",
+    "neighborhood": "Kiest-Polk"
+  },
+  {
+    "id": "043899-2026",
+    "lat": 32.7044,
+    "lng": -96.8386,
+    "offense": "burglary of habitation - forced entry",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 15,
+    "date": "2026-03-28",
+    "neighborhood": "Kiest-Polk"
+  },
+  {
+    "id": "047842-2026",
+    "lat": 32.6965,
+    "lng": -96.8364,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 16,
+    "date": "2026-04-04",
+    "neighborhood": null
+  },
+  {
+    "id": "044460-2026",
+    "lat": 32.6991,
+    "lng": -96.8338,
+    "offense": "burglary of habitation -no forced entry",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 16,
+    "date": "2026-03-29",
+    "neighborhood": null
+  },
+  {
+    "id": "047843-2026",
+    "lat": 32.7013,
+    "lng": -96.8402,
+    "offense": "diversion public intox",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-04-04",
+    "neighborhood": "Kiest-Polk"
+  },
+  {
+    "id": "044259-2026",
+    "lat": 32.7115,
+    "lng": -96.8486,
+    "offense": "traffic violation - non hazardous",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 5,
+    "date": "2026-03-29",
+    "neighborhood": "Kiest Park"
+  },
+  {
+    "id": "044342-2026",
+    "lat": 32.7223,
+    "lng": -96.8251,
+    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
+    "group": "property",
+    "premise": "outdoor area public/private",
+    "hour": 12,
+    "date": "2026-03-27",
+    "neighborhood": null
+  },
+  {
+    "id": "048296-2026",
+    "lat": 32.6965,
+    "lng": -96.8364,
+    "offense": "assault - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "apartment complex/building",
+    "hour": 23,
+    "date": "2026-04-03",
+    "neighborhood": null
+  },
+  {
+    "id": "048221-2026",
+    "lat": 32.6984,
+    "lng": -96.8338,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-04-03",
     "neighborhood": null
   }
 ]

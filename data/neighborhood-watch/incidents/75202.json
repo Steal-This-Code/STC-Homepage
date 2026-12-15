@@ -1,13 +1,112 @@
 [
   {
-    "id": "023794-2026",
-    "lat": 32.7773,
-    "lng": -96.8035,
-    "offense": "possession of drug paraphernalia",
+    "id": "181053-2026",
+    "lat": 32.7801,
+    "lng": -96.8018,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "hotel/motel/etc",
+    "hour": 0,
+    "date": "2026-12-11",
+    "neighborhood": "Main Street District"
+  },
+  {
+    "id": "044149-2026",
+    "lat": 32.7825,
+    "lng": -96.8046,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 23,
+    "date": "2026-03-28",
+    "neighborhood": "West End Historic District"
+  },
+  {
+    "id": "047694-2026",
+    "lat": 32.7804,
+    "lng": -96.8043,
+    "offense": "theft - preliminary investigation",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 22,
+    "date": "2026-04-03",
+    "neighborhood": "Main Street District"
+  },
+  {
+    "id": "044084-2026",
+    "lat": 32.783,
+    "lng": -96.8086,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 20,
+    "date": "2026-03-28",
+    "neighborhood": "West End Historic District"
+  },
+  {
+    "id": "043914-2026",
+    "lat": 32.7814,
+    "lng": -96.8048,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 23,
+    "date": "2026-03-27",
+    "neighborhood": "West End Historic District"
+  },
+  {
+    "id": "047500-2026",
+    "lat": 32.7821,
+    "lng": -96.8041,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "other",
+    "hour": 1,
+    "date": "2026-04-04",
+    "neighborhood": "West End Historic District"
+  },
+  {
+    "id": "044574-2026",
+    "lat": 32.7786,
+    "lng": -96.8032,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "restaurant/food service/tabc location",
+    "hour": 20,
+    "date": "2026-03-29",
+    "neighborhood": "Main Street District"
+  },
+  {
+    "id": "044417-2026",
+    "lat": 32.7769,
+    "lng": -96.8023,
+    "offense": "dog bite - injured person",
     "group": "other",
     "premise": "park",
-    "hour": 7,
-    "date": "2026-02-19",
+    "hour": 15,
+    "date": "2026-03-29",
     "neighborhood": "Civic Center District"
+  },
+  {
+    "id": "048080-2026",
+    "lat": 32.7848,
+    "lng": -96.8053,
+    "offense": "evading arrest detention w/vehicle pc38.04(b)(2)(a)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-04-05",
+    "neighborhood": "West End Historic District"
+  },
+  {
+    "id": "048288-2026",
+    "lat": 32.7811,
+    "lng": -96.8007,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 7,
+    "date": "2026-04-05",
+    "neighborhood": "Main Street District"
   }
 ]

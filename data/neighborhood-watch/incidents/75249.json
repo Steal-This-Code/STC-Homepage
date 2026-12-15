@@ -1,35 +1,35 @@
 [
   {
-    "id": "043431-2026",
-    "lat": 32.6517,
-    "lng": -96.9738,
-    "offense": "diversion public intox",
+    "id": "047350-2026",
+    "lat": 32.6436,
+    "lng": -96.9429,
+    "offense": "poss marijuana <2oz",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 18,
-    "date": "2026-03-27",
-    "neighborhood": "Fox Hollow"
-  },
-  {
-    "id": "002137-2026",
-    "lat": 32.6383,
-    "lng": -96.9543,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "park",
-    "hour": 0,
-    "date": "2026-01-04",
+    "hour": 20,
+    "date": "2026-04-03",
     "neighborhood": null
   },
   {
-    "id": "002977-2026",
-    "lat": 32.6444,
-    "lng": -96.952,
-    "offense": "motor vehicle theft",
-    "group": "property",
+    "id": "044013-2026",
+    "lat": 32.6405,
+    "lng": -96.9498,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 19,
+    "date": "2026-03-28",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "048218-2026",
+    "lat": 32.6458,
+    "lng": -96.9471,
+    "offense": "discharge firearm in certain municipalities",
+    "group": "other",
     "premise": "outdoor area public/private",
-    "hour": 20,
-    "date": "2026-01-06",
+    "hour": 6,
+    "date": "2026-04-05",
     "neighborhood": "Woods-Sugarberry"
   }
 ]

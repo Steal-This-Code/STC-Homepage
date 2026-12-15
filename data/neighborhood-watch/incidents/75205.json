@@ -1,35 +1,13 @@
 [
   {
-    "id": "002498-2026",
-    "lat": 32.8174,
-    "lng": -96.794,
-    "offense": "burglary of building - forced entry",
+    "id": "047311-2026",
+    "lat": 32.8278,
+    "lng": -96.7855,
+    "offense": "theft from building> or equal $2500<$30k (not shoplift)",
     "group": "property",
-    "premise": "convenience store",
-    "hour": 5,
-    "date": "2026-01-06",
-    "neighborhood": "Knox Park"
-  },
-  {
-    "id": "003468-2026",
-    "lat": 32.8217,
-    "lng": -96.7926,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 3,
-    "date": "2026-01-08",
-    "neighborhood": "Knox Park"
-  },
-  {
-    "id": "001884-2026",
-    "lat": 32.8228,
-    "lng": -96.7879,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "parking (business)",
+    "premise": "apartment complex/building",
     "hour": 11,
-    "date": "2026-01-04",
+    "date": "2026-01-14",
     "neighborhood": "Knox Park"
   }
 ]
