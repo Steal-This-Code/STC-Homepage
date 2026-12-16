@@ -1,13 +1,156 @@
 [
   {
-    "id": "178218-2026",
+    "id": "054382-2026",
     "lat": 32.8631,
     "lng": -96.7157,
     "offense": "found property (no offense)",
     "group": "other",
-    "premise": "government facility",
-    "hour": 11,
-    "date": "2026-12-05",
+    "premise": "highway, street, alley etc",
+    "hour": 12,
+    "date": "2026-04-11",
     "neighborhood": "Lake Ridge Estates"
+  },
+  {
+    "id": "053880-2026",
+    "lat": 32.8712,
+    "lng": -96.6818,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 9,
+    "date": "2026-04-16",
+    "neighborhood": null
+  },
+  {
+    "id": "054821-2026",
+    "lat": 32.8742,
+    "lng": -96.687,
+    "offense": "poss cont sub pen grp 1/1-b < 1g",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-04-17",
+    "neighborhood": "Highland Meadows"
+  },
+  {
+    "id": "058710-2026",
+    "lat": 32.8631,
+    "lng": -96.7157,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 2,
+    "date": "2026-04-25",
+    "neighborhood": "Lake Ridge Estates"
+  },
+  {
+    "id": "058107-2026",
+    "lat": 32.8761,
+    "lng": -96.7186,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "single family residence - vacant",
+    "hour": 4,
+    "date": "2026-04-24",
+    "neighborhood": "White Rock Valley"
+  },
+  {
+    "id": "053842-2026",
+    "lat": 32.8665,
+    "lng": -96.7136,
+    "offense": "assault (agg) - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "apartment complex/building",
+    "hour": 6,
+    "date": "2026-04-16",
+    "neighborhood": "Lake Ridge Estates"
+  },
+  {
+    "id": "054013-2026",
+    "lat": 32.8684,
+    "lng": -96.6807,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 15,
+    "date": "2026-04-16",
+    "neighborhood": null
+  },
+  {
+    "id": "058710-2026",
+    "lat": 32.8631,
+    "lng": -96.7157,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 2,
+    "date": "2026-04-25",
+    "neighborhood": "Lake Ridge Estates"
+  },
+  {
+    "id": "054307-2026",
+    "lat": 32.8742,
+    "lng": -96.687,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 1,
+    "date": "2026-04-17",
+    "neighborhood": "Highland Meadows"
+  },
+  {
+    "id": "054821-2026",
+    "lat": 32.8742,
+    "lng": -96.687,
+    "offense": "possession of drug paraphernalia",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-04-17",
+    "neighborhood": "Highland Meadows"
+  },
+  {
+    "id": "055232-2026",
+    "lat": 32.8742,
+    "lng": -96.687,
+    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 16,
+    "date": "2026-04-18",
+    "neighborhood": "Highland Meadows"
+  },
+  {
+    "id": "059030-2026",
+    "lat": 32.8552,
+    "lng": -96.7317,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 12,
+    "date": "2026-04-24",
+    "neighborhood": null
+  },
+  {
+    "id": "054903-2026",
+    "lat": 32.8631,
+    "lng": -96.7157,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-04-17",
+    "neighborhood": "Lake Ridge Estates"
+  },
+  {
+    "id": "054741-2026",
+    "lat": 32.8767,
+    "lng": -96.7085,
+    "offense": "traffic violation - hazardous",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-04-17",
+    "neighborhood": "Lake Ridge Estates North"
   }
 ]

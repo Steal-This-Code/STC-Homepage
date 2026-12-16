@@ -1,13 +1,90 @@
 [
   {
-    "id": "044073-2026",
-    "lat": 32.9629,
-    "lng": -96.8134,
-    "offense": "crim mischief >or equal $750 < $2,500",
+    "id": "058532-2026",
+    "lat": 32.9762,
+    "lng": -96.8042,
+    "offense": "dwi",
     "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 20,
-    "date": "2026-03-28",
-    "neighborhood": "Chalfont Place"
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-04-24",
+    "neighborhood": null
+  },
+  {
+    "id": "053820-2026",
+    "lat": 32.9827,
+    "lng": -96.8031,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "school/daycare",
+    "hour": 7,
+    "date": "2026-04-16",
+    "neighborhood": null
+  },
+  {
+    "id": "058163-2026",
+    "lat": 32.9521,
+    "lng": -96.7724,
+    "offense": "burglary of building - forced entry",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 1,
+    "date": "2026-04-24",
+    "neighborhood": "Spring Creek"
+  },
+  {
+    "id": "058486-2026",
+    "lat": 32.9568,
+    "lng": -96.7692,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 18,
+    "date": "2026-04-24",
+    "neighborhood": "Spring Creek"
+  },
+  {
+    "id": "054867-2026",
+    "lat": 32.9618,
+    "lng": -96.7727,
+    "offense": "theft of prop (auto acc) <$100 - (not emp)",
+    "group": "property",
+    "premise": "school - elementary/secondary",
+    "hour": 17,
+    "date": "2026-04-16",
+    "neighborhood": "Spring Creek"
+  },
+  {
+    "id": "055315-2026",
+    "lat": 32.9829,
+    "lng": -96.8036,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 0,
+    "date": "2026-04-05",
+    "neighborhood": null
+  },
+  {
+    "id": "055315-2026",
+    "lat": 32.9829,
+    "lng": -96.8036,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 0,
+    "date": "2026-04-05",
+    "neighborhood": null
+  },
+  {
+    "id": "059668-2026",
+    "lat": 32.961,
+    "lng": -96.7699,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 0,
+    "date": "2026-04-26",
+    "neighborhood": "Spring Creek"
   }
 ]

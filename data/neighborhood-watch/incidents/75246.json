@@ -1,24 +1,24 @@
 [
   {
-    "id": "043928-2026",
-    "lat": 32.7944,
-    "lng": -96.7757,
-    "offense": "criminal trespass warning",
+    "id": "058733-2026",
+    "lat": 32.797,
+    "lng": -96.7711,
+    "offense": "collision inv damage to vehicle > or equal $200",
     "group": "other",
-    "premise": "retail store",
-    "hour": 17,
-    "date": "2026-03-28",
+    "premise": "highway, street, alley etc",
+    "hour": 8,
+    "date": "2026-04-25",
     "neighborhood": "Peak's Addition"
   },
   {
-    "id": "044671-2026",
-    "lat": 32.7938,
-    "lng": -96.7749,
-    "offense": "harassment - non-threatening",
-    "group": "other",
-    "premise": "apartment residence",
+    "id": "054872-2026",
+    "lat": 32.7936,
+    "lng": -96.7695,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
     "hour": 1,
-    "date": "2026-03-12",
+    "date": "2026-04-12",
     "neighborhood": "Peak's Addition"
   }
 ]

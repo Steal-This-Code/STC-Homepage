@@ -1,35 +1,68 @@
 [
   {
-    "id": "047324-2026",
-    "lat": 32.9957,
-    "lng": -96.8012,
-    "offense": "indecent exposure",
+    "id": "053980-2026",
+    "lat": 32.9938,
+    "lng": -96.7806,
+    "offense": "fraud exploitation of child/elderly/disabled( pc 32.53(c))",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 8,
+    "date": "2026-04-14",
+    "neighborhood": "Highlands of McKamy"
+  },
+  {
+    "id": "058241-2026",
+    "lat": 32.9863,
+    "lng": -96.774,
+    "offense": "theft from building> or equal $100<$750 (not shoplift)",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 15,
+    "date": "2026-04-23",
+    "neighborhood": null
+  },
+  {
+    "id": "053980-2026",
+    "lat": 32.9938,
+    "lng": -96.7806,
+    "offense": "fraud exploitation of child/elderly/disabled( pc 32.53(c))",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 8,
+    "date": "2026-04-14",
+    "neighborhood": "Highlands of McKamy"
+  },
+  {
+    "id": "053883-2026",
+    "lat": 32.9964,
+    "lng": -96.8013,
+    "offense": "theft of prop (auto acc) <$100 - (not emp)",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 22,
+    "date": "2026-04-14",
+    "neighborhood": null
+  },
+  {
+    "id": "054930-2026",
+    "lat": 32.9881,
+    "lng": -96.7722,
+    "offense": "crim mischief > or equal $100 < $750",
     "group": "other",
     "premise": "apartment complex/building",
-    "hour": 19,
-    "date": "2026-04-03",
-    "neighborhood": null
+    "hour": 0,
+    "date": "2026-04-18",
+    "neighborhood": "Highlands of McKamy"
   },
   {
-    "id": "047754-2026",
-    "lat": 32.9879,
-    "lng": -96.7837,
-    "offense": "poss of dangerous drug",
+    "id": "059285-2026",
+    "lat": 33.0091,
+    "lng": -96.7985,
+    "offense": "tamper w/govt record",
     "group": "other",
-    "premise": "other",
-    "hour": 14,
-    "date": "2026-04-04",
-    "neighborhood": null
-  },
-  {
-    "id": "044660-2026",
-    "lat": 32.9961,
-    "lng": -96.7964,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 18,
-    "date": "2026-03-26",
+    "premise": "apartment complex/building",
+    "hour": 9,
+    "date": "2026-04-26",
     "neighborhood": null
   }
 ]

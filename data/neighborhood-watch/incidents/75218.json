@@ -1,13 +1,134 @@
 [
   {
-    "id": "172957-2026",
-    "lat": 32.8511,
-    "lng": -96.6822,
+    "id": "054023-2026",
+    "lat": 32.8472,
+    "lng": -96.6897,
+    "offense": "burglary of habitation -no forced entry",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 1,
+    "date": "2026-04-14",
+    "neighborhood": "Lochwood"
+  },
+  {
+    "id": "058305-2026",
+    "lat": 32.8497,
+    "lng": -96.6816,
+    "offense": "assault -verbal threat",
+    "group": "violent",
+    "premise": "drug store/doctors office/hospital",
+    "hour": 10,
+    "date": "2026-04-17",
+    "neighborhood": "Casa View"
+  },
+  {
+    "id": "054211-2026",
+    "lat": 32.8485,
+    "lng": -96.6856,
+    "offense": "criminal trespass",
+    "group": "other",
+    "premise": "retail store",
+    "hour": 20,
+    "date": "2026-04-15",
+    "neighborhood": "Lochwood"
+  },
+  {
+    "id": "053602-2026",
+    "lat": 32.8485,
+    "lng": -96.6856,
     "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "grocery/supermarket",
+    "premise": "parking (business)",
+    "hour": 16,
+    "date": "2026-04-15",
+    "neighborhood": "Lochwood"
+  },
+  {
+    "id": "054146-2026",
+    "lat": 32.8527,
+    "lng": -96.7265,
+    "offense": "assault -verbal threat",
+    "group": "violent",
+    "premise": "park",
+    "hour": 17,
+    "date": "2026-04-16",
+    "neighborhood": null
+  },
+  {
+    "id": "058190-2026",
+    "lat": 32.8234,
+    "lng": -96.7061,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "outdoor area public/private",
+    "hour": 19,
+    "date": "2026-04-23",
+    "neighborhood": "Little Forest Hills"
+  },
+  {
+    "id": "054350-2026",
+    "lat": 32.8435,
+    "lng": -96.6918,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "business office",
+    "hour": 0,
+    "date": "2026-04-17",
+    "neighborhood": null
+  },
+  {
+    "id": "053843-2026",
+    "lat": 32.8485,
+    "lng": -96.6856,
+    "offense": "burglary of building - forced entry",
+    "group": "property",
+    "premise": "business office",
+    "hour": 4,
+    "date": "2026-04-16",
+    "neighborhood": "Lochwood"
+  },
+  {
+    "id": "058239-2026",
+    "lat": 32.8625,
+    "lng": -96.6764,
+    "offense": "dwi",
+    "group": "other",
+    "premise": "outdoor area public/private",
+    "hour": 11,
+    "date": "2026-04-24",
+    "neighborhood": null
+  },
+  {
+    "id": "059262-2026",
+    "lat": 32.809,
+    "lng": -96.717,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "highway, street, alley etc",
     "hour": 7,
-    "date": "2026-11-24",
+    "date": "2026-04-26",
+    "neighborhood": "Forest Hills"
+  },
+  {
+    "id": "055185-2026",
+    "lat": 32.8438,
+    "lng": -96.6942,
+    "offense": "missing person (no offense)",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 15,
+    "date": "2026-03-21",
+    "neighborhood": null
+  },
+  {
+    "id": "055163-2026",
+    "lat": 32.8646,
+    "lng": -96.6748,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "restaurant/food service/tabc location",
+    "hour": 14,
+    "date": "2026-04-18",
     "neighborhood": null
   }
 ]

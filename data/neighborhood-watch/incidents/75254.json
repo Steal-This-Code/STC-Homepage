@@ -1,13 +1,57 @@
 [
   {
-    "id": "062423-2026",
-    "lat": 32.9524,
-    "lng": -96.7708,
+    "id": "058355-2026",
+    "lat": 32.9427,
+    "lng": -96.7712,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 10,
+    "date": "2026-04-23",
+    "neighborhood": "Northwood Hills"
+  },
+  {
+    "id": "058381-2026",
+    "lat": 32.9391,
+    "lng": -96.808,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 17,
+    "date": "2026-04-24",
+    "neighborhood": null
+  },
+  {
+    "id": "058495-2026",
+    "lat": 32.9487,
+    "lng": -96.819,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "apartment complex/building",
+    "hour": 20,
+    "date": "2026-04-24",
+    "neighborhood": null
+  },
+  {
+    "id": "058288-2026",
+    "lat": 32.9543,
+    "lng": -96.8151,
     "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "other",
-    "hour": 11,
-    "date": "2026-05-02",
-    "neighborhood": "Spring Creek"
+    "premise": "restaurant/food service/tabc location",
+    "hour": 14,
+    "date": "2026-04-24",
+    "neighborhood": null
+  },
+  {
+    "id": "059429-2026",
+    "lat": 32.9372,
+    "lng": -96.8074,
+    "offense": "harassment - non-threatening",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 15,
+    "date": "2026-04-26",
+    "neighborhood": null
   }
 ]

@@ -1,13 +1,145 @@
 [
   {
-    "id": "185011-2025",
-    "lat": 32.7651,
-    "lng": -96.8035,
-    "offense": "criminal trespass warning",
+    "id": "821112-2026",
+    "lat": 32.792,
+    "lng": -96.8211,
+    "offense": "arson -all others",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 0,
+    "date": "2026-09-26",
+    "neighborhood": "Design District"
+  },
+  {
+    "id": "058155-2026",
+    "lat": 32.7888,
+    "lng": -96.8146,
+    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 15,
+    "date": "2026-04-23",
+    "neighborhood": "Design District"
+  },
+  {
+    "id": "053817-2026",
+    "lat": 32.8008,
+    "lng": -96.8252,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 15,
+    "date": "2026-04-15",
+    "neighborhood": "Design District"
+  },
+  {
+    "id": "058503-2026",
+    "lat": 32.7744,
+    "lng": -96.8131,
+    "offense": "poss marijuana <2oz",
     "group": "other",
-    "premise": "convenience store",
-    "hour": 5,
-    "date": "2025-12-28",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-04-24",
+    "neighborhood": null
+  },
+  {
+    "id": "059077-2026",
+    "lat": 32.7672,
+    "lng": -96.8049,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-04-25",
+    "neighborhood": null
+  },
+  {
+    "id": "059073-2026",
+    "lat": 32.7909,
+    "lng": -96.8348,
+    "offense": "traffic violation - non hazardous",
+    "group": "other",
+    "premise": "parking lot (park)",
+    "hour": 22,
+    "date": "2026-04-25",
+    "neighborhood": null
+  },
+  {
+    "id": "054767-2026",
+    "lat": 32.7927,
+    "lng": -96.8156,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "parking lot (all others)",
+    "hour": 19,
+    "date": "2026-04-16",
+    "neighborhood": "Design District"
+  },
+  {
+    "id": "054956-2026",
+    "lat": 32.7927,
+    "lng": -96.8156,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 21,
+    "date": "2026-04-17",
+    "neighborhood": "Design District"
+  },
+  {
+    "id": "054956-2026",
+    "lat": 32.7927,
+    "lng": -96.8156,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 21,
+    "date": "2026-04-17",
+    "neighborhood": "Design District"
+  },
+  {
+    "id": "059629-2026",
+    "lat": 32.7909,
+    "lng": -96.8348,
+    "offense": "traf vio -reckless driving",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-04-26",
+    "neighborhood": null
+  },
+  {
+    "id": "059546-2026",
+    "lat": 32.7617,
+    "lng": -96.7929,
+    "offense": "recovered out of town stolen vehicle (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 20,
+    "date": "2026-04-26",
+    "neighborhood": "Cedars"
+  },
+  {
+    "id": "059099-2026",
+    "lat": 32.7909,
+    "lng": -96.8348,
+    "offense": "traf vio -reckless driving",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 23,
+    "date": "2026-04-25",
+    "neighborhood": null
+  },
+  {
+    "id": "059689-2026",
+    "lat": 32.7909,
+    "lng": -96.8348,
+    "offense": "traf vio -reckless driving",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-04-27",
     "neighborhood": null
   }
 ]

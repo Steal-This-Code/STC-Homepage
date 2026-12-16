@@ -1,35 +1,101 @@
 [
   {
-    "id": "047350-2026",
-    "lat": 32.6436,
-    "lng": -96.9429,
-    "offense": "poss marijuana <2oz",
+    "id": "043431-2026",
+    "lat": 32.6517,
+    "lng": -96.9738,
+    "offense": "diversion public intox",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 20,
-    "date": "2026-04-03",
-    "neighborhood": null
+    "hour": 18,
+    "date": "2026-03-27",
+    "neighborhood": "Fox Hollow"
   },
   {
-    "id": "044013-2026",
-    "lat": 32.6405,
-    "lng": -96.9498,
+    "id": "058716-2026",
+    "lat": 32.6306,
+    "lng": -96.9506,
+    "offense": "missing person (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 8,
+    "date": "2026-04-25",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "058902-2026",
+    "lat": 32.6468,
+    "lng": -96.9468,
     "offense": "criminal trespass warning",
     "group": "other",
     "premise": "single family residence - occupied",
-    "hour": 19,
-    "date": "2026-03-28",
+    "hour": 17,
+    "date": "2026-04-25",
     "neighborhood": "Woods-Sugarberry"
   },
   {
-    "id": "048218-2026",
-    "lat": 32.6458,
-    "lng": -96.9471,
-    "offense": "discharge firearm in certain municipalities",
+    "id": "054860-2026",
+    "lat": 32.6491,
+    "lng": -96.9444,
+    "offense": "assault - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "retail store",
+    "hour": 21,
+    "date": "2026-04-17",
+    "neighborhood": "Summit Parc"
+  },
+  {
+    "id": "054860-2026",
+    "lat": 32.6491,
+    "lng": -96.9444,
+    "offense": "assault - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "retail store",
+    "hour": 21,
+    "date": "2026-04-17",
+    "neighborhood": "Summit Parc"
+  },
+  {
+    "id": "059352-2026",
+    "lat": 32.661,
+    "lng": -96.9437,
+    "offense": "bmv",
     "group": "other",
     "premise": "outdoor area public/private",
-    "hour": 6,
-    "date": "2026-04-05",
-    "neighborhood": "Woods-Sugarberry"
+    "hour": 14,
+    "date": "2026-03-22",
+    "neighborhood": "Summit Parc"
+  },
+  {
+    "id": "059378-2026",
+    "lat": 32.661,
+    "lng": -96.9437,
+    "offense": "burglary of building - forced entry",
+    "group": "property",
+    "premise": "storage facility",
+    "hour": 1,
+    "date": "2026-04-26",
+    "neighborhood": "Summit Parc"
+  },
+  {
+    "id": "059352-2026",
+    "lat": 32.661,
+    "lng": -96.9437,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "outdoor area public/private",
+    "hour": 14,
+    "date": "2026-03-22",
+    "neighborhood": "Summit Parc"
+  },
+  {
+    "id": "059378-2026",
+    "lat": 32.661,
+    "lng": -96.9437,
+    "offense": "crim mischief $30k<$150k",
+    "group": "other",
+    "premise": "storage facility",
+    "hour": 1,
+    "date": "2026-04-26",
+    "neighborhood": "Summit Parc"
   }
 ]
