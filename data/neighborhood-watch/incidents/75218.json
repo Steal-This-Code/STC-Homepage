@@ -1,79 +1,13 @@
 [
   {
-    "id": "043625-2026",
-    "lat": 32.8649,
-    "lng": -96.6703,
-    "offense": "fail to id -giving false/fictitious info pc 38.02(c)(2)",
-    "group": "other",
-    "premise": "park",
-    "hour": 1,
-    "date": "2026-03-28",
-    "neighborhood": null
-  },
-  {
-    "id": "047759-2026",
-    "lat": 32.8499,
-    "lng": -96.6835,
-    "offense": "graffiti pecuniary loss >or equal $100 <$750 pc28.08(b2)",
-    "group": "other",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 13,
-    "date": "2026-04-04",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "047739-2026",
-    "lat": 32.8499,
-    "lng": -96.6835,
+    "id": "172957-2026",
+    "lat": 32.8511,
+    "lng": -96.6822,
     "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 13,
-    "date": "2026-04-04",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "044329-2026",
-    "lat": 32.8399,
-    "lng": -96.6953,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 10,
-    "date": "2026-03-29",
-    "neighborhood": "Monopoly Place"
-  },
-  {
-    "id": "047327-2026",
-    "lat": 32.8507,
-    "lng": -96.6929,
-    "offense": "natural death (no offense)",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 9,
-    "date": "2026-04-03",
-    "neighborhood": "Lochwood"
-  },
-  {
-    "id": "044412-2026",
-    "lat": 32.8528,
-    "lng": -96.7144,
-    "offense": "burglary of habitation - forced entry",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 11,
-    "date": "2026-03-27",
-    "neighborhood": "Old Lake Highlands"
-  },
-  {
-    "id": "048412-2026",
-    "lat": 32.8582,
-    "lng": -96.6778,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-04-04",
+    "premise": "grocery/supermarket",
+    "hour": 7,
+    "date": "2026-11-24",
     "neighborhood": null
   }
 ]

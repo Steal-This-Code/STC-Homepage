@@ -1,101 +1,13 @@
 [
   {
-    "id": "047438-2026",
-    "lat": 32.8152,
-    "lng": -96.8108,
-    "offense": "collision inv injury",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-04-03",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "047356-2026",
-    "lat": 32.8155,
-    "lng": -96.8199,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 20,
-    "date": "2026-04-03",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "047356-2026",
-    "lat": 32.8155,
-    "lng": -96.8199,
-    "offense": "evading arrest detention w/vehicle pc38.04(b)(2)(a)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 20,
-    "date": "2026-04-03",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "044377-2026",
-    "lat": 32.8145,
-    "lng": -96.8167,
-    "offense": "criminal trespass warning",
-    "group": "other",
+    "id": "002815-2026",
+    "lat": 32.812,
+    "lng": -96.8087,
+    "offense": "motor vehicle theft",
+    "group": "property",
     "premise": "apartment complex/building",
-    "hour": 14,
-    "date": "2026-03-29",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "043638-2026",
-    "lat": 32.8207,
-    "lng": -96.8067,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "highway, street, alley etc",
     "hour": 23,
-    "date": "2026-03-26",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "047356-2026",
-    "lat": 32.8155,
-    "lng": -96.8199,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 20,
-    "date": "2026-04-03",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "047612-2026",
-    "lat": 32.8134,
-    "lng": -96.8237,
-    "offense": "deadly conduct discharge firearm (assault)",
-    "group": "violent",
-    "premise": "single family residence - occupied",
-    "hour": 4,
-    "date": "2026-04-04",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "044739-2026",
-    "lat": 32.8103,
-    "lng": -96.8103,
-    "offense": "assault -bodily injury only",
-    "group": "violent",
-    "premise": "bar/nightclub/dancehall etc.",
-    "hour": 22,
-    "date": "2026-03-29",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "044758-2026",
-    "lat": 32.8075,
-    "lng": -96.818,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 23,
-    "date": "2026-03-29",
+    "date": "2026-01-04",
     "neighborhood": "Oak Lawn"
   }
 ]

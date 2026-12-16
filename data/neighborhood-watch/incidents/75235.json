@@ -1,123 +1,13 @@
 [
   {
-    "id": "044520-2026",
-    "lat": 32.8208,
-    "lng": -96.8276,
-    "offense": "diversion public intox",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 18,
-    "date": "2026-03-29",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "047282-2026",
-    "lat": 32.8283,
-    "lng": -96.8562,
-    "offense": "theft from building> or equal $100<$750 (not shoplift)",
-    "group": "property",
-    "premise": "auto dealership new/used",
-    "hour": 18,
-    "date": "2026-04-03",
-    "neighborhood": "Love Field"
-  },
-  {
-    "id": "044609-2026",
-    "lat": 32.8455,
-    "lng": -96.8496,
-    "offense": "criminal trespass",
-    "group": "other",
-    "premise": "airport - love field",
-    "hour": 21,
-    "date": "2026-03-29",
-    "neighborhood": null
-  },
-  {
-    "id": "044103-2026",
-    "lat": 32.8192,
-    "lng": -96.8339,
-    "offense": "evading arrest detention w/vehicle pc38.04(b)(2)(a)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-03-28",
-    "neighborhood": "Southwestern Medical District"
-  },
-  {
-    "id": "044394-2026",
-    "lat": 32.8141,
-    "lng": -96.83,
-    "offense": "poss marijuana <2oz",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-03-29",
-    "neighborhood": "Southwestern Medical District"
-  },
-  {
-    "id": "047757-2026",
-    "lat": 32.8142,
-    "lng": -96.8296,
-    "offense": "arson -all others",
-    "group": "property",
-    "premise": "grocery/supermarket",
-    "hour": 15,
-    "date": "2026-03-30",
-    "neighborhood": null
-  },
-  {
-    "id": "044221-2026",
-    "lat": 32.8222,
-    "lng": -96.826,
-    "offense": "burglary - preliminary investigation",
-    "group": "property",
-    "premise": "apartment residence",
-    "hour": 7,
-    "date": "2026-03-23",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "047063-2026",
-    "lat": 32.8298,
-    "lng": -96.8503,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 11,
-    "date": "2026-04-02",
-    "neighborhood": "Love Field"
-  },
-  {
-    "id": "044845-2026",
-    "lat": 32.8321,
-    "lng": -96.8361,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "business office",
-    "hour": 8,
-    "date": "2026-03-30",
-    "neighborhood": null
-  },
-  {
-    "id": "044841-2026",
-    "lat": 32.8321,
-    "lng": -96.8361,
-    "offense": "burglary of building - no forced entry",
-    "group": "property",
-    "premise": "business office",
-    "hour": 8,
-    "date": "2026-03-30",
-    "neighborhood": null
-  },
-  {
-    "id": "048291-2026",
-    "lat": 32.8173,
-    "lng": -96.8296,
-    "offense": "assault (agg) -deadly weapon",
+    "id": "054420-2026",
+    "lat": 32.827,
+    "lng": -96.8493,
+    "offense": "assault -verbal threat",
     "group": "violent",
-    "premise": "apartment residence",
-    "hour": 12,
-    "date": "2026-04-05",
-    "neighborhood": "Oak Lawn"
+    "premise": "apartment complex/building",
+    "hour": 19,
+    "date": "2026-04-16",
+    "neighborhood": "Love Field"
   }
 ]

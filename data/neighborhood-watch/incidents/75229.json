@@ -1,101 +1,13 @@
 [
   {
-    "id": "047566-2026",
-    "lat": 32.895,
-    "lng": -96.8837,
-    "offense": "man del cont sub pen grp 1 > or equal 4g<200g",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 3,
-    "date": "2026-04-04",
-    "neighborhood": null
-  },
-  {
-    "id": "047146-2026",
-    "lat": 32.8924,
-    "lng": -96.8839,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "commercial property occupied/vacant",
-    "hour": 10,
-    "date": "2026-04-03",
-    "neighborhood": null
-  },
-  {
-    "id": "043497-2026",
-    "lat": 32.8856,
-    "lng": -96.8961,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 21,
-    "date": "2026-03-27",
-    "neighborhood": null
-  },
-  {
-    "id": "044322-2026",
-    "lat": 32.8984,
-    "lng": -96.882,
-    "offense": "assault (agg) -deadly weapon",
-    "group": "violent",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 2,
-    "date": "2026-03-29",
-    "neighborhood": null
-  },
-  {
-    "id": "047646-2026",
-    "lat": 32.8944,
-    "lng": -96.9074,
-    "offense": "deadly conduct discharge firearm (assault)",
-    "group": "violent",
-    "premise": "apartment residence",
-    "hour": 2,
-    "date": "2026-04-04",
-    "neighborhood": null
-  },
-  {
-    "id": "044612-2026",
-    "lat": 32.8816,
-    "lng": -96.8897,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "hotel/motel/etc",
-    "hour": 21,
-    "date": "2026-03-29",
-    "neighborhood": null
-  },
-  {
-    "id": "048223-2026",
-    "lat": 32.8954,
-    "lng": -96.8863,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "gas or service station",
-    "hour": 7,
-    "date": "2026-04-05",
-    "neighborhood": null
-  },
-  {
-    "id": "048194-2026",
-    "lat": 32.8963,
-    "lng": -96.8995,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 20,
-    "date": "2026-04-04",
-    "neighborhood": null
-  },
-  {
-    "id": "044881-2026",
-    "lat": 32.8961,
-    "lng": -96.8696,
-    "offense": "motor vehicle theft",
+    "id": "177129-2026",
+    "lat": 32.8807,
+    "lng": -96.8779,
+    "offense": "arson -all others",
     "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 18,
-    "date": "2026-03-29",
-    "neighborhood": "Webster Grove"
+    "premise": "gas or service station",
+    "hour": 9,
+    "date": "2026-10-26",
+    "neighborhood": "Bachman"
   }
 ]

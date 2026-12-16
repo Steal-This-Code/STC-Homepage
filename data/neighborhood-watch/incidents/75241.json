@@ -1,123 +1,24 @@
 [
   {
-    "id": "047672-2026",
-    "lat": 32.6563,
-    "lng": -96.751,
-    "offense": "bmv",
+    "id": "103295-2026",
+    "lat": 32.6614,
+    "lng": -96.7532,
+    "offense": "criminal trespass affidavit",
+    "group": "other",
+    "premise": "other",
+    "hour": 16,
+    "date": "2026-07-15",
+    "neighborhood": null
+  },
+  {
+    "id": "134063-2026",
+    "lat": 32.6634,
+    "lng": -96.7882,
+    "offense": "poss marijuana <2oz",
     "group": "other",
     "premise": "parking (business)",
-    "hour": 18,
-    "date": "2026-04-03",
-    "neighborhood": "Cedar Creek Ranch"
-  },
-  {
-    "id": "047673-2026",
-    "lat": 32.6811,
-    "lng": -96.7455,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 10,
-    "date": "2026-04-04",
+    "hour": 14,
+    "date": "2026-09-11",
     "neighborhood": null
-  },
-  {
-    "id": "043514-2026",
-    "lat": 32.6691,
-    "lng": -96.7696,
-    "offense": "burglary - preliminary investigation",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 21,
-    "date": "2026-03-27",
-    "neighborhood": null
-  },
-  {
-    "id": "047365-2026",
-    "lat": 32.6624,
-    "lng": -96.7838,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-04-03",
-    "neighborhood": null
-  },
-  {
-    "id": "048238-2026",
-    "lat": 32.6819,
-    "lng": -96.809,
-    "offense": "injured person - firearm injury (no offense)",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 5,
-    "date": "2026-04-05",
-    "neighborhood": "Glenview"
-  },
-  {
-    "id": "044038-2026",
-    "lat": 32.6659,
-    "lng": -96.7229,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-03-27",
-    "neighborhood": null
-  },
-  {
-    "id": "047657-2026",
-    "lat": 32.6788,
-    "lng": -96.8193,
-    "offense": "traf vio -duty on strike unattended veh > or equal $200",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 5,
-    "date": "2026-04-04",
-    "neighborhood": "Glenview"
-  },
-  {
-    "id": "044340-2026",
-    "lat": 32.646,
-    "lng": -96.7811,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 17,
-    "date": "2026-03-25",
-    "neighborhood": null
-  },
-  {
-    "id": "043741-2026",
-    "lat": 32.653,
-    "lng": -96.8158,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-03-23",
-    "neighborhood": null
-  },
-  {
-    "id": "044663-2026",
-    "lat": 32.6568,
-    "lng": -96.7501,
-    "offense": "poss cont sub pen grp 1/1-b < 1g",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-03-29",
-    "neighborhood": "Highland Hills"
-  },
-  {
-    "id": "048199-2026",
-    "lat": 32.6819,
-    "lng": -96.809,
-    "offense": "burglary of habitation -no forced entry",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 5,
-    "date": "2026-04-05",
-    "neighborhood": "Glenview"
   }
 ]
