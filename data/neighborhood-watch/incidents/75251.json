@@ -1,57 +1,24 @@
 [
   {
-    "id": "032289-2026",
-    "lat": 32.9252,
-    "lng": -96.7662,
+    "id": "019373-2026",
+    "lat": 32.9219,
+    "lng": -96.7684,
     "offense": "motor vehicle theft",
     "group": "property",
-    "premise": "park",
-    "hour": 18,
-    "date": "2026-03-06",
+    "premise": "business office",
+    "hour": 11,
+    "date": "2026-02-10",
     "neighborhood": null
   },
   {
-    "id": "058719-2026",
-    "lat": 32.9185,
-    "lng": -96.7706,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 13,
-    "date": "2026-04-24",
-    "neighborhood": null
-  },
-  {
-    "id": "058667-2026",
-    "lat": 32.9256,
-    "lng": -96.7673,
-    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
-    "group": "property",
-    "premise": "apartment complex/building",
-    "hour": 21,
-    "date": "2026-04-03",
-    "neighborhood": null
-  },
-  {
-    "id": "058406-2026",
-    "lat": 32.9185,
-    "lng": -96.7706,
-    "offense": "theft of prop (auto acc) <$100 - (not emp)",
-    "group": "property",
-    "premise": "other",
-    "hour": 16,
-    "date": "2026-04-07",
-    "neighborhood": null
-  },
-  {
-    "id": "058799-2026",
-    "lat": 32.915,
-    "lng": -96.7687,
+    "id": "080479-2026",
+    "lat": 32.9224,
+    "lng": -96.7679,
     "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "other",
-    "hour": 13,
-    "date": "2026-04-25",
+    "premise": "medical facility",
+    "hour": 16,
+    "date": "2026-06-04",
     "neighborhood": null
   }
 ]
