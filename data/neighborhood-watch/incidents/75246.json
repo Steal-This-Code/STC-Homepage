@@ -1,13 +1,13 @@
 [
   {
-    "id": "058733-2026",
-    "lat": 32.797,
-    "lng": -96.7711,
-    "offense": "collision inv damage to vehicle > or equal $200",
+    "id": "095211-2026",
+    "lat": 32.7928,
+    "lng": -96.7723,
+    "offense": "public intoxication",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 8,
-    "date": "2026-04-25",
+    "hour": 21,
+    "date": "2026-06-30",
     "neighborhood": "Peak's Addition"
   },
   {
@@ -19,6 +19,61 @@
     "premise": "apartment parking lot",
     "hour": 1,
     "date": "2026-04-12",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "064825-2026",
+    "lat": 32.7996,
+    "lng": -96.7708,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 16,
+    "date": "2026-05-06",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "182681-2026",
+    "lat": 32.7894,
+    "lng": -96.7808,
+    "offense": "assault (agg) - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "other",
+    "hour": 16,
+    "date": "2026-12-12",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "825437-2026",
+    "lat": 32.7951,
+    "lng": -96.7773,
+    "offense": "theft - wire fraud $2500 <$30k",
+    "group": "property",
+    "premise": "cyberspace",
+    "hour": 11,
+    "date": "2026-12-03",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "064825-2026",
+    "lat": 32.7996,
+    "lng": -96.7708,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 16,
+    "date": "2026-05-06",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "182214-2026",
+    "lat": 32.7959,
+    "lng": -96.7653,
+    "offense": "vio bond/protective order",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 4,
+    "date": "2026-12-13",
     "neighborhood": "Peak's Addition"
   }
 ]
