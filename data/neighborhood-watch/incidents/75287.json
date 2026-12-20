@@ -1,68 +1,46 @@
 [
   {
-    "id": "805937-2026",
-    "lat": 32.9888,
-    "lng": -96.8318,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 15,
-    "date": "2026-03-20",
-    "neighborhood": null
-  },
-  {
-    "id": "030044-2026",
-    "lat": 32.9984,
-    "lng": -96.8475,
-    "offense": "diversion public intox",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 3,
-    "date": "2026-03-03",
-    "neighborhood": "Midway Meadows"
-  },
-  {
-    "id": "825975-2026",
-    "lat": 32.9976,
-    "lng": -96.8616,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 14,
-    "date": "2026-12-07",
-    "neighborhood": null
-  },
-  {
-    "id": "180366-2026",
-    "lat": 32.9961,
-    "lng": -96.8423,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 15,
-    "date": "2026-12-09",
-    "neighborhood": "Bent Tree West"
-  },
-  {
-    "id": "800116-2026",
-    "lat": 32.988,
-    "lng": -96.848,
-    "offense": "crim mischief > or equal $100 < $750",
-    "group": "other",
+    "id": "185392-2026",
+    "lat": 33.0089,
+    "lng": -96.8231,
+    "offense": "motor vehicle theft",
+    "group": "property",
     "premise": "apartment complex/building",
-    "hour": 9,
-    "date": "2025-12-31",
+    "hour": 22,
+    "date": "2026-12-18",
     "neighborhood": null
   },
   {
-    "id": "183515-2025",
-    "lat": 33.0008,
-    "lng": -96.8255,
-    "offense": "open building (no offense)",
+    "id": "810957-2026",
+    "lat": 33.0143,
+    "lng": -96.8335,
+    "offense": "bmv",
     "group": "other",
     "premise": "apartment residence",
-    "hour": 21,
-    "date": "2025-12-24",
+    "hour": 18,
+    "date": "2026-05-28",
+    "neighborhood": null
+  },
+  {
+    "id": "000086-2026",
+    "lat": 33.009,
+    "lng": -96.843,
+    "offense": "crim mischief -preliminary investigation",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 2,
+    "date": "2026-01-01",
+    "neighborhood": null
+  },
+  {
+    "id": "805020-2026",
+    "lat": 33.0106,
+    "lng": -96.8454,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 9,
+    "date": "2026-02-12",
     "neighborhood": null
   },
   {
@@ -74,6 +52,50 @@
     "premise": "apartment residence",
     "hour": 0,
     "date": "2026-09-27",
+    "neighborhood": null
+  },
+  {
+    "id": "185415-2026",
+    "lat": 33.0078,
+    "lng": -96.8207,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-12-18",
+    "neighborhood": null
+  },
+  {
+    "id": "073229-2026",
+    "lat": 32.9969,
+    "lng": -96.8476,
+    "offense": "assault -verbal threat",
+    "group": "violent",
+    "premise": "gas or service station",
+    "hour": 14,
+    "date": "2026-05-22",
+    "neighborhood": null
+  },
+  {
+    "id": "059110-2026",
+    "lat": 32.9969,
+    "lng": -96.8476,
+    "offense": "dwi",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 23,
+    "date": "2026-04-25",
+    "neighborhood": null
+  },
+  {
+    "id": "118285-2026",
+    "lat": 33.0069,
+    "lng": -96.8559,
+    "offense": "deadly conduct discharge firearm (damage)",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 23,
+    "date": "2026-08-12",
     "neighborhood": null
   }
 ]

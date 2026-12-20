@@ -1,14 +1,25 @@
 [
   {
-    "id": "808470-2026",
-    "lat": 32.8485,
-    "lng": -96.8219,
-    "offense": "bmv",
+    "id": "035922-2026",
+    "lat": 32.8103,
+    "lng": -96.8213,
+    "offense": "assault (agg) -deadly weapon",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 3,
+    "date": "2026-03-14",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "176057-2026",
+    "lat": 32.819,
+    "lng": -96.8129,
+    "offense": "dwi",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 21,
-    "date": "2026-04-17",
-    "neighborhood": "Elm Thicket or North Park"
+    "premise": "highway, street, alley etc",
+    "hour": 2,
+    "date": "2026-12-01",
+    "neighborhood": "Oak Lawn"
   },
   {
     "id": "184675-2026",
@@ -22,25 +33,124 @@
     "neighborhood": "Oak Lawn"
   },
   {
-    "id": "094700-2026",
-    "lat": 32.8102,
-    "lng": -96.8102,
-    "offense": "traf vio -operate motor veh w/o fin resp",
+    "id": "169081-2026",
+    "lat": 32.7946,
+    "lng": -96.8131,
+    "offense": "deadly conduct discharge firearm (damage)",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 1,
-    "date": "2026-06-30",
+    "premise": "apartment complex/building",
+    "hour": 16,
+    "date": "2026-11-16",
     "neighborhood": "Oak Lawn"
   },
   {
-    "id": "825851-2026",
-    "lat": 32.81,
-    "lng": -96.8071,
-    "offense": "theft of prop > or equal $750 <$2,500 (not shoplift) pc31.03(e3)",
+    "id": "012436-2026",
+    "lat": 32.8055,
+    "lng": -96.8259,
+    "offense": "robbery of individual - preliminary investigation",
+    "group": "violent",
+    "premise": "hotel/motel/etc",
+    "hour": 16,
+    "date": "2026-01-26",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "164666-2026",
+    "lat": 32.8099,
+    "lng": -96.8089,
+    "offense": "robbery of business - preliminary investigation",
+    "group": "violent",
+    "premise": "other",
+    "hour": 6,
+    "date": "2026-11-08",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "053928-2026",
+    "lat": 32.8175,
+    "lng": -96.8127,
+    "offense": "theft of prop > or equal $150k <$300k (not shoplift) pc31.03(e6a)",
     "group": "property",
-    "premise": "business office",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-04-15",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "185435-2026",
+    "lat": 32.7872,
+    "lng": -96.8105,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking lot (all others)",
     "hour": 14,
-    "date": "2026-11-19",
+    "date": "2026-12-19",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "181712-2026",
+    "lat": 32.8144,
+    "lng": -96.8195,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-12-11",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "185247-2026",
+    "lat": 32.807,
+    "lng": -96.8145,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 18,
+    "date": "2026-12-18",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "802900-2026",
+    "lat": 32.8151,
+    "lng": -96.81,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 14,
+    "date": "2026-02-07",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "173715-2026",
+    "lat": 32.7898,
+    "lng": -96.8098,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "arena/stadium/fairgrounds/coliseum",
+    "hour": 23,
+    "date": "2026-11-25",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "823610-2026",
+    "lat": 32.8152,
+    "lng": -96.8251,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 1,
+    "date": "2026-11-14",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "157282-2026",
+    "lat": 32.8165,
+    "lng": -96.8238,
+    "offense": "robbery (agg) of individual, preliminary investigation",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 6,
+    "date": "2026-10-25",
     "neighborhood": "Oak Lawn"
   }
 ]

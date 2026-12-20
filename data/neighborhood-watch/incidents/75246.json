@@ -1,13 +1,35 @@
 [
   {
-    "id": "134381-2026",
-    "lat": 32.7938,
-    "lng": -96.7678,
-    "offense": "discharge firearm in certain municipalities",
+    "id": "052795-2026",
+    "lat": 32.7894,
+    "lng": -96.7808,
+    "offense": "assault (agg) -serious bodily injury",
+    "group": "violent",
+    "premise": "gas or service station",
+    "hour": 0,
+    "date": "2026-04-12",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "014487-2026",
+    "lat": 32.7894,
+    "lng": -96.7808,
+    "offense": "collision inv damage to vehicle > or equal $200",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-09-11",
-    "neighborhood": "Peak's Addition"
+    "hour": 5,
+    "date": "2026-01-31",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "136918-2026",
+    "lat": 32.7913,
+    "lng": -96.776,
+    "offense": "robbery of individual (agg)",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-09-17",
+    "neighborhood": "Baylor / Meadows"
   }
 ]

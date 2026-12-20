@@ -1,40 +1,7 @@
 [
   {
-    "id": "822753-2026",
-    "lat": 33.0075,
-    "lng": -96.7976,
-    "offense": "theft of prop (auto acc) > or equal $750 <$2,500 (not emp) pc31.03 (e3)",
-    "group": "property",
-    "premise": "apartment complex/building",
-    "hour": 15,
-    "date": "2026-11-03",
-    "neighborhood": null
-  },
-  {
-    "id": "024761-2026",
-    "lat": 32.9977,
-    "lng": -96.7949,
-    "offense": "evading arrest detention w/veh or watercraft",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 1,
-    "date": "2026-02-21",
-    "neighborhood": null
-  },
-  {
-    "id": "005334-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 3,
-    "date": "2026-01-11",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
     "id": "183396-2026",
-    "lat": 32.998,
+    "lat": 32.9977,
     "lng": -96.7678,
     "offense": "collision inv damage to vehicle > or equal $200",
     "group": "other",
@@ -42,5 +9,93 @@
     "hour": 16,
     "date": "2026-12-15",
     "neighborhood": null
+  },
+  {
+    "id": "089831-2026",
+    "lat": 32.9889,
+    "lng": -96.7833,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 11,
+    "date": "2026-06-21",
+    "neighborhood": "Highlands of McKamy"
+  },
+  {
+    "id": "071378-2026",
+    "lat": 32.9977,
+    "lng": -96.7678,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-05-18",
+    "neighborhood": null
+  },
+  {
+    "id": "173098-2026",
+    "lat": 32.9889,
+    "lng": -96.7833,
+    "offense": "theft - wire fraud $2500 <$30k",
+    "group": "property",
+    "premise": "cyberspace",
+    "hour": 15,
+    "date": "2026-11-24",
+    "neighborhood": "Highlands of McKamy"
+  },
+  {
+    "id": "073298-2026",
+    "lat": 32.9889,
+    "lng": -96.7833,
+    "offense": "theft - wire fraud $750 <$2500",
+    "group": "property",
+    "premise": "cyberspace",
+    "hour": 0,
+    "date": "2026-05-11",
+    "neighborhood": "Highlands of McKamy"
+  },
+  {
+    "id": "171142-2026",
+    "lat": 32.9889,
+    "lng": -96.7833,
+    "offense": "fraud exploitation of child/elderly/disabled( pc 32.53(c))",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 20,
+    "date": "2026-11-20",
+    "neighborhood": "Highlands of McKamy"
+  },
+  {
+    "id": "185203-2026",
+    "lat": 32.9886,
+    "lng": -96.7727,
+    "offense": "theft of prop (auto acc) > or equal $750 <$2,500 (not emp) pc31.03 (e3)",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 19,
+    "date": "2026-12-18",
+    "neighborhood": "Highlands of McKamy"
+  },
+  {
+    "id": "183396-2026",
+    "lat": 32.9977,
+    "lng": -96.7678,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-12-15",
+    "neighborhood": null
+  },
+  {
+    "id": "152173-2026",
+    "lat": 32.9889,
+    "lng": -96.7833,
+    "offense": "false alarm or report",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 22,
+    "date": "2026-10-11",
+    "neighborhood": "Highlands of McKamy"
   }
 ]

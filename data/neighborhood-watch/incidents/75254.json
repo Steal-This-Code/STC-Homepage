@@ -1,13 +1,101 @@
 [
   {
-    "id": "825961-2026",
-    "lat": 32.9473,
-    "lng": -96.8175,
+    "id": "826120-2026",
+    "lat": 32.9457,
+    "lng": -96.8209,
+    "offense": "theft of prop <$100 - other than shoplift",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 19,
+    "date": "2026-12-17",
+    "neighborhood": null
+  },
+  {
+    "id": "826020-2026",
+    "lat": 32.9529,
+    "lng": -96.8055,
+    "offense": "theft of prop <$100 -shoplifting - (not by employee)",
+    "group": "property",
+    "premise": "grocery/supermarket",
+    "hour": 13,
+    "date": "2026-12-12",
+    "neighborhood": null
+  },
+  {
+    "id": "818591-2026",
+    "lat": 32.9398,
+    "lng": -96.8144,
     "offense": "reckless damage",
     "group": "other",
     "premise": "highway, street, alley etc",
+    "hour": 15,
+    "date": "2026-09-10",
+    "neighborhood": null
+  },
+  {
+    "id": "184809-2026",
+    "lat": 32.9375,
+    "lng": -96.8089,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "apartment complex/building",
     "hour": 14,
-    "date": "2026-12-16",
+    "date": "2026-12-18",
+    "neighborhood": null
+  },
+  {
+    "id": "825798-2026",
+    "lat": 32.9529,
+    "lng": -96.8055,
+    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
+    "group": "property",
+    "premise": "grocery/supermarket",
+    "hour": 12,
+    "date": "2026-12-06",
+    "neighborhood": null
+  },
+  {
+    "id": "806332-2026",
+    "lat": 32.9513,
+    "lng": -96.8241,
+    "offense": "theft of prop (auto acc) > or equal $100 <$750 (not emp)pc31.03(e2a)",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 7,
+    "date": "2026-03-24",
+    "neighborhood": null
+  },
+  {
+    "id": "016011-2026",
+    "lat": 32.9395,
+    "lng": -96.8101,
+    "offense": "assault (agg) - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "apartment complex/building",
+    "hour": 14,
+    "date": "2026-02-03",
+    "neighborhood": null
+  },
+  {
+    "id": "818076-2026",
+    "lat": 32.9417,
+    "lng": -96.8217,
+    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
+    "group": "property",
+    "premise": "business office",
+    "hour": 10,
+    "date": "2026-08-27",
+    "neighborhood": null
+  },
+  {
+    "id": "824227-2026",
+    "lat": 32.9487,
+    "lng": -96.8019,
+    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
+    "group": "property",
+    "premise": "department/discount store",
+    "hour": 19,
+    "date": "2026-11-14",
     "neighborhood": null
   }
 ]

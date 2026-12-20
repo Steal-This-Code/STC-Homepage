@@ -1,38 +1,5 @@
 [
   {
-    "id": "810351-2026",
-    "lat": 32.8041,
-    "lng": -96.7992,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "bar/nightclub/dancehall etc.",
-    "hour": 3,
-    "date": "2026-05-18",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "819239-2026",
-    "lat": 32.7999,
-    "lng": -96.8015,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "parking lot (all others)",
-    "hour": 3,
-    "date": "2026-09-21",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "809598-2026",
-    "lat": 32.8048,
-    "lng": -96.7945,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 20,
-    "date": "2026-05-06",
-    "neighborhood": "Cityplace"
-  },
-  {
     "id": "802155-2026",
     "lat": 32.7852,
     "lng": -96.7896,
@@ -44,47 +11,47 @@
     "neighborhood": "Baylor / Meadows"
   },
   {
-    "id": "167632-2026",
-    "lat": 32.7997,
-    "lng": -96.8009,
-    "offense": "public intoxication",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 0,
-    "date": "2026-11-14",
-    "neighborhood": "Uptown"
-  },
-  {
-    "id": "078384-2026",
-    "lat": 32.7957,
+    "id": "150804-2026",
+    "lat": 32.7893,
     "lng": -96.7885,
-    "offense": "poss of dangerous drug",
+    "offense": "found property (no offense)",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 18,
-    "date": "2026-05-31",
+    "hour": 22,
+    "date": "2026-10-12",
     "neighborhood": "Bryan Place"
   },
   {
-    "id": "152769-2026",
-    "lat": 32.8098,
-    "lng": -96.7843,
-    "offense": "abandoned property (no offense)",
+    "id": "810486-2026",
+    "lat": 32.801,
+    "lng": -96.7939,
+    "offense": "credit card or debit card abuse - preliminary investigation",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 10,
-    "date": "2026-10-16",
-    "neighborhood": "Fitzhugh / Capitol"
+    "premise": "department/discount store",
+    "hour": 19,
+    "date": "2026-05-09",
+    "neighborhood": "Uptown"
   },
   {
-    "id": "022571-2026",
-    "lat": 32.8103,
-    "lng": -96.7853,
+    "id": "018773-2026",
+    "lat": 32.7983,
+    "lng": -96.8026,
     "offense": "deadly conduct discharge firearm (damage)",
     "group": "other",
+    "premise": "business office",
+    "hour": 8,
+    "date": "2026-02-09",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "095248-2026",
+    "lat": 32.8063,
+    "lng": -96.7811,
+    "offense": "assault (agg) - preliminary investigation *non family violence",
+    "group": "violent",
     "premise": "single family residence - occupied",
-    "hour": 18,
-    "date": "2026-02-16",
+    "hour": 2,
+    "date": "2026-07-01",
     "neighborhood": "Fitzhugh / Capitol"
   },
   {
@@ -97,5 +64,126 @@
     "hour": 19,
     "date": "2026-03-07",
     "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "142298-2026",
+    "lat": 32.7864,
+    "lng": -96.7907,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-09-27",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "182636-2026",
+    "lat": 32.7999,
+    "lng": -96.7935,
+    "offense": "abandoned property (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 6,
+    "date": "2026-12-14",
+    "neighborhood": "Uptown"
+  },
+  {
+    "id": "146030-2026",
+    "lat": 32.7983,
+    "lng": -96.8013,
+    "offense": "assault - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "bar/nightclub/dancehall etc.",
+    "hour": 2,
+    "date": "2026-10-04",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "045976-2026",
+    "lat": 32.8048,
+    "lng": -96.7756,
+    "offense": "burglary of habitation intend other felony",
+    "group": "property",
+    "premise": "condominium/townhome residence",
+    "hour": 10,
+    "date": "2026-04-01",
+    "neighborhood": "Fitzhugh / Capitol"
+  },
+  {
+    "id": "033574-2026",
+    "lat": 32.8153,
+    "lng": -96.7878,
+    "offense": "deadly conduct discharge firearm (damage)",
+    "group": "other",
+    "premise": "business office",
+    "hour": 23,
+    "date": "2026-01-27",
+    "neighborhood": null
+  },
+  {
+    "id": "825665-2026",
+    "lat": 32.7969,
+    "lng": -96.8016,
+    "offense": "theft of prop (auto acc) > or equal $750 <$2,500 (not emp) pc31.03 (e3)",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 22,
+    "date": "2026-12-10",
+    "neighborhood": "Uptown"
+  },
+  {
+    "id": "139072-2026",
+    "lat": 32.807,
+    "lng": -96.7969,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 21,
+    "date": "2026-09-18",
+    "neighborhood": "Cityplace"
+  },
+  {
+    "id": "059830-2026",
+    "lat": 32.801,
+    "lng": -96.7939,
+    "offense": "recovered out of town stolen vehicle (no offense)",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 9,
+    "date": "2026-04-27",
+    "neighborhood": "Uptown"
+  },
+  {
+    "id": "167064-2026",
+    "lat": 32.8077,
+    "lng": -96.7928,
+    "offense": "traf vio -duty on strike fix/hwy landscape > or equal $200 tc 550.025(b)2",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 2,
+    "date": "2026-11-13",
+    "neighborhood": "Cityplace"
+  },
+  {
+    "id": "182589-2026",
+    "lat": 32.7873,
+    "lng": -96.7864,
+    "offense": "evading arrest detention",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 2,
+    "date": "2026-12-14",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "028977-2026",
+    "lat": 32.7858,
+    "lng": -96.7883,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "outdoor area public/private",
+    "hour": 22,
+    "date": "2026-02-28",
+    "neighborhood": "Baylor / Meadows"
   }
 ]

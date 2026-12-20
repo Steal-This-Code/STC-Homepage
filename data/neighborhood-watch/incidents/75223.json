@@ -1,35 +1,57 @@
 [
   {
-    "id": "118295-2026",
-    "lat": 32.7893,
-    "lng": -96.7594,
-    "offense": "possession of drug paraphernalia",
+    "id": "185360-2026",
+    "lat": 32.7834,
+    "lng": -96.7502,
+    "offense": "poss marijuana <2oz",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-08-13",
-    "neighborhood": "Jubilee Park"
+    "hour": 15,
+    "date": "2026-12-19",
+    "neighborhood": null
   },
   {
-    "id": "171402-2026",
-    "lat": 32.7988,
-    "lng": -96.7483,
-    "offense": "possession of drug paraphernalia",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 4,
-    "date": "2026-11-21",
+    "id": "178658-2026",
+    "lat": 32.792,
+    "lng": -96.7507,
+    "offense": "assault (agg) - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "restaurant/food service/tabc location",
+    "hour": 1,
+    "date": "2026-12-06",
     "neighborhood": "Mount Auburn"
   },
   {
-    "id": "134431-2026",
-    "lat": 32.7903,
-    "lng": -96.758,
-    "offense": "possession of drug paraphernalia",
+    "id": "175533-2026",
+    "lat": 32.7808,
+    "lng": -96.75,
+    "offense": "possession of stolen property",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 3,
-    "date": "2026-09-12",
-    "neighborhood": "Jubilee Park"
+    "hour": 0,
+    "date": "2026-11-30",
+    "neighborhood": null
+  },
+  {
+    "id": "052009-2026",
+    "lat": 32.7953,
+    "lng": -96.7555,
+    "offense": "deadly conduct discharge firearm (damage)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 21,
+    "date": "2026-04-11",
+    "neighborhood": "Mount Auburn"
+  },
+  {
+    "id": "127054-2026",
+    "lat": 32.7832,
+    "lng": -96.7341,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 4,
+    "date": "2026-08-29",
+    "neighborhood": "Dolphin Heights"
   }
 ]

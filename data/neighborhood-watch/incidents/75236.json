@@ -1,35 +1,13 @@
 [
   {
-    "id": "820475-2026",
-    "lat": 32.6637,
-    "lng": -96.8892,
-    "offense": "lost property (no offense)",
+    "id": "024370-2026",
+    "lat": 32.6926,
+    "lng": -96.9623,
+    "offense": "deadly conduct discharge firearm (damage)",
     "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 19,
-    "date": "2026-10-07",
-    "neighborhood": null
-  },
-  {
-    "id": "084253-2026",
-    "lat": 32.7054,
-    "lng": -96.9363,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "other",
-    "hour": 11,
-    "date": "2026-06-11",
-    "neighborhood": null
-  },
-  {
-    "id": "164758-2026",
-    "lat": 32.6652,
-    "lng": -96.8893,
-    "offense": "robbery of individual (agg)",
-    "group": "violent",
-    "premise": "apartment complex/building",
-    "hour": 14,
-    "date": "2026-11-08",
+    "premise": "storage facility",
+    "hour": 8,
+    "date": "2026-02-20",
     "neighborhood": null
   }
 ]

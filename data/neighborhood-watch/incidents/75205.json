@@ -1,35 +1,35 @@
 [
   {
-    "id": "819313-2026",
-    "lat": 32.8234,
-    "lng": -96.7869,
-    "offense": "theft by deception (fraud) >or equal $750 <$2500",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 14,
-    "date": "2026-08-31",
-    "neighborhood": "Knox Park"
-  },
-  {
-    "id": "163531-2026",
-    "lat": 32.8195,
-    "lng": -96.7878,
-    "offense": "open building (no offense)",
-    "group": "other",
-    "premise": "retail store",
-    "hour": 5,
-    "date": "2026-11-06",
-    "neighborhood": "Knox Park"
-  },
-  {
-    "id": "800984-2026",
-    "lat": 32.8632,
-    "lng": -96.6981,
+    "id": "821398-2026",
+    "lat": 32.8214,
+    "lng": -96.7873,
     "offense": "bmv",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 15,
-    "date": "2026-01-12",
+    "premise": "parking lot (park)",
+    "hour": 18,
+    "date": "2026-10-15",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "812432-2026",
+    "lat": 32.8291,
+    "lng": -96.7923,
+    "offense": "theft - wire fraud $2500 <$30k",
+    "group": "property",
+    "premise": "cyberspace",
+    "hour": 13,
+    "date": "2026-06-11",
     "neighborhood": null
+  },
+  {
+    "id": "816902-2026",
+    "lat": 32.8244,
+    "lng": -96.7895,
+    "offense": "traf vio -duty on strike unattended veh > or equal $200",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 0,
+    "date": "2026-08-19",
+    "neighborhood": "Knox Park"
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
-    "id": "825879-2026",
-    "lat": 32.7124,
-    "lng": -96.8761,
-    "offense": "harassment",
+    "id": "090540-2026",
+    "lat": 32.7083,
+    "lng": -96.867,
+    "offense": "deadly conduct discharge firearm (damage)",
     "group": "other",
-    "premise": "apartment residence",
-    "hour": 0,
-    "date": "2026-11-16",
+    "premise": "highway, street, alley etc",
+    "hour": 6,
+    "date": "2026-06-22",
     "neighborhood": null
   },
   {
@@ -22,14 +22,25 @@
     "neighborhood": null
   },
   {
-    "id": "165890-2026",
-    "lat": 32.7047,
-    "lng": -96.8639,
-    "offense": "traf vio -reckless driving",
+    "id": "056362-2026",
+    "lat": 32.6959,
+    "lng": -96.8912,
+    "offense": "assault (agg) - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 7,
+    "date": "2026-04-20",
+    "neighborhood": null
+  },
+  {
+    "id": "182436-2026",
+    "lat": 32.7109,
+    "lng": -96.8745,
+    "offense": "poss marijuana >4oz< or equal 5lbs",
     "group": "other",
-    "premise": "other",
-    "hour": 18,
-    "date": "2026-11-10",
-    "neighborhood": "Kiestwood"
+    "premise": "jail/prison/penitentiary/corrections fac",
+    "hour": 19,
+    "date": "2026-12-13",
+    "neighborhood": null
   }
 ]

@@ -1,5 +1,192 @@
 [
   {
+    "id": "182058-2026",
+    "lat": 32.782,
+    "lng": -96.7974,
+    "offense": "unlawful carrying weapon",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 23,
+    "date": "2026-12-12",
+    "neighborhood": "Main Street District"
+  },
+  {
+    "id": "826000-2026",
+    "lat": 32.7814,
+    "lng": -96.798,
+    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
+    "group": "property",
+    "premise": "business office",
+    "hour": 23,
+    "date": "2026-12-09",
+    "neighborhood": "Main Street District"
+  },
+  {
+    "id": "801650-2026",
+    "lat": 32.7761,
+    "lng": -96.7919,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "shelter - mission/homeless",
+    "hour": 11,
+    "date": "2026-01-20",
+    "neighborhood": "Farmers Market District"
+  },
+  {
+    "id": "802847-2026",
+    "lat": 32.7949,
+    "lng": -96.8038,
+    "offense": "theft of material alum/brnze/copper <$20k pc31.03(e4f)",
+    "group": "property",
+    "premise": "construction site",
+    "hour": 17,
+    "date": "2026-02-05",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "073764-2026",
+    "lat": 32.789,
+    "lng": -96.8015,
+    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
+    "group": "property",
+    "premise": "park",
+    "hour": 10,
+    "date": "2026-05-23",
+    "neighborhood": "Dallas Arts District"
+  },
+  {
+    "id": "066446-2026",
+    "lat": 32.7895,
+    "lng": -96.8052,
+    "offense": "bmv (att)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-05-09",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "153657-2026",
+    "lat": 32.7808,
+    "lng": -96.7985,
+    "offense": "interfere w/ public duties",
+    "group": "other",
+    "premise": "restaurant/food service/tabc location",
+    "hour": 8,
+    "date": "2026-10-18",
+    "neighborhood": "Main Street District"
+  },
+  {
+    "id": "103833-2026",
+    "lat": 32.7793,
+    "lng": -96.7951,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-07-16",
+    "neighborhood": "Civic Center District"
+  },
+  {
+    "id": "081896-2026",
+    "lat": 32.7831,
+    "lng": -96.7948,
+    "offense": "injured person- public property (other than firearm) (no offense)",
+    "group": "other",
+    "premise": "other",
+    "hour": 2,
+    "date": "2026-06-07",
+    "neighborhood": "Main Street District"
+  },
+  {
+    "id": "825918-2026",
+    "lat": 32.7997,
+    "lng": -96.8067,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking lot (all others)",
+    "hour": 22,
+    "date": "2026-12-15",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "179148-2026",
+    "lat": 32.7897,
+    "lng": -96.7955,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "parking lot (all others)",
+    "hour": 1,
+    "date": "2026-12-07",
+    "neighborhood": "Dallas Arts District"
+  },
+  {
+    "id": "185057-2026",
+    "lat": 32.7831,
+    "lng": -96.7948,
+    "offense": "assault -bodily injury only",
+    "group": "violent",
+    "premise": "bar/nightclub/dancehall etc.",
+    "hour": 0,
+    "date": "2026-12-19",
+    "neighborhood": "Main Street District"
+  },
+  {
+    "id": "823877-2026",
+    "lat": 32.7806,
+    "lng": -96.7907,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "parking lot (park)",
+    "hour": 5,
+    "date": "2026-11-09",
+    "neighborhood": "Farmers Market District"
+  },
+  {
+    "id": "181658-2026",
+    "lat": 32.777,
+    "lng": -96.7957,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "government/public building",
+    "hour": 8,
+    "date": "2026-12-12",
+    "neighborhood": "Civic Center District"
+  },
+  {
+    "id": "024198-2026",
+    "lat": 32.7822,
+    "lng": -96.7861,
+    "offense": "possession of drug paraphernalia",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-02-19",
+    "neighborhood": null
+  },
+  {
+    "id": "116377-2026",
+    "lat": 32.7971,
+    "lng": -96.8118,
+    "offense": "deadly conduct discharge firearm (damage)",
+    "group": "other",
+    "premise": "apartment residence",
+    "hour": 3,
+    "date": "2026-08-09",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "183415-2026",
+    "lat": 32.777,
+    "lng": -96.7957,
+    "offense": "unauthorized reproduction of texas temp tag",
+    "group": "other",
+    "premise": "other",
+    "hour": 12,
+    "date": "2026-12-01",
+    "neighborhood": "Civic Center District"
+  },
+  {
     "id": "817110-2026",
     "lat": 32.777,
     "lng": -96.7865,
@@ -9,93 +196,5 @@
     "hour": 12,
     "date": "2026-08-18",
     "neighborhood": "Farmers Market District"
-  },
-  {
-    "id": "083489-2026",
-    "lat": 32.7805,
-    "lng": -96.7963,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 23,
-    "date": "2026-06-09",
-    "neighborhood": "Main Street District"
-  },
-  {
-    "id": "101128-2026",
-    "lat": 32.7762,
-    "lng": -96.7931,
-    "offense": "assault (agg) -deadly weapon",
-    "group": "violent",
-    "premise": "highway, street, alley etc",
-    "hour": 17,
-    "date": "2026-07-11",
-    "neighborhood": "Civic Center District"
-  },
-  {
-    "id": "816859-2026",
-    "lat": 32.789,
-    "lng": -96.8015,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "park",
-    "hour": 18,
-    "date": "2026-08-06",
-    "neighborhood": "Dallas Arts District"
-  },
-  {
-    "id": "112952-2026",
-    "lat": 32.7932,
-    "lng": -96.8118,
-    "offense": "dwi",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-08-02",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "104295-2026",
-    "lat": 32.7956,
-    "lng": -96.802,
-    "offense": "evading arrest detention",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-07-17",
-    "neighborhood": "Oak Lawn"
-  },
-  {
-    "id": "809842-2026",
-    "lat": 32.7761,
-    "lng": -96.7919,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "shelter - mission/homeless",
-    "hour": 20,
-    "date": "2026-05-08",
-    "neighborhood": "Farmers Market District"
-  },
-  {
-    "id": "097386-2026",
-    "lat": 32.789,
-    "lng": -96.8015,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-07-04",
-    "neighborhood": "Dallas Arts District"
-  },
-  {
-    "id": "126411-2026",
-    "lat": 32.7854,
-    "lng": -96.7932,
-    "offense": "dwi",
-    "group": "other",
-    "premise": "other",
-    "hour": 0,
-    "date": "2026-08-28",
-    "neighborhood": "Commercial Center"
   }
 ]

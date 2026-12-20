@@ -1,5 +1,27 @@
 [
   {
+    "id": "010763-2026",
+    "lat": 32.9403,
+    "lng": -96.7627,
+    "offense": "man del cont sub pen grp 3/4 <28g",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-01-22",
+    "neighborhood": null
+  },
+  {
+    "id": "010763-2026",
+    "lat": 32.9403,
+    "lng": -96.7627,
+    "offense": "man del cont sub pen grp 1-b > or equals 4g<200g",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-01-22",
+    "neighborhood": null
+  },
+  {
     "id": "057495-2026",
     "lat": 32.9403,
     "lng": -96.7477,
@@ -8,6 +30,17 @@
     "premise": "highway, street, alley etc",
     "hour": 0,
     "date": "2026-04-23",
+    "neighborhood": null
+  },
+  {
+    "id": "010763-2026",
+    "lat": 32.9403,
+    "lng": -96.7627,
+    "offense": "man del cont sub pen grp 1 > or equal 4g<200g",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-01-22",
     "neighborhood": null
   }
 ]

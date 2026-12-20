@@ -1,16 +1,5 @@
 [
   {
-    "id": "824065-2026",
-    "lat": 32.8512,
-    "lng": -96.8161,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 8,
-    "date": "2026-11-14",
-    "neighborhood": "Devonshire"
-  },
-  {
     "id": "826046-2026",
     "lat": 32.8464,
     "lng": -96.8195,
@@ -22,14 +11,14 @@
     "neighborhood": "Greenway Crest"
   },
   {
-    "id": "035622-2026",
-    "lat": 32.8257,
-    "lng": -96.8203,
-    "offense": "deadly conduct discharge firearm (damage)",
+    "id": "826029-2026",
+    "lat": 32.8252,
+    "lng": -96.8206,
+    "offense": "crim mischief > or equal $2,500 < $30k",
     "group": "other",
-    "premise": "other",
-    "hour": 8,
-    "date": "2026-03-01",
+    "premise": "commercial property occupied/vacant",
+    "hour": 3,
+    "date": "2026-12-12",
     "neighborhood": "Oak Lawn"
   }
 ]
