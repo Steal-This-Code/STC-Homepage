@@ -1,13 +1,68 @@
 [
   {
-    "id": "024370-2026",
-    "lat": 32.6926,
-    "lng": -96.9623,
-    "offense": "deadly conduct discharge firearm (damage)",
+    "id": "135293-2026",
+    "lat": 32.6724,
+    "lng": -96.9685,
+    "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "storage facility",
-    "hour": 8,
-    "date": "2026-02-20",
+    "premise": "convenience store",
+    "hour": 18,
+    "date": "2026-09-13",
+    "neighborhood": null
+  },
+  {
+    "id": "146670-2026",
+    "lat": 32.6868,
+    "lng": -96.9087,
+    "offense": "crim mischief >or equal $750 < $2,500",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 17,
+    "date": "2026-10-02",
+    "neighborhood": null
+  },
+  {
+    "id": "147065-2026",
+    "lat": 32.6935,
+    "lng": -96.8915,
+    "offense": "unexplained death (no offense)",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 0,
+    "date": "2026-10-06",
+    "neighborhood": null
+  },
+  {
+    "id": "147624-2026",
+    "lat": 32.6675,
+    "lng": -96.9282,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 4,
+    "date": "2026-10-04",
+    "neighborhood": null
+  },
+  {
+    "id": "147328-2026",
+    "lat": 32.6637,
+    "lng": -96.8892,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 10,
+    "date": "2026-10-05",
+    "neighborhood": null
+  },
+  {
+    "id": "147328-2026",
+    "lat": 32.6637,
+    "lng": -96.8892,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment parking lot",
+    "hour": 10,
+    "date": "2026-10-05",
     "neighborhood": null
   }
 ]

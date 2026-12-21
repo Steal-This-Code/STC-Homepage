@@ -1,24 +1,24 @@
 [
   {
-    "id": "826046-2026",
-    "lat": 32.8464,
-    "lng": -96.8195,
-    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 10,
-    "date": "2026-07-16",
-    "neighborhood": "Greenway Crest"
+    "id": "145379-2026",
+    "lat": 32.8542,
+    "lng": -96.8269,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 15,
+    "date": "2026-10-02",
+    "neighborhood": "Bluffview"
   },
   {
-    "id": "826029-2026",
-    "lat": 32.8252,
-    "lng": -96.8206,
-    "offense": "crim mischief > or equal $2,500 < $30k",
-    "group": "other",
-    "premise": "commercial property occupied/vacant",
-    "hour": 3,
-    "date": "2026-12-12",
+    "id": "147173-2026",
+    "lat": 32.8256,
+    "lng": -96.821,
+    "offense": "theft of prop (auto acc) <$100 - (not emp)",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 15,
+    "date": "2026-10-05",
     "neighborhood": "Oak Lawn"
   }
 ]

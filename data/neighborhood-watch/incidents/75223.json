@@ -1,57 +1,79 @@
 [
   {
-    "id": "185360-2026",
-    "lat": 32.7834,
-    "lng": -96.7502,
+    "id": "145669-2026",
+    "lat": 32.7915,
+    "lng": -96.7565,
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 14,
+    "date": "2026-10-03",
+    "neighborhood": null
+  },
+  {
+    "id": "134878-2026",
+    "lat": 32.783,
+    "lng": -96.7357,
+    "offense": "poss cont sub pen grp 3 < 28g",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 23,
+    "date": "2026-09-12",
+    "neighborhood": null
+  },
+  {
+    "id": "146590-2026",
+    "lat": 32.7895,
+    "lng": -96.7374,
     "offense": "poss marijuana <2oz",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-12-19",
-    "neighborhood": null
+    "hour": 4,
+    "date": "2026-10-05",
+    "neighborhood": "Owenwood"
   },
   {
-    "id": "178658-2026",
-    "lat": 32.792,
-    "lng": -96.7507,
-    "offense": "assault (agg) - preliminary investigation *non family violence",
-    "group": "violent",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 1,
-    "date": "2026-12-06",
-    "neighborhood": "Mount Auburn"
-  },
-  {
-    "id": "175533-2026",
-    "lat": 32.7808,
-    "lng": -96.75,
-    "offense": "possession of stolen property",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-11-30",
-    "neighborhood": null
-  },
-  {
-    "id": "052009-2026",
-    "lat": 32.7953,
-    "lng": -96.7555,
-    "offense": "deadly conduct discharge firearm (damage)",
-    "group": "other",
+    "id": "146406-2026",
+    "lat": 32.7959,
+    "lng": -96.7565,
+    "offense": "motor vehicle theft",
+    "group": "property",
     "premise": "single family residence - occupied",
     "hour": 21,
-    "date": "2026-04-11",
+    "date": "2026-10-04",
     "neighborhood": "Mount Auburn"
   },
   {
-    "id": "127054-2026",
-    "lat": 32.7832,
-    "lng": -96.7341,
-    "offense": "public intoxication",
+    "id": "147314-2026",
+    "lat": 32.7811,
+    "lng": -96.7494,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 15,
+    "date": "2026-10-06",
+    "neighborhood": null
+  },
+  {
+    "id": "147314-2026",
+    "lat": 32.7811,
+    "lng": -96.7494,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 15,
+    "date": "2026-10-06",
+    "neighborhood": null
+  },
+  {
+    "id": "136739-2026",
+    "lat": 32.7924,
+    "lng": -96.7605,
+    "offense": "traf vio -duty on strike fix/hwy landscape > or equal $200 tc 550.025(b)2",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 4,
-    "date": "2026-08-29",
-    "neighborhood": "Dolphin Heights"
+    "premise": "school - college/university",
+    "hour": 15,
+    "date": "2026-09-16",
+    "neighborhood": null
   }
 ]

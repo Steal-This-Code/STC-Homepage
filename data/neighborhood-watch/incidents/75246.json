@@ -1,35 +1,24 @@
 [
   {
-    "id": "052795-2026",
-    "lat": 32.7894,
-    "lng": -96.7808,
-    "offense": "assault (agg) -serious bodily injury",
-    "group": "violent",
-    "premise": "gas or service station",
-    "hour": 0,
-    "date": "2026-04-12",
-    "neighborhood": "Baylor / Meadows"
-  },
-  {
-    "id": "014487-2026",
-    "lat": 32.7894,
-    "lng": -96.7808,
-    "offense": "collision inv damage to vehicle > or equal $200",
+    "id": "147037-2026",
+    "lat": 32.7931,
+    "lng": -96.7768,
+    "offense": "injured person- public property (other than firearm) (no offense)",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 5,
-    "date": "2026-01-31",
+    "hour": 0,
+    "date": "2026-10-06",
     "neighborhood": "Baylor / Meadows"
   },
   {
-    "id": "136918-2026",
-    "lat": 32.7913,
-    "lng": -96.776,
-    "offense": "robbery of individual (agg)",
-    "group": "violent",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-09-17",
-    "neighborhood": "Baylor / Meadows"
+    "id": "147306-2026",
+    "lat": 32.794,
+    "lng": -96.7765,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "gas or service station",
+    "hour": 15,
+    "date": "2026-10-06",
+    "neighborhood": "Peak's Addition"
   }
 ]

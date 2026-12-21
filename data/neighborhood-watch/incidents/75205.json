@@ -1,35 +1,24 @@
 [
   {
-    "id": "821398-2026",
-    "lat": 32.8214,
-    "lng": -96.7873,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "parking lot (park)",
-    "hour": 18,
-    "date": "2026-10-15",
+    "id": "135673-2026",
+    "lat": 32.8284,
+    "lng": -96.7853,
+    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
+    "group": "property",
+    "premise": "construction site",
+    "hour": 17,
+    "date": "2026-09-12",
     "neighborhood": "Knox Park"
   },
   {
-    "id": "812432-2026",
-    "lat": 32.8291,
-    "lng": -96.7923,
-    "offense": "theft - wire fraud $2500 <$30k",
+    "id": "135675-2026",
+    "lat": 32.8268,
+    "lng": -96.7872,
+    "offense": "theft - wire fraud $30k <$150k",
     "group": "property",
     "premise": "cyberspace",
-    "hour": 13,
-    "date": "2026-06-11",
-    "neighborhood": null
-  },
-  {
-    "id": "816902-2026",
-    "lat": 32.8244,
-    "lng": -96.7895,
-    "offense": "traf vio -duty on strike unattended veh > or equal $200",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 0,
-    "date": "2026-08-19",
+    "hour": 14,
+    "date": "2026-08-04",
     "neighborhood": "Knox Park"
   }
 ]

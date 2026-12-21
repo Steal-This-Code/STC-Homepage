@@ -1,35 +1,13 @@
 [
   {
-    "id": "817131-2026",
-    "lat": 32.9236,
-    "lng": -96.8393,
-    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
-    "group": "property",
+    "id": "135576-2026",
+    "lat": 32.9099,
+    "lng": -96.8554,
+    "offense": "crim mischief > or equal $2,500 < $30k",
+    "group": "other",
     "premise": "retail store",
-    "hour": 13,
-    "date": "2026-08-04",
-    "neighborhood": "Glen Meadow Estates"
-  },
-  {
-    "id": "811746-2026",
-    "lat": 32.917,
-    "lng": -96.8571,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-06-06",
-    "neighborhood": null
-  },
-  {
-    "id": "067187-2026",
-    "lat": 32.9224,
-    "lng": -96.8405,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "department/discount store",
-    "hour": 12,
-    "date": "2026-05-04",
+    "hour": 4,
+    "date": "2026-09-14",
     "neighborhood": "Glen Meadow Estates"
   }
 ]
