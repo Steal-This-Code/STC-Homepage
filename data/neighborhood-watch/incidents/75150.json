@@ -1,13 +1,13 @@
 [
   {
-    "id": "050598-2026",
-    "lat": 32.807,
-    "lng": -96.6731,
-    "offense": "poss cont sub pen grp 1/1-b < 1g",
+    "id": "050588-2026",
+    "lat": 32.8332,
+    "lng": -96.6573,
+    "offense": "lost property (no offense)",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 23,
-    "date": "2026-04-09",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-03-27",
     "neighborhood": null
   }
 ]

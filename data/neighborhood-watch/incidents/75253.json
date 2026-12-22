@@ -1,68 +1,57 @@
 [
   {
-    "id": "134875-2026",
-    "lat": 32.6613,
-    "lng": -96.6176,
-    "offense": "assault -bodily injury only",
-    "group": "violent",
+    "id": "185246-2026",
+    "lat": 32.6904,
+    "lng": -96.5751,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 20,
+    "date": "2026-12-18",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "185246-2026",
+    "lat": 32.6904,
+    "lng": -96.5751,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 20,
+    "date": "2026-12-18",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "185141-2026",
+    "lat": 32.6759,
+    "lng": -96.6026,
+    "offense": "traf vio -driv w/out lic inv w/prev conv/susp/w/o fin res",
+    "group": "other",
     "premise": "highway, street, alley etc",
+    "hour": 3,
+    "date": "2026-12-19",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "176393-2026",
+    "lat": 32.6934,
+    "lng": -96.5808,
+    "offense": "crim mischief <$100",
+    "group": "other",
+    "premise": "other",
     "hour": 22,
-    "date": "2026-09-12",
+    "date": "2026-11-28",
     "neighborhood": "Kleberg"
   },
   {
-    "id": "135287-2026",
-    "lat": 32.6765,
-    "lng": -96.6015,
-    "offense": "public intoxication",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-09-13",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "135287-2026",
-    "lat": 32.6765,
-    "lng": -96.6015,
-    "offense": "traffic violation - hazardous",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-09-13",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "135264-2026",
-    "lat": 32.6893,
-    "lng": -96.6062,
-    "offense": "criminal trespass warning",
+    "id": "185820-2026",
+    "lat": 32.6976,
+    "lng": -96.6076,
+    "offense": "possession of stolen property",
     "group": "other",
     "premise": "single family residence - occupied",
-    "hour": 18,
-    "date": "2026-09-13",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "135644-2026",
-    "lat": 32.6813,
-    "lng": -96.5958,
-    "offense": "criminal trespass affidavit",
-    "group": "other",
-    "premise": "grocery/supermarket",
     "hour": 12,
-    "date": "2026-09-14",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "146488-2026",
-    "lat": 32.6768,
-    "lng": -96.6022,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "gas or service station",
-    "hour": 0,
-    "date": "2026-10-05",
+    "date": "2026-12-20",
     "neighborhood": "Kleberg"
   }
 ]

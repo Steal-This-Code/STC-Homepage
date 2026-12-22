@@ -1,13 +1,13 @@
 [
   {
-    "id": "160273-2026",
+    "id": "091445-2026",
     "lat": 33.0443,
     "lng": -96.8367,
-    "offense": "assault (agg) -serious bodily injury",
+    "offense": "assault - preliminary investigation *non family violence",
     "group": "violent",
-    "premise": "apartment complex/building",
-    "hour": 20,
-    "date": "2026-10-30",
+    "premise": "other",
+    "hour": 11,
+    "date": "2026-06-24",
     "neighborhood": null
   },
   {
@@ -19,6 +19,28 @@
     "premise": "other",
     "hour": 12,
     "date": "2026-09-27",
+    "neighborhood": null
+  },
+  {
+    "id": "008527-2026",
+    "lat": 33.0443,
+    "lng": -96.8367,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "apartment parking lot",
+    "hour": 21,
+    "date": "2026-01-17",
+    "neighborhood": null
+  },
+  {
+    "id": "091445-2026",
+    "lat": 33.0443,
+    "lng": -96.8367,
+    "offense": "assault - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "other",
+    "hour": 11,
+    "date": "2026-06-24",
     "neighborhood": null
   }
 ]

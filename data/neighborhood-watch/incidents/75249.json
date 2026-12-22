@@ -1,57 +1,79 @@
 [
   {
-    "id": "134631-2026",
-    "lat": 32.6511,
-    "lng": -96.9707,
-    "offense": "assault -verbal threat",
-    "group": "violent",
-    "premise": "single family residence - occupied",
-    "hour": 20,
-    "date": "2026-09-11",
-    "neighborhood": "Fox Hollow"
-  },
-  {
-    "id": "135346-2026",
-    "lat": 32.6586,
-    "lng": -96.9479,
+    "id": "183430-2026",
+    "lat": 32.6252,
+    "lng": -96.945,
     "offense": "missing person (no offense)",
     "group": "other",
     "premise": "single family residence - occupied",
-    "hour": 21,
-    "date": "2026-09-13",
-    "neighborhood": "Summit Parc"
-  },
-  {
-    "id": "135601-2026",
-    "lat": 32.663,
-    "lng": -96.9462,
-    "offense": "missing person (no offense)",
-    "group": "other",
-    "premise": "apartment residence",
-    "hour": 5,
-    "date": "2026-09-11",
-    "neighborhood": "Summit Parc"
-  },
-  {
-    "id": "147387-2026",
-    "lat": 32.6351,
-    "lng": -96.9437,
-    "offense": "theft of prop (auto acc) <$100 - (not emp)",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 18,
-    "date": "2026-10-05",
+    "hour": 12,
+    "date": "2026-01-10",
     "neighborhood": "Woods-Sugarberry"
   },
   {
-    "id": "147163-2026",
-    "lat": 32.6475,
-    "lng": -96.9441,
-    "offense": "assault -verbal threat",
-    "group": "violent",
+    "id": "167748-2026",
+    "lat": 32.6266,
+    "lng": -96.9467,
+    "offense": "traf vio -operate motor veh w/o fin resp",
+    "group": "other",
+    "premise": "lake/waterway/beach",
+    "hour": 6,
+    "date": "2026-11-14",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "166762-2026",
+    "lat": 32.6456,
+    "lng": -96.9491,
+    "offense": "cruelty non-livestock animals - preliminary investigation",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 13,
+    "date": "2026-11-12",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "132846-2026",
+    "lat": 32.6335,
+    "lng": -96.9535,
+    "offense": "discharge firearm in certain municipalities",
+    "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 9,
-    "date": "2026-10-06",
-    "neighborhood": "Summit Parc"
+    "hour": 22,
+    "date": "2026-09-08",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "176854-2026",
+    "lat": 32.6389,
+    "lng": -96.9437,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 13,
+    "date": "2026-12-02",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "176854-2026",
+    "lat": 32.6389,
+    "lng": -96.9437,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 13,
+    "date": "2026-12-02",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "057707-2026",
+    "lat": 32.6291,
+    "lng": -96.9473,
+    "offense": "traf vio -duty on strike unattended veh > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 12,
+    "date": "2026-04-23",
+    "neighborhood": "Woods-Sugarberry"
   }
 ]

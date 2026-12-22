@@ -1,9 +1,9 @@
 {
   "city": "dallas",
-  "built_at": "2026-12-21 17:32:09 UTC",
+  "built_at": "2026-12-22 15:23:20 UTC",
   "days_back": 365,
-  "incident_count": 1032,
-  "date_range_start": "2025-12-28",
-  "date_range_end": "2026-12-05",
+  "incident_count": 3971,
+  "date_range_start": "2025-12-22",
+  "date_range_end": "2026-12-21",
   "notes": ["Counts depend on source freshness and source coverage.", "The live app should present this as informational, not real-time dispatch data.", "Environmental context layers are correlational and should not be framed as causal."]
 }

@@ -1,24 +1,79 @@
 [
   {
-    "id": "145379-2026",
-    "lat": 32.8542,
-    "lng": -96.8269,
-    "offense": "bmv",
+    "id": "826029-2026",
+    "lat": 32.8252,
+    "lng": -96.8206,
+    "offense": "crim mischief > or equal $2,500 < $30k",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-10-02",
-    "neighborhood": "Bluffview"
+    "premise": "commercial property occupied/vacant",
+    "hour": 3,
+    "date": "2026-12-12",
+    "neighborhood": "Oak Lawn"
   },
   {
-    "id": "147173-2026",
-    "lat": 32.8256,
-    "lng": -96.821,
-    "offense": "theft of prop (auto acc) <$100 - (not emp)",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-10-05",
+    "id": "826145-2026",
+    "lat": 32.8499,
+    "lng": -96.8185,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 18,
+    "date": "2026-12-17",
+    "neighborhood": null
+  },
+  {
+    "id": "826029-2026",
+    "lat": 32.8252,
+    "lng": -96.8206,
+    "offense": "crim mischief > or equal $2,500 < $30k",
+    "group": "other",
+    "premise": "commercial property occupied/vacant",
+    "hour": 3,
+    "date": "2026-12-12",
     "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "179933-2026",
+    "lat": 32.8507,
+    "lng": -96.8216,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 21,
+    "date": "2026-12-07",
+    "neighborhood": "Elm Thicket or North Park"
+  },
+  {
+    "id": "185251-2026",
+    "lat": 32.8299,
+    "lng": -96.8246,
+    "offense": "burglary of building - no forced entry",
+    "group": "property",
+    "premise": "storage facility",
+    "hour": 15,
+    "date": "2026-10-26",
+    "neighborhood": "Oak Lawn"
+  },
+  {
+    "id": "826237-2026",
+    "lat": 32.8306,
+    "lng": -96.8286,
+    "offense": "theft of prop > or equal $750 <$2,500 (shoplift-not emp) pc31.03(e3)",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 17,
+    "date": "2026-12-21",
+    "neighborhood": null
+  },
+  {
+    "id": "179933-2026",
+    "lat": 32.8507,
+    "lng": -96.8216,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 21,
+    "date": "2026-12-07",
+    "neighborhood": "Elm Thicket or North Park"
   }
 ]
