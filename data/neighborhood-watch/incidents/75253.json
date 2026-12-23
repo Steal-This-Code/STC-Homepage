@@ -1,57 +1,112 @@
 [
   {
-    "id": "185246-2026",
-    "lat": 32.6904,
-    "lng": -96.5751,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 20,
-    "date": "2026-12-18",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "185246-2026",
-    "lat": 32.6904,
-    "lng": -96.5751,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 20,
-    "date": "2026-12-18",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "185141-2026",
-    "lat": 32.6759,
-    "lng": -96.6026,
-    "offense": "traf vio -driv w/out lic inv w/prev conv/susp/w/o fin res",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 3,
-    "date": "2026-12-19",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "176393-2026",
-    "lat": 32.6934,
-    "lng": -96.5808,
-    "offense": "crim mischief <$100",
-    "group": "other",
-    "premise": "other",
-    "hour": 22,
-    "date": "2026-11-28",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "185820-2026",
-    "lat": 32.6976,
-    "lng": -96.6076,
-    "offense": "possession of stolen property",
+    "id": "826350-2026",
+    "lat": 32.6918,
+    "lng": -96.5968,
+    "offense": "credit card or debit card abuse - preliminary investigation",
     "group": "other",
     "premise": "single family residence - occupied",
     "hour": 12,
-    "date": "2026-12-20",
+    "date": "2026-11-11",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "185246-2026",
+    "lat": 32.6904,
+    "lng": -96.5751,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 20,
+    "date": "2026-12-18",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "179871-2026",
+    "lat": 32.6821,
+    "lng": -96.606,
+    "offense": "man del cont sub pen grp 1 > or equal 4g<200g",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 6,
+    "date": "2026-12-08",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "186545-2026",
+    "lat": 32.6753,
+    "lng": -96.6026,
+    "offense": "robbery of business (agg)",
+    "group": "violent",
+    "premise": "convenience store",
+    "hour": 0,
+    "date": "2026-12-22",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "123312-2026",
+    "lat": 32.6669,
+    "lng": -96.6026,
+    "offense": "robbery of individual (agg)",
+    "group": "violent",
+    "premise": "single family residence - occupied",
+    "hour": 3,
+    "date": "2026-08-22",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "184303-2026",
+    "lat": 32.6919,
+    "lng": -96.5589,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "other",
+    "hour": 20,
+    "date": "2026-12-16",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "185246-2026",
+    "lat": 32.6904,
+    "lng": -96.5751,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 20,
+    "date": "2026-12-18",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "121274-2026",
+    "lat": 32.6861,
+    "lng": -96.5894,
+    "offense": "theft by deception (fraud) >or equal $2500 <$30k",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 10,
+    "date": "2026-08-18",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "078482-2026",
+    "lat": 32.663,
+    "lng": -96.6673,
+    "offense": "dwi",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-05-31",
+    "neighborhood": null
+  },
+  {
+    "id": "186545-2026",
+    "lat": 32.6753,
+    "lng": -96.6026,
+    "offense": "robbery of business (agg)",
+    "group": "violent",
+    "premise": "convenience store",
+    "hour": 0,
+    "date": "2026-12-22",
     "neighborhood": "Kleberg"
   }
 ]

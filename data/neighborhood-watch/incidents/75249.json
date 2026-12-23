@@ -1,24 +1,57 @@
 [
   {
-    "id": "183430-2026",
-    "lat": 32.6252,
-    "lng": -96.945,
-    "offense": "missing person (no offense)",
+    "id": "177766-2026",
+    "lat": 32.6502,
+    "lng": -96.9731,
+    "offense": "bmv",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 12,
-    "date": "2026-01-10",
+    "premise": "highway, street, alley etc",
+    "hour": 14,
+    "date": "2026-12-04",
+    "neighborhood": "Fox Hollow"
+  },
+  {
+    "id": "826090-2026",
+    "lat": 32.6399,
+    "lng": -96.9544,
+    "offense": "theft of prop > or equal $150k <$300k (not shoplift) pc31.03(e6a)",
+    "group": "property",
+    "premise": "other",
+    "hour": 9,
+    "date": "2026-07-30",
     "neighborhood": "Woods-Sugarberry"
   },
   {
-    "id": "167748-2026",
-    "lat": 32.6266,
-    "lng": -96.9467,
-    "offense": "traf vio -operate motor veh w/o fin resp",
+    "id": "168806-2026",
+    "lat": 32.665,
+    "lng": -96.9541,
+    "offense": "found property (no offense)",
     "group": "other",
-    "premise": "lake/waterway/beach",
+    "premise": "park",
+    "hour": 4,
+    "date": "2026-11-16",
+    "neighborhood": null
+  },
+  {
+    "id": "177766-2026",
+    "lat": 32.6502,
+    "lng": -96.9731,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 14,
+    "date": "2026-12-04",
+    "neighborhood": "Fox Hollow"
+  },
+  {
+    "id": "183876-2026",
+    "lat": 32.629,
+    "lng": -96.9505,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "highway, street, alley etc",
     "hour": 6,
-    "date": "2026-11-14",
+    "date": "2026-12-16",
     "neighborhood": "Woods-Sugarberry"
   },
   {
@@ -33,6 +66,39 @@
     "neighborhood": "Woods-Sugarberry"
   },
   {
+    "id": "167748-2026",
+    "lat": 32.6266,
+    "lng": -96.9467,
+    "offense": "traf vio -operate motor veh w/o fin resp",
+    "group": "other",
+    "premise": "lake/waterway/beach",
+    "hour": 6,
+    "date": "2026-11-14",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "072184-2026",
+    "lat": 32.6295,
+    "lng": -96.9443,
+    "offense": "oper boarding house w/o county/munic permit",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 9,
+    "date": "2026-05-14",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "183675-2026",
+    "lat": 32.6382,
+    "lng": -96.9582,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking lot (park)",
+    "hour": 8,
+    "date": "2026-12-16",
+    "neighborhood": null
+  },
+  {
     "id": "132846-2026",
     "lat": 32.6335,
     "lng": -96.9535,
@@ -44,36 +110,36 @@
     "neighborhood": "Woods-Sugarberry"
   },
   {
-    "id": "176854-2026",
-    "lat": 32.6389,
-    "lng": -96.9437,
-    "offense": "found property (no offense)",
+    "id": "156562-2026",
+    "lat": 32.6414,
+    "lng": -96.9527,
+    "offense": "poss cont sub pen grp 1/1-b < 1g",
     "group": "other",
     "premise": "single family residence - occupied",
-    "hour": 13,
-    "date": "2026-12-02",
+    "hour": 19,
+    "date": "2026-10-23",
     "neighborhood": "Woods-Sugarberry"
   },
   {
-    "id": "176854-2026",
-    "lat": 32.6389,
-    "lng": -96.9437,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 13,
-    "date": "2026-12-02",
-    "neighborhood": "Woods-Sugarberry"
-  },
-  {
-    "id": "057707-2026",
-    "lat": 32.6291,
-    "lng": -96.9473,
-    "offense": "traf vio -duty on strike unattended veh > or equal $200",
+    "id": "167748-2026",
+    "lat": 32.6266,
+    "lng": -96.9467,
+    "offense": "traf vio -reckless driving",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-04-23",
+    "hour": 6,
+    "date": "2026-11-14",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "184354-2026",
+    "lat": 32.6422,
+    "lng": -96.9496,
+    "offense": "crim mischief >or equal $750 < $2,500",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 11,
+    "date": "2026-12-17",
     "neighborhood": "Woods-Sugarberry"
   }
 ]

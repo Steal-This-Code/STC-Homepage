@@ -1,57 +1,35 @@
 [
   {
-    "id": "826107-2026",
-    "lat": 32.9377,
-    "lng": -96.9832,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 7,
-    "date": "2026-12-13",
-    "neighborhood": null
-  },
-  {
-    "id": "825955-2026",
-    "lat": 32.9406,
-    "lng": -96.9827,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 8,
-    "date": "2026-12-15",
-    "neighborhood": null
-  },
-  {
-    "id": "826107-2026",
-    "lat": 32.9377,
-    "lng": -96.9832,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 7,
-    "date": "2026-12-13",
-    "neighborhood": null
-  },
-  {
-    "id": "002054-2026",
-    "lat": 32.9377,
-    "lng": -96.9832,
-    "offense": "motor vehicle theft",
+    "id": "825769-2026",
+    "lat": 32.9269,
+    "lng": -96.9759,
+    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
     "group": "property",
-    "premise": "parking (business)",
-    "hour": 0,
-    "date": "2026-03-01",
+    "premise": "apartment complex/building",
+    "hour": 13,
+    "date": "2026-12-04",
     "neighborhood": null
   },
   {
-    "id": "007902-2026",
-    "lat": 32.9315,
-    "lng": -96.9719,
-    "offense": "suspicious person mir (miscellaneous incident report no offense)",
+    "id": "186906-2026",
+    "lat": 32.9347,
+    "lng": -96.9816,
+    "offense": "criminal trespass warning",
     "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 21,
-    "date": "2026-01-16",
+    "premise": "commercial property occupied/vacant",
+    "hour": 19,
+    "date": "2026-12-22",
+    "neighborhood": null
+  },
+  {
+    "id": "003389-2026",
+    "lat": 32.9325,
+    "lng": -96.9851,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-01-07",
     "neighborhood": null
   }
 ]

@@ -1,46 +1,13 @@
 [
   {
-    "id": "091445-2026",
+    "id": "182520-2026",
     "lat": 33.0443,
     "lng": -96.8367,
-    "offense": "assault - preliminary investigation *non family violence",
-    "group": "violent",
-    "premise": "other",
-    "hour": 11,
-    "date": "2026-06-24",
-    "neighborhood": null
-  },
-  {
-    "id": "143047-2026",
-    "lat": 33.0443,
-    "lng": -96.8367,
-    "offense": "assault (agg) - preliminary investigation *non family violence",
-    "group": "violent",
-    "premise": "other",
-    "hour": 12,
-    "date": "2026-09-27",
-    "neighborhood": null
-  },
-  {
-    "id": "008527-2026",
-    "lat": 33.0443,
-    "lng": -96.8367,
-    "offense": "found property (no offense)",
+    "offense": "unexplained death (no offense)",
     "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 21,
-    "date": "2026-01-17",
-    "neighborhood": null
-  },
-  {
-    "id": "091445-2026",
-    "lat": 33.0443,
-    "lng": -96.8367,
-    "offense": "assault - preliminary investigation *non family violence",
-    "group": "violent",
-    "premise": "other",
-    "hour": 11,
-    "date": "2026-06-24",
+    "premise": "medical facility",
+    "hour": 22,
+    "date": "2026-12-13",
     "neighborhood": null
   }
 ]
