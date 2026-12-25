@@ -1,35 +1,35 @@
 [
   {
-    "id": "825769-2026",
-    "lat": 32.9269,
-    "lng": -96.9759,
+    "id": "016919-2026",
+    "lat": 32.9325,
+    "lng": -96.985,
     "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
     "group": "property",
+    "premise": "outdoor area public/private",
+    "hour": 14,
+    "date": "2026-02-03",
+    "neighborhood": null
+  },
+  {
+    "id": "017811-2026",
+    "lat": 32.9332,
+    "lng": -96.9874,
+    "offense": "burglary of habitation -no forced entry",
+    "group": "property",
     "premise": "apartment complex/building",
-    "hour": 13,
-    "date": "2026-12-04",
-    "neighborhood": null
-  },
-  {
-    "id": "186906-2026",
-    "lat": 32.9347,
-    "lng": -96.9816,
-    "offense": "criminal trespass warning",
-    "group": "other",
-    "premise": "commercial property occupied/vacant",
     "hour": 19,
-    "date": "2026-12-22",
+    "date": "2026-02-06",
     "neighborhood": null
   },
   {
-    "id": "003389-2026",
-    "lat": 32.9325,
-    "lng": -96.9851,
-    "offense": "public intoxication",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-01-07",
+    "id": "017811-2026",
+    "lat": 32.9332,
+    "lng": -96.9874,
+    "offense": "burglary of habitation -no forced entry",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 19,
+    "date": "2026-02-06",
     "neighborhood": null
   }
 ]
