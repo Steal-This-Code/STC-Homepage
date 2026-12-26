@@ -1,46 +1,46 @@
 [
   {
-    "id": "016502-2026",
+    "id": "021003-2026",
+    "lat": 32.9159,
+    "lng": -96.8608,
+    "offense": "unlawful carrying weapon",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-02-13",
+    "neighborhood": null
+  },
+  {
+    "id": "187540-2026",
+    "lat": 32.9132,
+    "lng": -96.8644,
+    "offense": "poss of dangerous drug",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 10,
+    "date": "2026-12-24",
+    "neighborhood": null
+  },
+  {
+    "id": "145543-2026",
+    "lat": 32.9112,
+    "lng": -96.8837,
+    "offense": "assault (agg) - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 5,
+    "date": "2026-10-03",
+    "neighborhood": null
+  },
+  {
+    "id": "824357-2026",
     "lat": 32.91,
     "lng": -96.8744,
-    "offense": "theft of prop (auto acc) > or equal $100 <$750 (not emp)pc31.03(e2a)",
-    "group": "property",
-    "premise": "parking (business)",
-    "hour": 12,
-    "date": "2026-02-04",
-    "neighborhood": null
-  },
-  {
-    "id": "018102-2026",
-    "lat": 32.9098,
-    "lng": -96.8716,
-    "offense": "robbery of business",
-    "group": "violent",
-    "premise": "business office",
-    "hour": 23,
-    "date": "2026-02-07",
-    "neighborhood": null
-  },
-  {
-    "id": "018102-2026",
-    "lat": 32.9098,
-    "lng": -96.8716,
-    "offense": "robbery of business",
-    "group": "violent",
-    "premise": "business office",
-    "hour": 23,
-    "date": "2026-02-07",
-    "neighborhood": null
-  },
-  {
-    "id": "018102-2026",
-    "lat": 32.9098,
-    "lng": -96.8716,
-    "offense": "robbery of business",
-    "group": "violent",
-    "premise": "business office",
-    "hour": 23,
-    "date": "2026-02-07",
+    "offense": "collision inv damage to vehicle > or equal $200",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-11-23",
     "neighborhood": null
   }
 ]

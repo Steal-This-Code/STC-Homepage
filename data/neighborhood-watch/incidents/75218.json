@@ -1,68 +1,101 @@
 [
   {
-    "id": "018269-2026",
-    "lat": 32.8421,
-    "lng": -96.707,
+    "id": "822792-2026",
+    "lat": 32.8337,
+    "lng": -96.7,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 14,
+    "date": "2026-10-28",
+    "neighborhood": null
+  },
+  {
+    "id": "813061-2026",
+    "lat": 32.833,
+    "lng": -96.7028,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 12,
+    "date": "2026-06-22",
+    "neighborhood": null
+  },
+  {
+    "id": "110171-2026",
+    "lat": 32.8591,
+    "lng": -96.7228,
     "offense": "bmv",
     "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 14,
-    "date": "2026-02-07",
+    "premise": "parking (business)",
+    "hour": 11,
+    "date": "2026-07-28",
     "neighborhood": null
   },
   {
-    "id": "019262-2026",
-    "lat": 32.8467,
-    "lng": -96.7168,
-    "offense": "found property (no offense)",
+    "id": "154330-2026",
+    "lat": 32.8335,
+    "lng": -96.7037,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "other",
+    "hour": 14,
+    "date": "2026-10-19",
+    "neighborhood": null
+  },
+  {
+    "id": "113565-2026",
+    "lat": 32.8522,
+    "lng": -96.7221,
+    "offense": "poss of dangerous drug",
     "group": "other",
     "premise": "park",
-    "hour": 10,
-    "date": "2026-02-10",
-    "neighborhood": null
-  },
-  {
-    "id": "018269-2026",
-    "lat": 32.8421,
-    "lng": -96.707,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 14,
-    "date": "2026-02-07",
-    "neighborhood": null
-  },
-  {
-    "id": "019022-2026",
-    "lat": 32.8269,
-    "lng": -96.7052,
-    "offense": "diversion public intox",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 22,
-    "date": "2026-02-09",
-    "neighborhood": null
-  },
-  {
-    "id": "019262-2026",
-    "lat": 32.8467,
-    "lng": -96.7168,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "park",
-    "hour": 10,
-    "date": "2026-02-10",
-    "neighborhood": null
-  },
-  {
-    "id": "019317-2026",
-    "lat": 32.8449,
-    "lng": -96.7121,
-    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
-    "group": "property",
-    "premise": "single family residence - occupied",
     "hour": 2,
-    "date": "2026-02-10",
-    "neighborhood": "The Peninsula"
+    "date": "2026-08-04",
+    "neighborhood": null
+  },
+  {
+    "id": "118597-2026",
+    "lat": 32.7937,
+    "lng": -96.6834,
+    "offense": "deadly conduct discharge firearm (assault)",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 12,
+    "date": "2026-08-13",
+    "neighborhood": null
+  },
+  {
+    "id": "113565-2026",
+    "lat": 32.8522,
+    "lng": -96.7221,
+    "offense": "poss cont sub pen grp 1/1-b 1g < 4g",
+    "group": "other",
+    "premise": "park",
+    "hour": 2,
+    "date": "2026-08-04",
+    "neighborhood": null
+  },
+  {
+    "id": "815361-2026",
+    "lat": 32.8307,
+    "lng": -96.7158,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "parking lot (park)",
+    "hour": 15,
+    "date": "2026-08-01",
+    "neighborhood": null
+  },
+  {
+    "id": "815361-2026",
+    "lat": 32.8307,
+    "lng": -96.7158,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "parking lot (park)",
+    "hour": 15,
+    "date": "2026-08-01",
+    "neighborhood": null
   }
 ]
