@@ -1,13 +1,13 @@
 [
   {
-    "id": "182520-2026",
+    "id": "143047-2026",
     "lat": 33.0443,
     "lng": -96.8367,
-    "offense": "unexplained death (no offense)",
-    "group": "other",
-    "premise": "medical facility",
-    "hour": 22,
-    "date": "2026-12-13",
+    "offense": "assault (agg) - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "other",
+    "hour": 12,
+    "date": "2026-09-27",
     "neighborhood": null
   }
 ]

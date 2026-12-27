@@ -1,90 +1,68 @@
 [
   {
-    "id": "826235-2026",
-    "lat": 32.7977,
-    "lng": -96.7669,
-    "offense": "crim mischief <$100",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-12-17",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "178754-2026",
-    "lat": 32.7877,
-    "lng": -96.7813,
-    "offense": "motor vehicle theft",
+    "id": "185743-2026",
+    "lat": 32.7894,
+    "lng": -96.7808,
+    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
     "group": "property",
-    "premise": "parking (business)",
-    "hour": 19,
-    "date": "2026-12-05",
+    "premise": "apartment complex/building",
+    "hour": 9,
+    "date": "2026-12-20",
     "neighborhood": "Baylor / Meadows"
   },
   {
-    "id": "082499-2026",
-    "lat": 32.7879,
-    "lng": -96.7799,
-    "offense": "dwi",
+    "id": "014487-2026",
+    "lat": 32.7894,
+    "lng": -96.7808,
+    "offense": "collision inv damage to vehicle > or equal $200",
     "group": "other",
     "premise": "highway, street, alley etc",
     "hour": 5,
+    "date": "2026-01-31",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "185743-2026",
+    "lat": 32.7894,
+    "lng": -96.7808,
+    "offense": "theft of prop > or equal $100 <$750 (not shoplift) pc31.03(e2a)",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 9,
+    "date": "2026-12-20",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "082718-2026",
+    "lat": 32.7961,
+    "lng": -96.7674,
+    "offense": "tamper fabricate physical evid with intent to impair",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 15,
     "date": "2026-06-08",
-    "neighborhood": "Baylor / Meadows"
+    "neighborhood": "Peak's Addition"
   },
   {
-    "id": "015936-2026",
-    "lat": 32.7922,
-    "lng": -96.7687,
-    "offense": "robbery of individual - preliminary investigation",
+    "id": "136918-2026",
+    "lat": 32.7913,
+    "lng": -96.776,
+    "offense": "robbery of individual (agg)",
     "group": "violent",
-    "premise": "parking (business)",
-    "hour": 12,
-    "date": "2026-02-03",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "168329-2026",
-    "lat": 32.7929,
-    "lng": -96.778,
-    "offense": "unexplained death (no offense)",
-    "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 6,
-    "date": "2026-11-15",
-    "neighborhood": "Baylor / Meadows"
-  },
-  {
-    "id": "065532-2026",
-    "lat": 32.7921,
-    "lng": -96.7791,
-    "offense": "evading arrest detention w/vehicle pc38.04(b)(2)(a)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-05-08",
-    "neighborhood": "Baylor / Meadows"
-  },
-  {
-    "id": "098714-2026",
-    "lat": 32.7937,
-    "lng": -96.7757,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "other",
     "hour": 0,
-    "date": "2026-07-01",
-    "neighborhood": "Peak's Addition"
+    "date": "2026-09-17",
+    "neighborhood": "Baylor / Meadows"
   },
   {
-    "id": "083987-2026",
-    "lat": 32.8059,
-    "lng": -96.7766,
-    "offense": "injured person - firearm injury (no offense)",
+    "id": "082718-2026",
+    "lat": 32.7961,
+    "lng": -96.7674,
+    "offense": "tamper fabricate physical evid with intent to impair",
     "group": "other",
-    "premise": "apartment parking lot",
-    "hour": 21,
-    "date": "2026-06-10",
-    "neighborhood": "Fitzhugh / Capitol"
+    "premise": "highway, street, alley etc",
+    "hour": 15,
+    "date": "2026-06-08",
+    "neighborhood": "Peak's Addition"
   }
 ]

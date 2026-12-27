@@ -1,5 +1,27 @@
 [
   {
+    "id": "134599-2026",
+    "lat": 32.8831,
+    "lng": -96.7707,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "hotel/motel/etc",
+    "hour": 22,
+    "date": "2026-09-11",
+    "neighborhood": null
+  },
+  {
+    "id": "820841-2026",
+    "lat": 32.9065,
+    "lng": -96.803,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 10,
+    "date": "2026-09-16",
+    "neighborhood": null
+  },
+  {
     "id": "079828-2026",
     "lat": 32.8831,
     "lng": -96.7707,
@@ -11,47 +33,36 @@
     "neighborhood": null
   },
   {
-    "id": "100414-2026",
-    "lat": 32.9092,
-    "lng": -96.7731,
-    "offense": "possession of drug paraphernalia",
+    "id": "810956-2026",
+    "lat": 32.893,
+    "lng": -96.7722,
+    "offense": "bmv",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 11,
-    "date": "2026-07-10",
+    "premise": "apartment residence",
+    "hour": 12,
+    "date": "2026-05-28",
     "neighborhood": null
   },
   {
-    "id": "071477-2026",
-    "lat": 32.9,
-    "lng": -96.7697,
-    "offense": "dwi",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-05-19",
+    "id": "134599-2026",
+    "lat": 32.8831,
+    "lng": -96.7707,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "hotel/motel/etc",
+    "hour": 22,
+    "date": "2026-09-11",
     "neighborhood": null
   },
   {
-    "id": "128256-2026",
-    "lat": 32.8823,
-    "lng": -96.7867,
-    "offense": "evading arrest detention w/vehicle pc38.04(b)(2)(a)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 8,
-    "date": "2026-08-31",
-    "neighborhood": null
-  },
-  {
-    "id": "187967-2026",
-    "lat": 32.9249,
-    "lng": -96.804,
-    "offense": "public intoxication",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 17,
-    "date": "2026-12-25",
+    "id": "134599-2026",
+    "lat": 32.8831,
+    "lng": -96.7707,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "hotel/motel/etc",
+    "hour": 22,
+    "date": "2026-09-11",
     "neighborhood": null
   }
 ]

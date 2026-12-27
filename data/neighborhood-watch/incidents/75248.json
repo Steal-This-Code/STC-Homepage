@@ -1,24 +1,13 @@
 [
   {
-    "id": "805105-2026",
-    "lat": 32.9592,
-    "lng": -96.8169,
-    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
+    "id": "824981-2026",
+    "lat": 32.9612,
+    "lng": -96.7926,
+    "offense": "fraud use/poss identifying info-preliminary investigation",
     "group": "property",
-    "premise": "retail store",
-    "hour": 19,
-    "date": "2026-03-09",
-    "neighborhood": null
-  },
-  {
-    "id": "826233-2026",
-    "lat": 32.9592,
-    "lng": -96.8169,
-    "offense": "lost property (no offense)",
-    "group": "other",
-    "premise": "grocery/supermarket",
+    "premise": "single family residence - occupied",
     "hour": 18,
-    "date": "2026-12-21",
+    "date": "2026-12-01",
     "neighborhood": null
   },
   {
@@ -33,47 +22,69 @@
     "neighborhood": null
   },
   {
-    "id": "001376-2026",
-    "lat": 32.9624,
-    "lng": -96.7902,
-    "offense": "diversion public intox",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 20,
-    "date": "2026-01-03",
-    "neighborhood": null
-  },
-  {
-    "id": "109024-2026",
-    "lat": 32.9811,
-    "lng": -96.7881,
-    "offense": "deadly conduct",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 5,
-    "date": "2026-07-26",
-    "neighborhood": null
-  },
-  {
-    "id": "821083-2026",
-    "lat": 32.9774,
-    "lng": -96.7916,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 8,
-    "date": "2026-10-15",
-    "neighborhood": "Campbell Green"
-  },
-  {
-    "id": "022201-2026",
-    "lat": 32.9597,
-    "lng": -96.7877,
-    "offense": "public intoxication",
-    "group": "other",
+    "id": "808892-2026",
+    "lat": 32.9651,
+    "lng": -96.8134,
+    "offense": "theft of service > or equal $750 but <$2,500",
+    "group": "property",
     "premise": "apartment complex/building",
-    "hour": 1,
-    "date": "2026-02-16",
+    "hour": 12,
+    "date": "2026-03-01",
+    "neighborhood": "Chalfont Place"
+  },
+  {
+    "id": "820697-2026",
+    "lat": 32.9875,
+    "lng": -96.7812,
+    "offense": "lost property (no offense)",
+    "group": "other",
+    "premise": "other",
+    "hour": 16,
+    "date": "2026-10-11",
+    "neighborhood": null
+  },
+  {
+    "id": "808372-2026",
+    "lat": 32.9792,
+    "lng": -96.7698,
+    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 20,
+    "date": "2026-04-14",
+    "neighborhood": null
+  },
+  {
+    "id": "806517-2026",
+    "lat": 32.9567,
+    "lng": -96.8068,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "single family residence - vacant",
+    "hour": 18,
+    "date": "2026-03-26",
+    "neighborhood": null
+  },
+  {
+    "id": "806517-2026",
+    "lat": 32.9567,
+    "lng": -96.8068,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "single family residence - vacant",
+    "hour": 18,
+    "date": "2026-03-26",
+    "neighborhood": null
+  },
+  {
+    "id": "808372-2026",
+    "lat": 32.9792,
+    "lng": -96.7698,
+    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 20,
+    "date": "2026-04-14",
     "neighborhood": null
   }
 ]

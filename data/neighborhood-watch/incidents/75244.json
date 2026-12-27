@@ -1,24 +1,134 @@
 [
   {
-    "id": "826279-2026",
-    "lat": 32.7674,
-    "lng": -96.7951,
+    "id": "185030-2026",
+    "lat": 32.9248,
+    "lng": -96.8377,
+    "offense": "license plate flipper poss/purch",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-12-18",
+    "neighborhood": null
+  },
+  {
+    "id": "053737-2026",
+    "lat": 32.9239,
+    "lng": -96.8387,
+    "offense": "evading arrest detention w/vehicle pc38.04(b)(2)(a)",
+    "group": "other",
+    "premise": "restaurant/food service/tabc location",
+    "hour": 0,
+    "date": "2026-04-16",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "061709-2026",
+    "lat": 32.9151,
+    "lng": -96.834,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 2,
+    "date": "2026-05-01",
+    "neighborhood": null
+  },
+  {
+    "id": "061709-2026",
+    "lat": 32.9151,
+    "lng": -96.834,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 2,
+    "date": "2026-05-01",
+    "neighborhood": null
+  },
+  {
+    "id": "013600-2026",
+    "lat": 32.919,
+    "lng": -96.8214,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 21,
+    "date": "2026-01-29",
+    "neighborhood": null
+  },
+  {
+    "id": "811746-2026",
+    "lat": 32.917,
+    "lng": -96.8571,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-06-06",
+    "neighborhood": null
+  },
+  {
+    "id": "824553-2026",
+    "lat": 32.9224,
+    "lng": -96.8405,
     "offense": "bmv",
     "group": "other",
     "premise": "parking (business)",
-    "hour": 11,
-    "date": "2026-12-16",
-    "neighborhood": "Cedars"
+    "hour": 19,
+    "date": "2026-11-27",
+    "neighborhood": "Glen Meadow Estates"
   },
   {
-    "id": "145287-2026",
+    "id": "824553-2026",
     "lat": 32.9224,
     "lng": -96.8405,
-    "offense": "criminal trespass warning",
+    "offense": "bmv",
     "group": "other",
-    "premise": "grocery/supermarket",
-    "hour": 17,
-    "date": "2026-10-02",
+    "premise": "parking (business)",
+    "hour": 19,
+    "date": "2026-11-27",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "037053-2026",
+    "lat": 32.9183,
+    "lng": -96.8528,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 4,
+    "date": "2026-03-16",
+    "neighborhood": "Glen Meadow Estates"
+  },
+  {
+    "id": "013600-2026",
+    "lat": 32.919,
+    "lng": -96.8214,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 21,
+    "date": "2026-01-29",
+    "neighborhood": null
+  },
+  {
+    "id": "811746-2026",
+    "lat": 32.917,
+    "lng": -96.8571,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-06-06",
+    "neighborhood": null
+  },
+  {
+    "id": "090795-2026",
+    "lat": 32.9178,
+    "lng": -96.8438,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 6,
+    "date": "2026-06-23",
     "neighborhood": "Glen Meadow Estates"
   }
 ]
