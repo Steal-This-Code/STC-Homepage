@@ -1,24 +1,35 @@
 [
   {
-    "id": "090540-2026",
-    "lat": 32.7083,
-    "lng": -96.867,
-    "offense": "deadly conduct discharge firearm (damage)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 6,
-    "date": "2026-06-22",
+    "id": "129111-2026",
+    "lat": 32.7088,
+    "lng": -96.8762,
+    "offense": "burglary - preliminary investigation",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 10,
+    "date": "2026-08-31",
     "neighborhood": null
   },
   {
-    "id": "149748-2026",
-    "lat": 32.6913,
-    "lng": -96.8754,
-    "offense": "assault (agg) -deadly weapon",
+    "id": "132884-2026",
+    "lat": 32.6959,
+    "lng": -96.8898,
+    "offense": "assault -bodily injury only",
     "group": "violent",
-    "premise": "highway, street, alley etc",
-    "hour": 23,
-    "date": "2026-10-10",
-    "neighborhood": "Kimball Square"
+    "premise": "condominium/townhome parking",
+    "hour": 20,
+    "date": "2026-09-08",
+    "neighborhood": null
+  },
+  {
+    "id": "134714-2026",
+    "lat": 32.7109,
+    "lng": -96.8769,
+    "offense": "bmv - preliminary investigation",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 10,
+    "date": "2026-09-03",
+    "neighborhood": null
   }
 ]

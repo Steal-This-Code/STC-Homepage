@@ -1,24 +1,68 @@
 [
   {
-    "id": "024370-2026",
-    "lat": 32.6926,
-    "lng": -96.9623,
-    "offense": "deadly conduct discharge firearm (damage)",
+    "id": "133362-2026",
+    "lat": 32.6665,
+    "lng": -96.9427,
+    "offense": "public intoxication",
     "group": "other",
-    "premise": "storage facility",
-    "hour": 8,
-    "date": "2026-02-20",
+    "premise": "apartment complex/building",
+    "hour": 21,
+    "date": "2026-09-09",
     "neighborhood": null
   },
   {
-    "id": "024370-2026",
-    "lat": 32.6926,
-    "lng": -96.9623,
-    "offense": "deadly conduct discharge firearm (damage)",
+    "id": "133362-2026",
+    "lat": 32.6665,
+    "lng": -96.9427,
+    "offense": "public intoxication",
     "group": "other",
-    "premise": "storage facility",
+    "premise": "apartment complex/building",
+    "hour": 21,
+    "date": "2026-09-09",
+    "neighborhood": null
+  },
+  {
+    "id": "128802-2026",
+    "lat": 32.6868,
+    "lng": -96.8989,
+    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
+    "group": "property",
+    "premise": "parking (business)",
     "hour": 8,
-    "date": "2026-02-20",
+    "date": "2026-08-29",
+    "neighborhood": null
+  },
+  {
+    "id": "133817-2026",
+    "lat": 32.6681,
+    "lng": -96.8912,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 20,
+    "date": "2026-09-10",
+    "neighborhood": null
+  },
+  {
+    "id": "134066-2026",
+    "lat": 32.6673,
+    "lng": -96.9406,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - vacant",
+    "hour": 10,
+    "date": "2026-09-07",
+    "neighborhood": null
+  },
+  {
+    "id": "134066-2026",
+    "lat": 32.6673,
+    "lng": -96.9406,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - vacant",
+    "hour": 10,
+    "date": "2026-09-07",
     "neighborhood": null
   }
 ]

@@ -1,24 +1,35 @@
 [
   {
-    "id": "816902-2026",
-    "lat": 32.8244,
-    "lng": -96.7895,
-    "offense": "traf vio -duty on strike unattended veh > or equal $200",
+    "id": "128551-2026",
+    "lat": 32.8206,
+    "lng": -96.7873,
+    "offense": "collision inv damage to vehicle > or equal $200",
     "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 0,
-    "date": "2026-08-19",
+    "premise": "highway, street, alley etc",
+    "hour": 21,
+    "date": "2026-08-31",
     "neighborhood": "Knox Park"
   },
   {
-    "id": "812432-2026",
-    "lat": 32.8291,
-    "lng": -96.7923,
-    "offense": "theft - wire fraud $2500 <$30k",
-    "group": "property",
-    "premise": "cyberspace",
-    "hour": 13,
-    "date": "2026-06-11",
-    "neighborhood": null
+    "id": "129673-2026",
+    "lat": 32.8189,
+    "lng": -96.7896,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-09-03",
+    "neighborhood": "Knox Park"
+  },
+  {
+    "id": "130201-2026",
+    "lat": 32.8174,
+    "lng": -96.794,
+    "offense": "deadly conduct",
+    "group": "other",
+    "premise": "convenience store",
+    "hour": 7,
+    "date": "2026-09-04",
+    "neighborhood": "Knox Park"
   }
 ]
