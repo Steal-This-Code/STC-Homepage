@@ -1,57 +1,13 @@
 [
   {
-    "id": "129031-2026",
-    "lat": 32.7925,
-    "lng": -96.7703,
-    "offense": "criminal trespass habit/shltr/suprfund/infstrt",
+    "id": "188568-2026",
+    "lat": 32.7986,
+    "lng": -96.7712,
+    "offense": "unexplained death (no offense)",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 18,
-    "date": "2026-09-01",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "133920-2026",
-    "lat": 32.7888,
-    "lng": -96.7768,
-    "offense": "theft from building> or equal $2500<$30k (not shoplift)",
-    "group": "property",
-    "premise": "other",
-    "hour": 16,
-    "date": "2026-09-10",
-    "neighborhood": "Baylor / Meadows"
-  },
-  {
-    "id": "134381-2026",
-    "lat": 32.7938,
-    "lng": -96.7678,
-    "offense": "discharge firearm in certain municipalities",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-09-11",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "134904-2026",
-    "lat": 32.7996,
-    "lng": -96.7708,
-    "offense": "resist arrest search or transport",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-09-13",
-    "neighborhood": "Peak's Addition"
-  },
-  {
-    "id": "134381-2026",
-    "lat": 32.7938,
-    "lng": -96.7678,
-    "offense": "discharge firearm in certain municipalities",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-09-11",
+    "premise": "auto dealership new/used",
+    "hour": 23,
+    "date": "2026-12-26",
     "neighborhood": "Peak's Addition"
   }
 ]

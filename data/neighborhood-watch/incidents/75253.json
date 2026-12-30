@@ -1,57 +1,46 @@
 [
   {
-    "id": "132818-2026",
-    "lat": 32.6825,
-    "lng": -96.6056,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-09-08",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "133915-2026",
-    "lat": 32.6892,
-    "lng": -96.5632,
-    "offense": "bmv",
+    "id": "165729-2026",
+    "lat": 32.6862,
+    "lng": -96.6009,
+    "offense": "criminal trespass affidavit",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 22,
-    "date": "2026-09-10",
-    "neighborhood": "Kleberg"
-  },
-  {
-    "id": "129321-2026",
-    "lat": 32.6882,
-    "lng": -96.6336,
-    "offense": "assault (agg) -deadly weapon",
-    "group": "violent",
-    "premise": "highway, street, alley etc",
+    "premise": "park",
     "hour": 12,
-    "date": "2026-09-02",
-    "neighborhood": "Rylie"
-  },
-  {
-    "id": "134092-2026",
-    "lat": 32.6891,
-    "lng": -96.5757,
-    "offense": "assault - preliminary investigation *non family violence",
-    "group": "violent",
-    "premise": "parking (business)",
-    "hour": 10,
-    "date": "2026-09-11",
+    "date": "2026-11-10",
     "neighborhood": "Kleberg"
   },
   {
-    "id": "134875-2026",
-    "lat": 32.6613,
-    "lng": -96.6176,
-    "offense": "assault -bodily injury only",
+    "id": "189063-2026",
+    "lat": 32.6753,
+    "lng": -96.6026,
+    "offense": "robbery of business (agg)",
     "group": "violent",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-09-12",
+    "premise": "convenience store",
+    "hour": 1,
+    "date": "2026-12-28",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "186545-2026",
+    "lat": 32.6753,
+    "lng": -96.6026,
+    "offense": "robbery of business (agg)",
+    "group": "violent",
+    "premise": "convenience store",
+    "hour": 0,
+    "date": "2026-12-22",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "186545-2026",
+    "lat": 32.6753,
+    "lng": -96.6026,
+    "offense": "robbery of business (agg)",
+    "group": "violent",
+    "premise": "convenience store",
+    "hour": 0,
+    "date": "2026-12-22",
     "neighborhood": "Kleberg"
   }
 ]

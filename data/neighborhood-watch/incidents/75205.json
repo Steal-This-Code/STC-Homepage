@@ -1,35 +1,24 @@
 [
   {
-    "id": "128551-2026",
-    "lat": 32.8206,
-    "lng": -96.7873,
-    "offense": "collision inv damage to vehicle > or equal $200",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 21,
-    "date": "2026-08-31",
-    "neighborhood": "Knox Park"
-  },
-  {
-    "id": "129673-2026",
-    "lat": 32.8189,
-    "lng": -96.7896,
+    "id": "187551-2026",
+    "lat": 32.8258,
+    "lng": -96.7859,
     "offense": "bmv",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-09-03",
+    "premise": "condominium/townhome residence",
+    "hour": 12,
+    "date": "2026-12-24",
     "neighborhood": "Knox Park"
   },
   {
-    "id": "130201-2026",
-    "lat": 32.8174,
-    "lng": -96.794,
-    "offense": "deadly conduct",
-    "group": "other",
-    "premise": "convenience store",
-    "hour": 7,
-    "date": "2026-09-04",
+    "id": "179509-2026",
+    "lat": 32.8257,
+    "lng": -96.7862,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "apartment complex/building",
+    "hour": 5,
+    "date": "2026-12-03",
     "neighborhood": "Knox Park"
   }
 ]

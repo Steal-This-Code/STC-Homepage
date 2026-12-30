@@ -1,35 +1,112 @@
 [
   {
-    "id": "129111-2026",
-    "lat": 32.7088,
-    "lng": -96.8762,
-    "offense": "burglary - preliminary investigation",
-    "group": "property",
-    "premise": "apartment residence",
-    "hour": 10,
-    "date": "2026-08-31",
-    "neighborhood": null
-  },
-  {
-    "id": "132884-2026",
-    "lat": 32.6959,
-    "lng": -96.8898,
-    "offense": "assault -bodily injury only",
-    "group": "violent",
-    "premise": "condominium/townhome parking",
-    "hour": 20,
-    "date": "2026-09-08",
-    "neighborhood": null
-  },
-  {
-    "id": "134714-2026",
-    "lat": 32.7109,
-    "lng": -96.8769,
-    "offense": "bmv - preliminary investigation",
+    "id": "130670-2026",
+    "lat": 32.7047,
+    "lng": -96.8639,
+    "offense": "poss marijuana <2oz",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 10,
-    "date": "2026-09-03",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-09-04",
+    "neighborhood": "Kiestwood"
+  },
+  {
+    "id": "165890-2026",
+    "lat": 32.7047,
+    "lng": -96.8639,
+    "offense": "traffic violation - non hazardous",
+    "group": "other",
+    "premise": "other",
+    "hour": 18,
+    "date": "2026-11-10",
+    "neighborhood": "Kiestwood"
+  },
+  {
+    "id": "166985-2026",
+    "lat": 32.7167,
+    "lng": -96.8657,
+    "offense": "discharge firearm in certain municipalities",
+    "group": "other",
+    "premise": "park",
+    "hour": 22,
+    "date": "2026-11-12",
     "neighborhood": null
+  },
+  {
+    "id": "169279-2026",
+    "lat": 32.691,
+    "lng": -96.8583,
+    "offense": "alarm incident report (no offense)",
+    "group": "other",
+    "premise": "retail store",
+    "hour": 2,
+    "date": "2026-11-17",
+    "neighborhood": null
+  },
+  {
+    "id": "139606-2026",
+    "lat": 32.7109,
+    "lng": -96.8745,
+    "offense": "disorderly conduct",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 1,
+    "date": "2026-09-22",
+    "neighborhood": null
+  },
+  {
+    "id": "148662-2026",
+    "lat": 32.6911,
+    "lng": -96.8576,
+    "offense": "resist arrest search or transport",
+    "group": "other",
+    "premise": "jail/prison/penitentiary/corrections fac",
+    "hour": 23,
+    "date": "2026-10-08",
+    "neighborhood": null
+  },
+  {
+    "id": "139606-2026",
+    "lat": 32.7109,
+    "lng": -96.8745,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 1,
+    "date": "2026-09-22",
+    "neighborhood": null
+  },
+  {
+    "id": "163354-2026",
+    "lat": 32.7082,
+    "lng": -96.8659,
+    "offense": "poss marijuana >4oz< or equal 5lbs",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 16,
+    "date": "2026-11-05",
+    "neighborhood": null
+  },
+  {
+    "id": "176457-2026",
+    "lat": 32.7083,
+    "lng": -96.8694,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 23,
+    "date": "2026-12-01",
+    "neighborhood": null
+  },
+  {
+    "id": "164434-2026",
+    "lat": 32.7107,
+    "lng": -96.8742,
+    "offense": "traffic violation - non hazardous",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-11-07",
+    "neighborhood": "Encino Hills"
   }
 ]

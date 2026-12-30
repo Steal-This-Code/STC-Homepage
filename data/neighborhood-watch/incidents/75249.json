@@ -1,57 +1,35 @@
 [
   {
-    "id": "133107-2026",
-    "lat": 32.6586,
-    "lng": -96.9479,
-    "offense": "missing person (no offense)",
+    "id": "166762-2026",
+    "lat": 32.6456,
+    "lng": -96.9491,
+    "offense": "cruelty non-livestock animals - preliminary investigation",
     "group": "other",
     "premise": "single family residence - occupied",
     "hour": 13,
-    "date": "2026-09-09",
-    "neighborhood": "Summit Parc"
+    "date": "2026-11-12",
+    "neighborhood": "Woods-Sugarberry"
   },
   {
-    "id": "128568-2026",
-    "lat": 32.6349,
-    "lng": -96.948,
-    "offense": "missing person (no offense)",
+    "id": "189630-2026",
+    "lat": 32.6321,
+    "lng": -96.9447,
+    "offense": "robbery of business",
+    "group": "violent",
+    "premise": "department/discount store",
+    "hour": 8,
+    "date": "2026-12-29",
+    "neighborhood": "Woods-Sugarberry"
+  },
+  {
+    "id": "132846-2026",
+    "lat": 32.6335,
+    "lng": -96.9535,
+    "offense": "discharge firearm in certain municipalities",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 17,
-    "date": "2026-08-30",
-    "neighborhood": "Woods-Sugarberry"
-  },
-  {
-    "id": "128568-2026",
-    "lat": 32.6349,
-    "lng": -96.948,
-    "offense": "missing person (no offense)",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 17,
-    "date": "2026-08-30",
-    "neighborhood": "Woods-Sugarberry"
-  },
-  {
-    "id": "129799-2026",
-    "lat": 32.6349,
-    "lng": -96.948,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 17,
-    "date": "2026-08-30",
-    "neighborhood": "Woods-Sugarberry"
-  },
-  {
-    "id": "129799-2026",
-    "lat": 32.6349,
-    "lng": -96.948,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "single family residence - occupied",
-    "hour": 17,
-    "date": "2026-08-30",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-09-08",
     "neighborhood": "Woods-Sugarberry"
   }
 ]

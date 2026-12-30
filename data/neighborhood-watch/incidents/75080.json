@@ -1,24 +1,13 @@
 [
   {
-    "id": "057495-2026",
-    "lat": 32.9403,
-    "lng": -96.7477,
-    "offense": "poss cont sub pen grp 1/1-b 1g < 4g",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-04-23",
-    "neighborhood": null
-  },
-  {
-    "id": "010763-2026",
-    "lat": 32.9403,
-    "lng": -96.7627,
-    "offense": "man del cont sub pen grp 1 > or equal 4g<200g",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 16,
-    "date": "2026-01-22",
+    "id": "187549-2026",
+    "lat": 32.9985,
+    "lng": -96.7618,
+    "offense": "theft of prop (auto acc) > or equal $750 <$2,500 (not emp) pc31.03 (e3)",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 21,
+    "date": "2026-12-23",
     "neighborhood": null
   }
 ]

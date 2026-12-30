@@ -1,13 +1,13 @@
 [
   {
-    "id": "057456-2026",
-    "lat": 32.9159,
-    "lng": -96.6925,
-    "offense": "poss marijuana <2oz",
+    "id": "189886-2026",
+    "lat": 32.9099,
+    "lng": -96.7004,
+    "offense": "traf vio -driv w/out lic inv w/prev conv/susp/w/o fin res",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-04-22",
+    "hour": 21,
+    "date": "2026-12-29",
     "neighborhood": null
   }
 ]
