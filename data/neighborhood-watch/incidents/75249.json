@@ -1,35 +1,24 @@
 [
   {
-    "id": "166762-2026",
-    "lat": 32.6456,
-    "lng": -96.9491,
-    "offense": "cruelty non-livestock animals - preliminary investigation",
+    "id": "165693-2026",
+    "lat": 32.6357,
+    "lng": -96.9445,
+    "offense": "man del cont sub pen grp 1 > or equal 1g<4g",
     "group": "other",
     "premise": "single family residence - occupied",
-    "hour": 13,
-    "date": "2026-11-12",
-    "neighborhood": "Woods-Sugarberry"
-  },
-  {
-    "id": "189630-2026",
-    "lat": 32.6321,
-    "lng": -96.9447,
-    "offense": "robbery of business",
-    "group": "violent",
-    "premise": "department/discount store",
     "hour": 8,
-    "date": "2026-12-29",
+    "date": "2026-11-10",
     "neighborhood": "Woods-Sugarberry"
   },
   {
-    "id": "132846-2026",
-    "lat": 32.6335,
-    "lng": -96.9535,
-    "offense": "discharge firearm in certain municipalities",
+    "id": "165693-2026",
+    "lat": 32.6357,
+    "lng": -96.9445,
+    "offense": "man del cont sub pen grp 1 > or equal 4g<200g",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 22,
-    "date": "2026-09-08",
+    "premise": "single family residence - occupied",
+    "hour": 8,
+    "date": "2026-11-10",
     "neighborhood": "Woods-Sugarberry"
   }
 ]

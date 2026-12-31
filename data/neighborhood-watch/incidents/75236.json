@@ -1,24 +1,46 @@
 [
   {
-    "id": "185001-2026",
-    "lat": 32.6934,
-    "lng": -96.8915,
-    "offense": "theft of prop (auto acc) > or equal $2,500 <$30k enh (not emp) pc31.03(f)",
+    "id": "190042-2026",
+    "lat": 32.668,
+    "lng": -96.8891,
+    "offense": "motor vehicle theft",
     "group": "property",
     "premise": "apartment parking lot",
-    "hour": 17,
-    "date": "2026-12-18",
+    "hour": 20,
+    "date": "2026-12-29",
     "neighborhood": null
   },
   {
-    "id": "133362-2026",
-    "lat": 32.6665,
-    "lng": -96.9427,
-    "offense": "public intoxication",
+    "id": "186736-2026",
+    "lat": 32.6637,
+    "lng": -96.8892,
+    "offense": "theft from building> or equal $100<$750 (not shoplift)",
+    "group": "property",
+    "premise": "apartment residence",
+    "hour": 12,
+    "date": "2026-12-07",
+    "neighborhood": null
+  },
+  {
+    "id": "011994-2026",
+    "lat": 32.7069,
+    "lng": -96.9522,
+    "offense": "fleeing police officer",
     "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 21,
-    "date": "2026-09-09",
+    "premise": "highway, street, alley etc",
+    "hour": 19,
+    "date": "2026-01-25",
+    "neighborhood": null
+  },
+  {
+    "id": "066546-2026",
+    "lat": 32.7008,
+    "lng": -96.8992,
+    "offense": "dwi bac > or equal to 0.15",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 1,
+    "date": "2026-05-10",
     "neighborhood": null
   }
 ]

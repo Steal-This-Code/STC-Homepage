@@ -1,90 +1,24 @@
 [
   {
-    "id": "189927-2026",
-    "lat": 32.91,
-    "lng": -96.8744,
-    "offense": "motor vehicle theft",
-    "group": "property",
-    "premise": "parking (business)",
-    "hour": 21,
-    "date": "2026-12-29",
-    "neighborhood": null
-  },
-  {
-    "id": "189733-2026",
-    "lat": 32.9133,
-    "lng": -96.865,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 21,
-    "date": "2026-12-28",
-    "neighborhood": null
-  },
-  {
-    "id": "187700-2026",
-    "lat": 32.91,
-    "lng": -96.8744,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "other",
-    "hour": 21,
-    "date": "2026-12-24",
-    "neighborhood": null
-  },
-  {
-    "id": "145880-2026",
-    "lat": 32.9127,
-    "lng": -96.8721,
-    "offense": "poss cont sub pen grp 1/1-b 1g < 4g",
+    "id": "021003-2026",
+    "lat": 32.9159,
+    "lng": -96.8608,
+    "offense": "traf vio -racing on highway",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-10-03",
+    "hour": 22,
+    "date": "2026-02-13",
     "neighborhood": null
   },
   {
-    "id": "150662-2026",
-    "lat": 32.9098,
-    "lng": -96.8945,
-    "offense": "public intoxication",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 16,
-    "date": "2026-10-12",
-    "neighborhood": null
-  },
-  {
-    "id": "145880-2026",
-    "lat": 32.9127,
-    "lng": -96.8721,
-    "offense": "public intoxication",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-10-03",
-    "neighborhood": null
-  },
-  {
-    "id": "078670-2026",
-    "lat": 32.9098,
-    "lng": -96.8951,
-    "offense": "diversion public intox",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 3,
-    "date": "2026-06-01",
-    "neighborhood": null
-  },
-  {
-    "id": "188270-2026",
-    "lat": 32.9105,
-    "lng": -96.8785,
-    "offense": "burglary of building - forced entry",
+    "id": "826607-2026",
+    "lat": 32.91,
+    "lng": -96.8797,
+    "offense": "theft of prop > or equal $750 <$2,500 (shoplift-not emp) pc31.03(e3)",
     "group": "property",
-    "premise": "storage facility",
-    "hour": 13,
-    "date": "2026-12-12",
+    "premise": "retail store",
+    "hour": 10,
+    "date": "2026-12-26",
     "neighborhood": null
   },
   {
@@ -96,6 +30,28 @@
     "premise": "parking (business)",
     "hour": 18,
     "date": "2026-12-29",
+    "neighborhood": null
+  },
+  {
+    "id": "190297-2026",
+    "lat": 32.9119,
+    "lng": -96.8733,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "gas or service station",
+    "hour": 14,
+    "date": "2026-12-30",
+    "neighborhood": null
+  },
+  {
+    "id": "189733-2026",
+    "lat": 32.9133,
+    "lng": -96.865,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 21,
+    "date": "2026-12-28",
     "neighborhood": null
   }
 ]

@@ -1,58 +1,48 @@
 [
   {
-    "month": "2025-12-01",
+    "month": "2026-01-01",
     "crime_group": "other",
+    "incidents": 47
+  },
+  {
+    "month": "2026-01-01",
+    "crime_group": "property",
     "incidents": 2
   },
   {
-    "month": "2025-12-01",
-    "crime_group": "property",
-    "incidents": 1
+    "month": "2026-01-01",
+    "crime_group": "violent",
+    "incidents": 2
   },
   {
-    "month": "2026-01-01",
+    "month": "2026-02-01",
     "crime_group": "other",
-    "incidents": 103
+    "incidents": 45
   },
   {
-    "month": "2026-01-01",
+    "month": "2026-02-01",
     "crime_group": "property",
     "incidents": 3
   },
   {
-    "month": "2026-01-01",
-    "crime_group": "violent",
-    "incidents": 4
-  },
-  {
-    "month": "2026-02-01",
-    "crime_group": "other",
-    "incidents": 118
-  },
-  {
-    "month": "2026-02-01",
-    "crime_group": "property",
-    "incidents": 6
-  },
-  {
     "month": "2026-02-01",
     "crime_group": "violent",
-    "incidents": 3
+    "incidents": 2
   },
   {
     "month": "2026-03-01",
     "crime_group": "other",
-    "incidents": 96
+    "incidents": 27
   },
   {
     "month": "2026-03-01",
     "crime_group": "property",
-    "incidents": 4
+    "incidents": 2
   },
   {
     "month": "2026-04-01",
     "crime_group": "other",
-    "incidents": 79
+    "incidents": 20
   },
   {
     "month": "2026-04-01",
@@ -66,98 +56,103 @@
   },
   {
     "month": "2026-05-01",
+    "crime_group": "other",
+    "incidents": 89
+  },
+  {
+    "month": "2026-05-01",
+    "crime_group": "property",
+    "incidents": 2
+  },
+  {
+    "month": "2026-05-01",
+    "crime_group": "violent",
+    "incidents": 1
+  },
+  {
+    "month": "2026-06-01",
+    "crime_group": "other",
+    "incidents": 85
+  },
+  {
+    "month": "2026-06-01",
+    "crime_group": "property",
+    "incidents": 1
+  },
+  {
+    "month": "2026-06-01",
+    "crime_group": "violent",
+    "incidents": 2
+  },
+  {
+    "month": "2026-07-01",
+    "crime_group": "other",
+    "incidents": 94
+  },
+  {
+    "month": "2026-07-01",
+    "crime_group": "property",
+    "incidents": 3
+  },
+  {
+    "month": "2026-07-01",
+    "crime_group": "violent",
+    "incidents": 5
+  },
+  {
+    "month": "2026-08-01",
+    "crime_group": "other",
+    "incidents": 76
+  },
+  {
+    "month": "2026-08-01",
+    "crime_group": "property",
+    "incidents": 2
+  },
+  {
+    "month": "2026-08-01",
+    "crime_group": "violent",
+    "incidents": 1
+  },
+  {
+    "month": "2026-09-01",
+    "crime_group": "other",
+    "incidents": 84
+  },
+  {
+    "month": "2026-09-01",
+    "crime_group": "property",
+    "incidents": 4
+  },
+  {
+    "month": "2026-09-01",
+    "crime_group": "violent",
+    "incidents": 2
+  },
+  {
+    "month": "2026-10-01",
+    "crime_group": "other",
+    "incidents": 76
+  },
+  {
+    "month": "2026-10-01",
+    "crime_group": "property",
+    "incidents": 3
+  },
+  {
+    "month": "2026-10-01",
+    "crime_group": "violent",
+    "incidents": 2
+  },
+  {
+    "month": "2026-11-01",
     "crime_group": "other",
     "incidents": 87
   },
   {
-    "month": "2026-05-01",
-    "crime_group": "property",
-    "incidents": 5
-  },
-  {
-    "month": "2026-05-01",
-    "crime_group": "violent",
-    "incidents": 2
-  },
-  {
-    "month": "2026-06-01",
-    "crime_group": "other",
-    "incidents": 113
-  },
-  {
-    "month": "2026-06-01",
-    "crime_group": "property",
-    "incidents": 3
-  },
-  {
-    "month": "2026-07-01",
-    "crime_group": "other",
-    "incidents": 112
-  },
-  {
-    "month": "2026-07-01",
-    "crime_group": "property",
-    "incidents": 1
-  },
-  {
-    "month": "2026-07-01",
-    "crime_group": "violent",
-    "incidents": 3
-  },
-  {
-    "month": "2026-08-01",
-    "crime_group": "other",
-    "incidents": 118
-  },
-  {
-    "month": "2026-08-01",
-    "crime_group": "property",
-    "incidents": 5
-  },
-  {
-    "month": "2026-08-01",
-    "crime_group": "violent",
-    "incidents": 1
-  },
-  {
-    "month": "2026-09-01",
-    "crime_group": "other",
-    "incidents": 138
-  },
-  {
-    "month": "2026-09-01",
-    "crime_group": "property",
-    "incidents": 5
-  },
-  {
-    "month": "2026-09-01",
-    "crime_group": "violent",
-    "incidents": 2
-  },
-  {
-    "month": "2026-10-01",
-    "crime_group": "other",
-    "incidents": 136
-  },
-  {
-    "month": "2026-10-01",
-    "crime_group": "property",
-    "incidents": 5
-  },
-  {
-    "month": "2026-10-01",
-    "crime_group": "violent",
-    "incidents": 5
-  },
-  {
-    "month": "2026-11-01",
-    "crime_group": "other",
-    "incidents": 111
-  },
-  {
     "month": "2026-11-01",
     "crime_group": "property",
-    "incidents": 12
+    "incidents": 10
   },
   {
     "month": "2026-11-01",
@@ -167,16 +162,16 @@
   {
     "month": "2026-12-01",
     "crime_group": "other",
-    "incidents": 291
+    "incidents": 189
   },
   {
     "month": "2026-12-01",
     "crime_group": "property",
-    "incidents": 151
+    "incidents": 118
   },
   {
     "month": "2026-12-01",
     "crime_group": "violent",
-    "incidents": 54
+    "incidents": 18
   }
 ]

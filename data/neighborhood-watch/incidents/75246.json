@@ -1,13 +1,101 @@
 [
   {
-    "id": "188568-2026",
-    "lat": 32.7986,
-    "lng": -96.7712,
-    "offense": "unexplained death (no offense)",
+    "id": "082718-2026",
+    "lat": 32.7961,
+    "lng": -96.7674,
+    "offense": "tamper fabricate physical evid with intent to impair",
     "group": "other",
-    "premise": "auto dealership new/used",
-    "hour": 23,
-    "date": "2026-12-26",
+    "premise": "highway, street, alley etc",
+    "hour": 15,
+    "date": "2026-06-08",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "155058-2026",
+    "lat": 32.794,
+    "lng": -96.7768,
+    "offense": "possession of drug paraphernalia",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 2,
+    "date": "2026-10-21",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "187062-2026",
+    "lat": 32.7983,
+    "lng": -96.7679,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 0,
+    "date": "2026-12-23",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "187062-2026",
+    "lat": 32.7983,
+    "lng": -96.7679,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 0,
+    "date": "2026-12-23",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "185741-2026",
+    "lat": 32.7941,
+    "lng": -96.7696,
+    "offense": "crim mischief >or equal $750 < $2,500",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 9,
+    "date": "2026-12-20",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "136243-2026",
+    "lat": 32.794,
+    "lng": -96.7765,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "gas or service station",
+    "hour": 16,
+    "date": "2026-09-15",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "076366-2026",
+    "lat": 32.7928,
+    "lng": -96.7723,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 3,
+    "date": "2026-05-28",
+    "neighborhood": "Peak's Addition"
+  },
+  {
+    "id": "166271-2026",
+    "lat": 32.7937,
+    "lng": -96.7779,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 13,
+    "date": "2026-11-11",
+    "neighborhood": "Baylor / Meadows"
+  },
+  {
+    "id": "077530-2026",
+    "lat": 32.7923,
+    "lng": -96.7714,
+    "offense": "poss marijuana <2oz",
+    "group": "other",
+    "premise": "other",
+    "hour": 4,
+    "date": "2026-05-30",
     "neighborhood": "Peak's Addition"
   }
 ]
