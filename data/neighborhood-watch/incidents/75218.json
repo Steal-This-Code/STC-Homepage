@@ -1,58 +1,135 @@
 [
   {
-    "id": "189577-2026",
-    "lat": 32.853,
-    "lng": -96.6798,
-    "offense": "motor vehicle theft - attempt",
-    "group": "property",
-    "premise": "highway, street, alley etc",
-    "hour": 4,
-    "date": "2026-12-29",
+    "id": "190577-2026",
+    "lat": 32.8352,
+    "lng": -96.7053,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "drug store/doctors office/hospital",
+    "hour": 12,
+    "date": "2026-12-31",
     "neighborhood": null
   },
   {
-    "id": "048894-2026",
-    "lat": 32.8321,
-    "lng": -96.7001,
-    "offense": "poss cont sub pen grp 1 <1g dfz",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 16,
-    "date": "2026-04-06",
-    "neighborhood": null
-  },
-  {
-    "id": "185035-2026",
-    "lat": 32.8436,
-    "lng": -96.685,
-    "offense": "public intoxication",
-    "group": "other",
-    "premise": "other",
-    "hour": 22,
-    "date": "2026-12-18",
-    "neighborhood": "Casa View"
-  },
-  {
-    "id": "823475-2026",
-    "lat": 32.8319,
-    "lng": -96.7,
-    "offense": "credit card or debit card abuse - preliminary investigation",
-    "group": "other",
-    "premise": "department/discount store",
-    "hour": 13,
-    "date": "2026-11-04",
-    "neighborhood": "Casa Linda Estates"
-  },
-  {
-    "id": "826856-2026",
+    "id": "826741-2026",
     "lat": 32.8485,
     "lng": -96.6856,
     "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
     "group": "property",
     "premise": "retail store",
     "hour": 18,
-    "date": "2026-12-29",
+    "date": "2026-12-28",
     "neighborhood": "Lochwood"
+  },
+  {
+    "id": "059262-2026",
+    "lat": 32.809,
+    "lng": -96.717,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 7,
+    "date": "2026-04-26",
+    "neighborhood": "Forest Hills"
+  },
+  {
+    "id": "006850-2026",
+    "lat": 32.833,
+    "lng": -96.7013,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-01-10",
+    "neighborhood": null
+  },
+  {
+    "id": "005413-2026",
+    "lat": 32.8582,
+    "lng": -96.6833,
+    "offense": "abandoned property (no offense)",
+    "group": "other",
+    "premise": "outdoor area public/private",
+    "hour": 11,
+    "date": "2026-01-11",
+    "neighborhood": "Lochwood"
+  },
+  {
+    "id": "006818-2026",
+    "lat": 32.8452,
+    "lng": -96.706,
+    "offense": "motor vehicle theft",
+    "group": "property",
+    "premise": "outdoor area public/private",
+    "hour": 18,
+    "date": "2026-01-13",
+    "neighborhood": "Old Lake Highlands"
+  },
+  {
+    "id": "005873-2026",
+    "lat": 32.8522,
+    "lng": -96.7221,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "park",
+    "hour": 18,
+    "date": "2026-01-12",
+    "neighborhood": null
+  },
+  {
+    "id": "006237-2026",
+    "lat": 32.8353,
+    "lng": -96.704,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 12,
+    "date": "2026-01-13",
+    "neighborhood": null
+  },
+  {
+    "id": "826975-2026",
+    "lat": 32.8345,
+    "lng": -96.7071,
+    "offense": "traf vio -duty on strike fix/hwy landscape > or equal $200 tc 550.025(b)2",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 10,
+    "date": "2026-12-29",
+    "neighborhood": null
+  },
+  {
+    "id": "826711-2026",
+    "lat": 32.8485,
+    "lng": -96.6856,
+    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
+    "group": "property",
+    "premise": "retail store",
+    "hour": 20,
+    "date": "2026-12-27",
+    "neighborhood": "Lochwood"
+  },
+  {
+    "id": "180740-2026",
+    "lat": 32.8404,
+    "lng": -96.687,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 12,
+    "date": "2026-12-10",
+    "neighborhood": null
+  },
+  {
+    "id": "172246-2026",
+    "lat": 32.8627,
+    "lng": -96.6812,
+    "offense": "recovered out of town stolen property (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 18,
+    "date": "2026-11-22",
+    "neighborhood": null
   },
   {
     "id": "180740-2026",
@@ -63,6 +140,17 @@
     "premise": "highway, street, alley etc",
     "hour": 12,
     "date": "2026-12-10",
+    "neighborhood": null
+  },
+  {
+    "id": "189734-2026",
+    "lat": 32.8352,
+    "lng": -96.7053,
+    "offense": "criminal trespass warning",
+    "group": "other",
+    "premise": "medical facility",
+    "hour": 4,
+    "date": "2026-12-29",
     "neighborhood": null
   }
 ]

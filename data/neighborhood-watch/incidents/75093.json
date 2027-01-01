@@ -1,13 +1,13 @@
 [
   {
-    "id": "143047-2026",
+    "id": "008527-2026",
     "lat": 33.0443,
     "lng": -96.8367,
-    "offense": "assault (agg) - preliminary investigation *non family violence",
-    "group": "violent",
-    "premise": "other",
-    "hour": 12,
-    "date": "2026-09-27",
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "apartment parking lot",
+    "hour": 21,
+    "date": "2026-01-17",
     "neighborhood": null
   }
 ]

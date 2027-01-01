@@ -1,13 +1,13 @@
 [
   {
-    "id": "062329-2026",
-    "lat": 32.9374,
-    "lng": -96.9831,
-    "offense": "open building (no offense)",
+    "id": "003389-2026",
+    "lat": 32.9325,
+    "lng": -96.9851,
+    "offense": "public intoxication",
     "group": "other",
-    "premise": "restaurant/food service/tabc location",
-    "hour": 2,
-    "date": "2026-05-02",
+    "premise": "highway, street, alley etc",
+    "hour": 22,
+    "date": "2026-01-07",
     "neighborhood": null
   },
   {
@@ -19,17 +19,6 @@
     "premise": "auto dealership new/used",
     "hour": 9,
     "date": "2026-12-21",
-    "neighborhood": null
-  },
-  {
-    "id": "007902-2026",
-    "lat": 32.9315,
-    "lng": -96.9719,
-    "offense": "suspicious person mir (miscellaneous incident report no offense)",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 21,
-    "date": "2026-01-16",
     "neighborhood": null
   }
 ]

@@ -1,13 +1,200 @@
 [
   {
+    "id": "185881-2026",
+    "lat": 32.9656,
+    "lng": -96.8146,
+    "offense": "motor vehicle theft - attempt",
+    "group": "property",
+    "premise": "parking (business)",
+    "hour": 17,
+    "date": "2026-12-19",
+    "neighborhood": "Chalfont Place"
+  },
+  {
+    "id": "007052-2026",
+    "lat": 32.9826,
+    "lng": -96.8065,
+    "offense": "suspicious person mir (miscellaneous incident report no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 4,
+    "date": "2026-01-15",
+    "neighborhood": "Preston Trail"
+  },
+  {
+    "id": "005377-2026",
+    "lat": 32.9695,
+    "lng": -96.8195,
+    "offense": "crim mischief > or equal $100 < $750",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 20,
+    "date": "2026-01-11",
+    "neighborhood": null
+  },
+  {
     "id": "826486-2026",
     "lat": 32.987,
     "lng": -96.8279,
-    "offense": "theft of prop > or equal $2,500 <$30k (not shoplift) pc31.03(e4a)",
+    "offense": "theft of prop (auto acc) > or equal $2,500 <$30k (not emp) pc31.03(e4a)",
     "group": "property",
     "premise": "parking (business)",
     "hour": 17,
     "date": "2026-12-22",
+    "neighborhood": null
+  },
+  {
+    "id": "000165-2026",
+    "lat": 32.9558,
+    "lng": -96.8062,
+    "offense": "diversion public intox",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 0,
+    "date": "2026-01-01",
+    "neighborhood": null
+  },
+  {
+    "id": "024746-2026",
+    "lat": 32.9836,
+    "lng": -96.7721,
+    "offense": "suspicious person mir (miscellaneous incident report no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 0,
+    "date": "2026-02-21",
+    "neighborhood": null
+  },
+  {
+    "id": "009107-2026",
+    "lat": 32.9549,
+    "lng": -96.8143,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 8,
+    "date": "2026-01-19",
+    "neighborhood": null
+  },
+  {
+    "id": "032731-2026",
+    "lat": 32.9561,
+    "lng": -96.8069,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 20,
+    "date": "2026-03-07",
+    "neighborhood": null
+  },
+  {
+    "id": "003548-2026",
+    "lat": 32.9608,
+    "lng": -96.8186,
+    "offense": "suspicious person mir (miscellaneous incident report no offense)",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 10,
+    "date": "2026-01-08",
+    "neighborhood": "Chalfont Place"
+  },
+  {
+    "id": "002757-2026",
+    "lat": 32.9592,
+    "lng": -96.8169,
+    "offense": "poss cont sub pen grp 2 > or equal 1g<4g",
+    "group": "other",
+    "premise": "grocery/supermarket",
+    "hour": 15,
+    "date": "2026-01-06",
+    "neighborhood": null
+  },
+  {
+    "id": "022195-2026",
+    "lat": 32.9597,
+    "lng": -96.7877,
+    "offense": "diversion public intox",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 1,
+    "date": "2026-02-16",
+    "neighborhood": null
+  },
+  {
+    "id": "017648-2026",
+    "lat": 32.9777,
+    "lng": -96.7699,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "business office",
+    "hour": 2,
+    "date": "2026-02-07",
+    "neighborhood": null
+  },
+  {
+    "id": "036686-2026",
+    "lat": 32.9638,
+    "lng": -96.7925,
+    "offense": "suspicious person mir (miscellaneous incident report no offense)",
+    "group": "other",
+    "premise": "church/synagogue/temple/mosque",
+    "hour": 11,
+    "date": "2026-03-15",
+    "neighborhood": null
+  },
+  {
+    "id": "047219-2026",
+    "lat": 32.9651,
+    "lng": -96.8134,
+    "offense": "unl elec trans sexually explicit vis mat",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 16,
+    "date": "2026-04-03",
+    "neighborhood": "Chalfont Place"
+  },
+  {
+    "id": "032519-2026",
+    "lat": 32.9592,
+    "lng": -96.8169,
+    "offense": "tamper fabricate physical evid with intent to impair",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 17,
+    "date": "2026-03-07",
+    "neighborhood": null
+  },
+  {
+    "id": "186101-2026",
+    "lat": 32.9768,
+    "lng": -96.8194,
+    "offense": "burglary of habitation - forced entry",
+    "group": "property",
+    "premise": "single family residence - occupied",
+    "hour": 1,
+    "date": "2026-12-21",
+    "neighborhood": null
+  },
+  {
+    "id": "060134-2026",
+    "lat": 32.9549,
+    "lng": -96.7891,
+    "offense": "open building (no offense)",
+    "group": "other",
+    "premise": "single family residence - vacant",
+    "hour": 21,
+    "date": "2026-04-27",
+    "neighborhood": "Prestonwood Estates West"
+  },
+  {
+    "id": "016703-2026",
+    "lat": 32.956,
+    "lng": -96.8205,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "medical facility",
+    "hour": 0,
+    "date": "2026-02-05",
     "neighborhood": null
   },
   {
@@ -22,14 +209,47 @@
     "neighborhood": null
   },
   {
-    "id": "826300-2026",
-    "lat": 32.9792,
-    "lng": -96.7698,
+    "id": "157384-2026",
+    "lat": 32.9598,
+    "lng": -96.8208,
+    "offense": "dwi",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 11,
+    "date": "2026-10-25",
+    "neighborhood": "Chalfont Place"
+  },
+  {
+    "id": "114355-2026",
+    "lat": 32.9592,
+    "lng": -96.8169,
     "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
     "group": "property",
-    "premise": "department/discount store",
-    "hour": 18,
-    "date": "2026-12-19",
+    "premise": "grocery/supermarket",
+    "hour": 15,
+    "date": "2026-08-05",
     "neighborhood": null
+  },
+  {
+    "id": "059668-2026",
+    "lat": 32.961,
+    "lng": -96.7699,
+    "offense": "public intoxication",
+    "group": "other",
+    "premise": "apartment complex/building",
+    "hour": 0,
+    "date": "2026-04-26",
+    "neighborhood": "Spring Creek"
+  },
+  {
+    "id": "826966-2026",
+    "lat": 32.9608,
+    "lng": -96.8186,
+    "offense": "theft of prop > or equal $100 <$750 (shoplift-not emp) pc31.03(e2a)",
+    "group": "property",
+    "premise": "gas or service station",
+    "hour": 18,
+    "date": "2026-12-28",
+    "neighborhood": "Chalfont Place"
   }
 ]

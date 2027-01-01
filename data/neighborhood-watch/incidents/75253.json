@@ -1,35 +1,68 @@
 [
   {
-    "id": "826854-2026",
-    "lat": 32.6591,
-    "lng": -96.6564,
-    "offense": "crim mischief > or equal $100 < $750",
+    "id": "826890-2026",
+    "lat": 32.6905,
+    "lng": -96.6351,
+    "offense": "reckless damage",
     "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 9,
-    "date": "2026-12-29",
+    "premise": "highway, street, alley etc",
+    "hour": 5,
+    "date": "2026-12-30",
+    "neighborhood": "Rylie"
+  },
+  {
+    "id": "826972-2026",
+    "lat": 32.6833,
+    "lng": -96.6222,
+    "offense": "reckless damage",
+    "group": "other",
+    "premise": "parking lot (all others)",
+    "hour": 1,
+    "date": "2026-12-24",
     "neighborhood": "Kleberg"
   },
   {
-    "id": "078482-2026",
-    "lat": 32.663,
-    "lng": -96.6673,
-    "offense": "dwi",
+    "id": "005397-2026",
+    "lat": 32.6749,
+    "lng": -96.6155,
+    "offense": "discharge firearm in certain municipalities",
     "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 19,
-    "date": "2026-05-31",
-    "neighborhood": null
+    "premise": "outdoor area public/private",
+    "hour": 18,
+    "date": "2026-01-11",
+    "neighborhood": "Kleberg"
   },
   {
-    "id": "179871-2026",
+    "id": "178927-2026",
+    "lat": 32.6601,
+    "lng": -96.6275,
+    "offense": "discharge firearm in certain municipalities",
+    "group": "other",
+    "premise": "highway, street, alley etc",
+    "hour": 11,
+    "date": "2026-12-05",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "005529-2026",
     "lat": 32.6821,
-    "lng": -96.606,
-    "offense": "man del cont sub pen grp 1 > or equal 4g<200g",
+    "lng": -96.5834,
+    "offense": "assault - preliminary investigation *non family violence",
+    "group": "violent",
+    "premise": "highway, street, alley etc",
+    "hour": 2,
+    "date": "2026-01-12",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "099630-2026",
+    "lat": 32.6697,
+    "lng": -96.6257,
+    "offense": "open building (no offense)",
     "group": "other",
     "premise": "single family residence - occupied",
-    "hour": 6,
-    "date": "2026-12-08",
+    "hour": 22,
+    "date": "2026-07-08",
     "neighborhood": "Kleberg"
   },
   {
@@ -41,6 +74,17 @@
     "premise": "outdoor area public/private",
     "hour": 9,
     "date": "2026-01-16",
+    "neighborhood": "Kleberg"
+  },
+  {
+    "id": "006583-2026",
+    "lat": 32.6986,
+    "lng": -96.5777,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "outdoor area public/private",
+    "hour": 15,
+    "date": "2026-01-13",
     "neighborhood": "Kleberg"
   }
 ]
