@@ -1,13 +1,24 @@
 [
   {
-    "id": "002415-2026",
-    "lat": 32.9935,
-    "lng": -96.769,
-    "offense": "diversion public intox",
+    "id": "036558-2026",
+    "lat": 32.9889,
+    "lng": -96.7833,
+    "offense": "found property (no offense)",
     "group": "other",
     "premise": "parking (business)",
-    "hour": 22,
-    "date": "2026-01-05",
+    "hour": 21,
+    "date": "2026-03-14",
+    "neighborhood": "Highlands of McKamy"
+  },
+  {
+    "id": "155842-2026",
+    "lat": 32.9889,
+    "lng": -96.7833,
+    "offense": "found property (no offense)",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 15,
+    "date": "2026-10-22",
     "neighborhood": "Highlands of McKamy"
   },
   {
@@ -22,36 +33,14 @@
     "neighborhood": null
   },
   {
-    "id": "005334-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
+    "id": "024446-2026",
+    "lat": 32.9981,
+    "lng": -96.8054,
+    "offense": "traf vio -driv w/out lic inv w/prev conv/susp/w/o fin res",
     "group": "other",
-    "premise": "parking (business)",
-    "hour": 3,
-    "date": "2026-01-11",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "005660-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "outdoor area public/private",
-    "hour": 11,
-    "date": "2026-01-12",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "005572-2026",
-    "lat": 32.9871,
-    "lng": -96.7727,
-    "offense": "open building (no offense)",
-    "group": "other",
-    "premise": "apartment residence",
-    "hour": 6,
-    "date": "2026-01-12",
+    "premise": "highway, street, alley etc",
+    "hour": 14,
+    "date": "2026-02-20",
     "neighborhood": null
   },
   {
@@ -64,236 +53,5 @@
     "hour": 2,
     "date": "2026-02-26",
     "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "187289-2026",
-    "lat": 32.9881,
-    "lng": -96.7722,
-    "offense": "assault -verbal threat",
-    "group": "violent",
-    "premise": "apartment complex/building",
-    "hour": 18,
-    "date": "2026-12-23",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "024761-2026",
-    "lat": 32.9977,
-    "lng": -96.7949,
-    "offense": "man del cont sub pen grp 1 400g <",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 1,
-    "date": "2026-02-21",
-    "neighborhood": null
-  },
-  {
-    "id": "826952-2026",
-    "lat": 33.0104,
-    "lng": -96.7925,
-    "offense": "theft of prop > or equal $750 <$2,500 (shoplift-not emp) pc31.03(e3)",
-    "group": "property",
-    "premise": "retail store",
-    "hour": 13,
-    "date": "2026-12-26",
-    "neighborhood": null
-  },
-  {
-    "id": "061380-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "other",
-    "hour": 14,
-    "date": "2026-04-30",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "035588-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "business office",
-    "hour": 15,
-    "date": "2026-03-13",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "006779-2026",
-    "lat": 32.9891,
-    "lng": -96.7693,
-    "offense": "burglary of building - forced entry",
-    "group": "property",
-    "premise": "storage facility",
-    "hour": 12,
-    "date": "2026-01-08",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "022405-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "parking lot (all others)",
-    "hour": 14,
-    "date": "2026-02-16",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "024761-2026",
-    "lat": 32.9977,
-    "lng": -96.7949,
-    "offense": "man del cont sub pen grp 1 > or equal 4g<200g",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 1,
-    "date": "2026-02-21",
-    "neighborhood": null
-  },
-  {
-    "id": "041763-2026",
-    "lat": 32.9889,
-    "lng": -96.7613,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-03-17",
-    "neighborhood": null
-  },
-  {
-    "id": "189692-2026",
-    "lat": 32.9949,
-    "lng": -96.8021,
-    "offense": "crim mischief >or equal $750 < $2,500",
-    "group": "other",
-    "premise": "condominium/townhome building",
-    "hour": 21,
-    "date": "2026-12-28",
-    "neighborhood": "Prestonwood West"
-  },
-  {
-    "id": "010369-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "single family residence - occupied",
-    "hour": 18,
-    "date": "2026-01-21",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "190292-2026",
-    "lat": 32.9863,
-    "lng": -96.774,
-    "offense": "assault -bodily injury only",
-    "group": "violent",
-    "premise": "apartment complex/building",
-    "hour": 20,
-    "date": "2026-12-30",
-    "neighborhood": null
-  },
-  {
-    "id": "024446-2026",
-    "lat": 32.9981,
-    "lng": -96.8054,
-    "offense": "traf vio -driv w/out lic inv w/prev conv/susp/w/o fin res",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 14,
-    "date": "2026-02-20",
-    "neighborhood": null
-  },
-  {
-    "id": "007321-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "abandoned property (no offense)",
-    "group": "other",
-    "premise": "government facility",
-    "hour": 18,
-    "date": "2026-01-15",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "043595-2026",
-    "lat": 32.9971,
-    "lng": -96.7681,
-    "offense": "open building (no offense)",
-    "group": "other",
-    "premise": "other",
-    "hour": 0,
-    "date": "2026-03-28",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "059285-2026",
-    "lat": 33.0091,
-    "lng": -96.7985,
-    "offense": "tamper w/govt record",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 9,
-    "date": "2026-04-26",
-    "neighborhood": null
-  },
-  {
-    "id": "036558-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "parking (business)",
-    "hour": 21,
-    "date": "2026-03-14",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "029966-2026",
-    "lat": 32.9863,
-    "lng": -96.774,
-    "offense": "diversion public intox",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 21,
-    "date": "2026-03-02",
-    "neighborhood": null
-  },
-  {
-    "id": "189661-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "theft - preliminary investigation",
-    "group": "property",
-    "premise": "convenience store",
-    "hour": 8,
-    "date": "2026-12-14",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "013643-2026",
-    "lat": 32.9889,
-    "lng": -96.7833,
-    "offense": "found property (no offense)",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 2,
-    "date": "2026-01-30",
-    "neighborhood": "Highlands of McKamy"
-  },
-  {
-    "id": "826908-2026",
-    "lat": 32.9925,
-    "lng": -96.8016,
-    "offense": "bmv",
-    "group": "other",
-    "premise": "apartment complex/building",
-    "hour": 1,
-    "date": "2026-12-31",
-    "neighborhood": null
   }
 ]

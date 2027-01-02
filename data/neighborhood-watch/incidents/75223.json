@@ -1,104 +1,5 @@
 [
   {
-    "id": "818715-2026",
-    "lat": 32.7849,
-    "lng": -96.7653,
-    "offense": "theft of prop > or equal $750 <$2,500 (employee) pc 31.03(e3)",
-    "group": "property",
-    "premise": "business office",
-    "hour": 11,
-    "date": "2026-07-24",
-    "neighborhood": "Jubilee Park"
-  },
-  {
-    "id": "039256-2026",
-    "lat": 32.7912,
-    "lng": -96.7605,
-    "offense": "traffic violation - hazardous",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-03-20",
-    "neighborhood": null
-  },
-  {
-    "id": "070022-2026",
-    "lat": 32.7902,
-    "lng": -96.7632,
-    "offense": "traffic violation - non hazardous",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-05-16",
-    "neighborhood": null
-  },
-  {
-    "id": "826893-2026",
-    "lat": 32.7916,
-    "lng": -96.7489,
-    "offense": "reckless damage",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 17,
-    "date": "2026-12-30",
-    "neighborhood": null
-  },
-  {
-    "id": "039256-2026",
-    "lat": 32.7912,
-    "lng": -96.7605,
-    "offense": "traffic violation - non hazardous",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 12,
-    "date": "2026-03-20",
-    "neighborhood": null
-  },
-  {
-    "id": "080330-2026",
-    "lat": 32.7912,
-    "lng": -96.7605,
-    "offense": "traffic violation - hazardous",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 11,
-    "date": "2026-06-04",
-    "neighborhood": null
-  },
-  {
-    "id": "080330-2026",
-    "lat": 32.7912,
-    "lng": -96.7605,
-    "offense": "traffic violation - non hazardous",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 11,
-    "date": "2026-06-04",
-    "neighborhood": null
-  },
-  {
-    "id": "070895-2026",
-    "lat": 32.7892,
-    "lng": -96.7661,
-    "offense": "poss cont sub pen grp 1/1-b < 1g",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 0,
-    "date": "2026-05-18",
-    "neighborhood": null
-  },
-  {
-    "id": "187238-2026",
-    "lat": 32.7915,
-    "lng": -96.7565,
-    "offense": "poss marijuana <2oz",
-    "group": "other",
-    "premise": "highway, street, alley etc",
-    "hour": 15,
-    "date": "2026-12-23",
-    "neighborhood": null
-  },
-  {
     "id": "053806-2026",
     "lat": 32.7819,
     "lng": -96.7512,
@@ -121,36 +22,58 @@
     "neighborhood": "Jubilee Park"
   },
   {
-    "id": "826963-2026",
-    "lat": 32.7908,
-    "lng": -96.7469,
-    "offense": "reckless damage",
+    "id": "183253-2026",
+    "lat": 32.7933,
+    "lng": -96.7613,
+    "offense": "possession of drug paraphernalia",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 6,
-    "date": "2026-12-21",
-    "neighborhood": "Owenwood"
+    "hour": 11,
+    "date": "2026-12-15",
+    "neighborhood": null
   },
   {
-    "id": "186916-2026",
-    "lat": 32.7959,
-    "lng": -96.7515,
-    "offense": "dwi",
+    "id": "186592-2026",
+    "lat": 32.7936,
+    "lng": -96.7473,
+    "offense": "traf vio -reckless driving",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 19,
+    "hour": 3,
     "date": "2026-12-22",
-    "neighborhood": "Mount Auburn"
+    "neighborhood": null
   },
   {
-    "id": "100548-2026",
-    "lat": 32.7912,
-    "lng": -96.7605,
-    "offense": "traffic violation - non hazardous",
+    "id": "190693-2026",
+    "lat": 32.7928,
+    "lng": -96.7305,
+    "offense": "bmv",
+    "group": "other",
+    "premise": "parking (business)",
+    "hour": 14,
+    "date": "2026-12-31",
+    "neighborhood": null
+  },
+  {
+    "id": "187238-2026",
+    "lat": 32.7915,
+    "lng": -96.7565,
+    "offense": "poss marijuana <2oz",
     "group": "other",
     "premise": "highway, street, alley etc",
-    "hour": 10,
-    "date": "2026-07-10",
+    "hour": 15,
+    "date": "2026-12-23",
+    "neighborhood": null
+  },
+  {
+    "id": "053806-2026",
+    "lat": 32.7819,
+    "lng": -96.7512,
+    "offense": "poss marijuana >2oz< or equal 4oz",
+    "group": "other",
+    "premise": "single family residence - occupied",
+    "hour": 4,
+    "date": "2026-04-16",
     "neighborhood": null
   }
 ]
